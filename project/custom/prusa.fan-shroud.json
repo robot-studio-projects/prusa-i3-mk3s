@@ -20,6 +20,36 @@
     ]
   },
   "description": "Imported from fan-shroud.stp.",
+  "mass_g": 1.6,
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "ASA",
+    "fill": 0.45,
+    "note": "Prusa: the fan-shroud must be printed in ASA or ABS, not PETG or PLA (heat from the heater block). Held by the hotend fan's lower front M3x20 screw with an M3nS nut (kit guide, E-axis step 38).",
+    "tolerance": "c",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "ASA or ABS, 0.2 mm layers, 20 % grid infill, no supports."
+      }
+    ]
+  },
   "solid": {
     "features": [
       {
@@ -39,27 +69,5 @@
       "inertia": [196799.7, 650107.7, 656094.6, -31995.5, 1031.8, -16588.5],
       "triangles": 3500
     }
-  },
-  "manufacturing": {
-    "process": "3d-print",
-    "material": "PETG",
-    "fill": 0.45,
-    "note": "Prusa's file fan-shroud.stp (STEP). Prusa prints the extruder parts in black.",
-    "print": {
-      "down": "-z",
-      "layer_mm": 0.2,
-      "walls": 2,
-      "infill": 0.2,
-      "pattern": "grid",
-      "supports": "none"
-    },
-    "steps": [
-      {
-        "op": "print",
-        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
-      }
-    ],
-    "tolerance": "c"
-  },
-  "mass_g": 2
+  }
 }

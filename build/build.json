@@ -4,7 +4,7 @@
   "id": "s3ua6t25hywy",
   "name": "Original Prusa i3 MK3S+"
  },
- "writtenAt": "2026-12-01T08:53:38.370Z",
+ "writtenAt": "2026-12-01T09:49:35.225Z",
  "files": [
   {
    "path": "1-buy/shopping-list.pdf",
@@ -209,7 +209,7 @@
   {
    "path": "2-make/3d-print/fs-cover_x1.step",
    "step": "make",
-   "bytes": 175090
+   "bytes": 175092
   },
   {
    "path": "2-make/3d-print/fs-cover_x1-drawing.pdf",
@@ -229,7 +229,7 @@
   {
    "path": "2-make/3d-print/heatbed-cable-cover_x1.step",
    "step": "make",
-   "bytes": 3439723
+   "bytes": 3439725
   },
   {
    "path": "2-make/3d-print/heatbed-cable-cover_x1-drawing.pdf",
@@ -369,7 +369,7 @@
   {
    "path": "2-make/3d-print/x-carriage-back_x1.step",
    "step": "make",
-   "bytes": 3707006
+   "bytes": 3706994
   },
   {
    "path": "2-make/3d-print/x-carriage-back_x1-drawing.pdf",
@@ -389,7 +389,7 @@
   {
    "path": "2-make/3d-print/x-end-idler_x1.step",
    "step": "make",
-   "bytes": 7768691
+   "bytes": 7768689
   },
   {
    "path": "2-make/3d-print/x-end-idler_x1-drawing.pdf",
@@ -409,7 +409,7 @@
   {
    "path": "2-make/3d-print/x-end-motor_x1.step",
    "step": "make",
-   "bytes": 11808441
+   "bytes": 11808439
   },
   {
    "path": "2-make/3d-print/x-end-motor_x1-drawing.pdf",
@@ -429,7 +429,7 @@
   {
    "path": "2-make/3d-print/y-belt-holder_x1.step",
    "step": "make",
-   "bytes": 521831
+   "bytes": 521829
   },
   {
    "path": "2-make/3d-print/y-belt-holder_x1-drawing.pdf",
@@ -449,7 +449,7 @@
   {
    "path": "2-make/3d-print/y-belt-idler_x1.step",
    "step": "make",
-   "bytes": 457421
+   "bytes": 457419
   },
   {
    "path": "2-make/3d-print/y-belt-idler_x1-drawing.pdf",
@@ -469,7 +469,7 @@
   {
    "path": "2-make/3d-print/y-belt-tensioner_x1.step",
    "step": "make",
-   "bytes": 575305
+   "bytes": 575303
   },
   {
    "path": "2-make/3d-print/y-belt-tensioner_x1-drawing.pdf",
@@ -489,7 +489,7 @@
   {
    "path": "2-make/3d-print/y-motor-holder_x1.step",
    "step": "make",
-   "bytes": 530172
+   "bytes": 530170
   },
   {
    "path": "2-make/3d-print/y-motor-holder_x1-drawing.pdf",
@@ -509,7 +509,7 @@
   {
    "path": "2-make/3d-print/z-axis-bottom-left_x1.step",
    "step": "make",
-   "bytes": 6029908
+   "bytes": 6029906
   },
   {
    "path": "2-make/3d-print/z-axis-bottom-left_x1-drawing.pdf",
@@ -529,7 +529,7 @@
   {
    "path": "2-make/3d-print/z-axis-bottom-right_x1.step",
    "step": "make",
-   "bytes": 6177468
+   "bytes": 6177466
   },
   {
    "path": "2-make/3d-print/z-axis-bottom-right_x1-drawing.pdf",
@@ -549,7 +549,7 @@
   {
    "path": "2-make/3d-print/z-axis-top-left_x1.step",
    "step": "make",
-   "bytes": 1731408
+   "bytes": 1731403
   },
   {
    "path": "2-make/3d-print/z-axis-top-left_x1-drawing.pdf",
@@ -575,6 +575,26 @@
    "path": "2-make/3d-print/z-axis-top-right_x1-drawing.pdf",
    "step": "make",
    "bytes": 132206
+  },
+  {
+   "path": "2-make/3d-print/fan-shroud_x1.stl",
+   "step": "make",
+   "bytes": 1017884
+  },
+  {
+   "path": "2-make/3d-print/fan-shroud_x1.3mf",
+   "step": "make",
+   "bytes": 241098
+  },
+  {
+   "path": "2-make/3d-print/fan-shroud_x1.step",
+   "step": "make",
+   "bytes": 924557
+  },
+  {
+   "path": "2-make/3d-print/fan-shroud_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 183887
   },
   {
    "path": "2-make/laser-cut/main-frame-z-frame_x1.dxf",
@@ -689,12 +709,12 @@
   {
    "path": "4-assemble/assembly.txt",
    "step": "assemble",
-   "bytes": 3808
+   "bytes": 3846
   },
   {
    "path": "README.txt",
    "step": null,
-   "bytes": 13955
+   "bytes": 14501
   }
  ]
 }

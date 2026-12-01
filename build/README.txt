@@ -90,6 +90,10 @@ Written by Robot Studio on 2026-12-01. Do the steps in order.
    - 1 × Z-axis-top (right) — z-axis-top-right_x1.stl, z-axis-top-right_x1.3mf, z-axis-top-right_x1.step, z-axis-top-right_x1-drawing.pdf
      3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
      Prusa's file z-axis-top.2.stl (STL, already in print orientation). Prusa prints the extruder parts in black.
+   3D printing · ASA (3d-print/) — A 3D printer (FDM)
+   - 1 × Fan-shroud — fan-shroud_x1.stl, fan-shroud_x1.3mf, fan-shroud_x1.step, fan-shroud_x1-drawing.pdf
+     3D print — as modelled, its −Z face on the bed · 0.2 mm layers · 2 walls · 20 % grid infill · no supports — ASA or ABS, 0.2 mm layers, 20 % grid infill, no supports.
+     Prusa: the fan-shroud must be printed in ASA or ABS, not PETG or PLA (heat from the heater block). Held by the hotend fan's lower front M3x20 screw with an M3nS nut (kit guide, E-axis step 38).
    Laser cutting · Aluminium 5052 (laser-cut/) — A laser cutter (or water jet, or a router)
    - 1 × Main frame (Z frame) — main-frame-z-frame_x1.dxf, main-frame-z-frame_x1.svg, main-frame-z-frame_x1-drawing.pdf, main-frame-z-frame_x1-drawing.dxf, from sheet 6 mm
      Laser cut — Water jet or laser: outline and every hole from the DXF.

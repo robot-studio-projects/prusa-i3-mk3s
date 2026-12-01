@@ -1,0 +1,17 @@
+{
+  "annotations": [
+    {
+      "id": "AN1",
+      "text": "اینجا جای پروسا اورجینال بنویسی Robot Studio! کلی لگوها در هر جا استفاده یمشه متناسب و اختصاصی روبوت استادیو باشه  و نه چیز دیگه",
+      "place": "assembly",
+      "target": {
+        "kind": "part",
+        "label": "P38 · LCD-cover",
+        "ids": ["P38"]
+      },
+      "status": "queued",
+      "createdAt": "2026-12-01T09:08:24.982Z",
+      "sentAt": "2026-12-01T09:11:25.135Z"
+    }
+  ]
+}

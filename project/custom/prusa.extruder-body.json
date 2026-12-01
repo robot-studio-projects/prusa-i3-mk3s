@@ -20,6 +20,7 @@
     ]
   },
   "description": "Imported from extruder-body.stp.",
+  "mass_g": 16.3,
   "ports": [
     {
       "id": "base",
@@ -52,38 +53,24 @@
       "axis": [0, 0, -1]
     },
     {
-      "id": "at_idler",
-      "kind": "face",
-      "position": [42, 52, 17],
-      "axis": [-1, 0, 0]
-    },
-    {
       "id": "at_fs_cover",
       "kind": "face",
       "position": [-0.2, 53, -17],
       "axis": [0, 1, 0]
+    },
+    {
+      "id": "at_fan_shroud",
+      "kind": "face",
+      "position": [-2.4, -30.2, 36.8],
+      "axis": [0, 1, 0]
+    },
+    {
+      "id": "at_idler",
+      "kind": "face",
+      "position": [42, 52, 17],
+      "axis": [-1, 0, 0]
     }
   ],
-  "solid": {
-    "features": [
-      {
-        "op": "step",
-        "asset": "2fb2879ee5e7993de2fe7c820cd29745.step"
-      }
-    ],
-    "color": "#aeb4be",
-    "derived": {
-      "hash": "78a3efb81094cb0b4a433b46",
-      "bounds": {
-        "min": [-31, -27.5, 0],
-        "max": [31, 57, 20]
-      },
-      "volume_mm3": 28553.34,
-      "centerOfMass": [-3.514, 17.846, 6.783],
-      "inertia": [16502150.8, 5892277, 21035006.7, 3014777, 62790, -356781.7],
-      "triangles": 17543
-    }
-  },
   "manufacturing": {
     "process": "3d-print",
     "material": "PETG",
@@ -105,5 +92,24 @@
     ],
     "tolerance": "c"
   },
-  "mass_g": 16.3
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "2fb2879ee5e7993de2fe7c820cd29745.step"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "78a3efb81094cb0b4a433b46",
+      "bounds": {
+        "min": [-31, -27.5, 0],
+        "max": [31, 57, 20]
+      },
+      "volume_mm3": 28553.34,
+      "centerOfMass": [-3.514, 17.846, 6.783],
+      "inertia": [16502150.8, 5892277, 21035006.7, 3014777, 62790, -356781.7],
+      "triangles": 17543
+    }
+  }
 }

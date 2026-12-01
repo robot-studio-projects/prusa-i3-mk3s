@@ -952,20 +952,6 @@
       "angle": 0
     },
     {
-      "id": "MT67",
-      "a": {
-        "partId": "P24",
-        "portId": "at_idler"
-      },
-      "b": {
-        "partId": "P28",
-        "portId": "base"
-      },
-      "offset": 0,
-      "flip": false,
-      "angle": 0
-    },
-    {
       "id": "MT68",
       "a": {
         "partId": "P24",
@@ -1337,6 +1323,34 @@
       },
       "b": {
         "partId": "P34",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT95",
+      "a": {
+        "partId": "P24",
+        "portId": "at_fan_shroud"
+      },
+      "b": {
+        "partId": "P43",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT67",
+      "a": {
+        "partId": "P24",
+        "portId": "at_idler"
+      },
+      "b": {
+        "partId": "P28",
         "portId": "base"
       },
       "offset": 0,

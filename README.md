@@ -19,9 +19,9 @@ the real printer, follow [Prusa's own assembly manual](https://help.prusa3d.com/
 | X, Y | GT2 belts on 16-tooth pulleys (32 mm per turn, 100 steps/mm), Ø8 smooth rods 370 and 330 mm, LM8UU bearings |
 | Z | Two steppers with integrated Tr8×8 lead screws (400 steps/mm), Ø8 × 320 rods |
 | Frame | Two 3030 × 205 and two 3030 × 120 extrusions, front and rear plates, the main frame |
-| Extruder | Prusa's MK3S+ extruder body, motor plate, cover, idler and filament-sensor cover; E3D V6 hotend, SuperPINDA, 40 mm hotend fan |
+| Extruder | Prusa's MK3S+ extruder body, motor plate, cover, idler, filament-sensor cover and fan shroud (ASA); E3D V6 hotend, SuperPINDA, 40 mm hotend fan |
 | Electronics | Einsy RAMBo 1.1a (four TMC2130 drivers), 24 V 240 W supply, MK52 magnetic heatbed, 20 × 4 LCD with encoder |
-| Model | 95 parts in 9 sub-assemblies, 94 mates, 32 nets; about 6.5 kg |
+| Model | 96 parts in 9 sub-assemblies, 95 mates, 32 nets; about 6.5 kg |
 
 <img src="images/moving.jpg" alt="The axes moved: X −70, Y +80, Z 130" width="49%"> <img src="images/extruder.jpg" alt="The extruder" width="49%">
 <img src="images/lcd.jpg" alt="The LCD on its supports" width="49%"> <img src="images/electronics.jpg" alt="The Einsy RAMBo in its box behind the frame" width="49%">
@@ -52,7 +52,8 @@ bearings in the x-ends' Ø14.8 bores) and the simplified hotend touching the ext
 - The x-ends are mounted with their printed top facing down, X rods 15 mm behind the Z rods: the only way the bed's
   216.5 mm of Y travel fits between the rod holders.
 - The extruder parts were placed by matching their screw holes to the extruder body's, then measuring every candidate
-  pose for interference. The SuperPINDA ends up 23 mm right of the nozzle and 5 mm behind it, as the firmware's probe
+  pose for interference. The fan shroud follows Prusa's kit guide: it hangs on the hotend fan's lower front M3x20 screw,
+  centred under the nozzle, its tab in the cover's slot. The SuperPINDA ends up 23 mm right of the nozzle and 5 mm behind it, as the firmware's probe
   offsets say.
 
 ## Status and limits
@@ -64,9 +65,10 @@ derived or assumed:
   estimated. Plate thicknesses (front and rear 6 mm, Y carriage 3 mm) and alloys are assumed.
 - Heatbed spacers 5 mm, print sheet 0.8 mm, E3D V6 62.2 mm overall, rubber feet 20 mm; motor torques are typical
   NEMA 17 values; the PSU's outline and the LCD board's are estimated.
-- **Not placed yet:** the print fan with its support and fan shroud, the filament-sensor lever, the extruder and
-  heatbed cable clips, the Einsy hinges, the PSU cover and the spool holders — no hole or face in Prusa's files fixes
-  where they sit, so they are left out rather than guessed. Screws and cables are not drawn; belts are drawn as their
+- **Not placed yet:** the print fan (5015) and its support — the kit guide says how they go on, but the fan's hole
+  spacing and outlet are not in Prusa's files and no pose satisfied the guide without colliding; the filament-sensor
+  lever; the extruder and heatbed cable clips, the Einsy hinges, the PSU cover and the spool holders — no hole or face
+  in Prusa's files fixes where they sit. They are left out rather than guessed. Screws and cables are not drawn; belts are drawn as their
   free runs.
 - The printer runs Prusa Firmware 3.14.1 (MK3S variant) — flash Prusa's release. Robot Studio did not regenerate it.
 

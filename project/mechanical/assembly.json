@@ -845,6 +845,14 @@
       "assemblyId": "A8",
       "position": [-191.5, 98, 140],
       "rotation": [180, 90, 0]
+    },
+    {
+      "id": "P43",
+      "moduleId": "prusa.fan-shroud",
+      "name": "Fan-shroud",
+      "assemblyId": "A7",
+      "position": [-4.4, -63.1, 76.065],
+      "rotation": [0, 0, -180]
     }
   ]
 }

@@ -7,7 +7,7 @@
     "name": "Original Prusa i3 MK3S+",
     "description": "The Original Prusa i3 MK3S+ 3D printer built in Robot Studio from Prusa's open-source repository (prusa3d/Original-Prusa-i3, MK3S branch): printed parts from Prusa's STEP and STL files, frame plates from their DXF drawings, travel and drives from Prusa Firmware 3.14.1. X 255, Y 216.5 and Z 210 mm of travel; Einsy RAMBo, 24 V PSU, MK52 heatbed, E3D V6 hotend, SuperPINDA.",
     "createdAt": "2026-11-30T17:54:16.450Z",
-    "updatedAt": "2026-12-01T08:46:13.113Z"
+    "updatedAt": "2026-12-01T09:47:22.963Z"
   },
   "files": [
     {
@@ -15,14 +15,14 @@
       "holds": "project",
       "kind": "assembly",
       "title": "Assembly",
-      "summary": "95 parts in 9 sub-assemblies"
+      "summary": "96 parts in 9 sub-assemblies"
     },
     {
       "path": "mechanical/mates.json",
       "holds": "project",
       "kind": "mates",
       "title": "Mates and joints",
-      "summary": "94 mates, 3 joints"
+      "summary": "95 mates, 3 joints"
     },
     {
       "path": "electrical/schematic/nets.json",
@@ -51,6 +51,13 @@
       "kind": "controls",
       "title": "Controls",
       "summary": "0 controls"
+    },
+    {
+      "path": "agent/annotations.json",
+      "holds": "project",
+      "kind": "annotations",
+      "title": "Notes for the agent",
+      "summary": "1 note waiting for the agent · 0 notes taken"
     },
     {
       "path": "custom/prusa.y-motor-holder.json",
@@ -246,7 +253,7 @@
       "holds": "module",
       "kind": "custom",
       "title": "Fan-shroud",
-      "summary": "3D print · PETG",
+      "summary": "3D print · ASA",
       "id": "prusa.fan-shroud",
       "scope": "project"
     },
