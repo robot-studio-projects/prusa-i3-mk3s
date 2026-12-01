@@ -5,7 +5,8 @@
   "category": "custom",
   "specs": {
     "source_file": "Extruder-cable-clip.stl",
-    "volume_cm3": 1.77
+    "volume_cm3": 1.77,
+    "part_number": "RS-I3-030"
   },
   "geometry": {
     "primitives": [
@@ -20,6 +21,41 @@
     ]
   },
   "description": "Imported from Extruder-cable-clip.stl.",
+  "mass_g": 1,
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file Extruder-cable-clip.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "tolerance": "c",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "drawing": {
+      "title": {
+        "drawn": "Robot Studio"
+      }
+    }
+  },
   "solid": {
     "features": [
       {
@@ -39,27 +75,5 @@
       "inertia": [106023.4, 41254.6, 105403.9, -2, 2069.5, 1.7],
       "triangles": 870
     }
-  },
-  "manufacturing": {
-    "process": "3d-print",
-    "material": "PETG",
-    "fill": 0.45,
-    "note": "Prusa's file Extruder-cable-clip.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
-    "print": {
-      "down": "-z",
-      "layer_mm": 0.2,
-      "walls": 2,
-      "infill": 0.2,
-      "pattern": "grid",
-      "supports": "none"
-    },
-    "steps": [
-      {
-        "op": "print",
-        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
-      }
-    ],
-    "tolerance": "c"
-  },
-  "mass_g": 1
+  }
 }

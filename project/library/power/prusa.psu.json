@@ -13,14 +13,14 @@
       {
         "shape": {
           "type": "box",
-          "size": [40, 98, 175]
+          "size": [40, 96.6, 175]
         },
         "position": [0, 0, 87.5],
         "color": "#9aa1aa"
       }
     ]
   },
-  "description": "Prusa MK3S+ PSU (Delta, 24 V DC, 240 W) with the power panic signal. Outline assumed 175 × 98 × 40 mm.",
+  "description": "Delta 24 V 240 W supply (Prusa MK3S+), with the power panic signal. Width 96.6 mm from the inside of Prusa's PSU cover; length and thickness assumed.",
   "group": "electronics",
   "mass_g": 700,
   "pins": [
@@ -42,6 +42,12 @@
       "kind": "face",
       "position": [0, 0, 0],
       "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_psu_cover",
+      "kind": "face",
+      "position": [-4.3, -52.5, 221],
+      "axis": [0, 0, 1]
     }
   ]
 }

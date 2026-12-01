@@ -1,11 +1,12 @@
 {
   "id": "prusa.psu-cover",
-  "name": "PSU-cover (Delta)",
+  "name": "PSU-cover (Delta, Robot Studio)",
   "domain": "mechanical",
   "category": "custom",
   "specs": {
-    "source_file": "psu-cover-DELTA.step",
-    "volume_cm3": 12.46
+    "material": "PETG",
+    "volume_cm3": 12.61,
+    "part_number": "RS-I3-035"
   },
   "geometry": {
     "primitives": [
@@ -15,36 +16,30 @@
           "size": [26.3, 100.6, 29.7]
         },
         "position": [13.15, 52.5, -31.15],
-        "color": "#aeb4be"
+        "color": "#2f7fd1"
       }
     ]
   },
-  "description": "Imported from psu-cover-DELTA.step.",
-  "solid": {
-    "features": [
-      {
-        "op": "step",
-        "asset": "e397dd7d6c18d53528a45faf1dae8a96.step"
-      }
-    ],
-    "color": "#aeb4be",
-    "derived": {
-      "hash": "9f1a205570515d2722553f3b",
-      "bounds": {
-        "min": [0, 2.2, -46],
-        "max": [26.3, 102.8, -16.3]
-      },
-      "volume_mm3": 12463.74,
-      "centerOfMass": [8.055, 49.391, -25.583],
-      "inertia": [16634411.8, 1707702.8, 16294726.5, -272447.7, -393579.6, -397953.5],
-      "triangles": 3322
+  "subcategory": "Custom · Solid",
+  "description": "Prusa's PSU-cover-Delta with its engraved logo filled and the Robot Studio badge and name engraved in its top face. Slides over the PSU's terminal end from the top; two M3x10 screws.",
+  "refPrefix": "P",
+  "tags": ["custom", "solid", "petg"],
+  "group": "cover",
+  "mass_g": 7.2,
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
     }
-  },
+  ],
   "manufacturing": {
     "process": "3d-print",
     "material": "PETG",
     "fill": 0.45,
-    "note": "Prusa's file psu-cover-DELTA.step (STEP). Prusa prints the extruder parts in black.",
+    "note": "Prusa's PSU-cover-Delta with the Robot Studio mark engraved on top.",
+    "tolerance": "c",
     "print": {
       "down": "-z",
       "layer_mm": 0.2,
@@ -56,10 +51,1388 @@
     "steps": [
       {
         "op": "print",
-        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+        "note": "PETG, 0.2 mm layers, 20 % grid infill, no supports."
       }
     ],
-    "tolerance": "c"
+    "drawing": {
+      "title": {
+        "drawn": "Robot Studio"
+      }
+    }
   },
-  "mass_g": 7.1
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "e397dd7d6c18d53528a45faf1dae8a96.step"
+      },
+      {
+        "op": "box",
+        "size": [17.5, 70, 0.5],
+        "center": [13.75, 53.5, -16.55]
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [17.85, 20.9],
+            [17.85, 27.1],
+            [18.65, 27.1],
+            [18.65, 20.9]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [18.25, 26.134],
+            [15.884, 28.5],
+            [16.45, 29.066],
+            [18.816, 26.7]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.85, 28.1],
+            [10.65, 28.1],
+            [10.65, 28.9],
+            [16.85, 28.9]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [11.616, 28.5],
+            [9.25, 26.134],
+            [8.684, 26.7],
+            [11.05, 29.066]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [9.65, 27.1],
+            [9.65, 20.9],
+            [8.85, 20.9],
+            [8.85, 27.1]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [9.25, 21.866],
+            [11.616, 19.5],
+            [11.05, 18.934],
+            [8.684, 21.3]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [10.65, 19.9],
+            [16.85, 19.9],
+            [16.85, 19.1],
+            [10.65, 19.1]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [15.884, 19.5],
+            [18.25, 21.866],
+            [18.816, 21.3],
+            [16.45, 18.934]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [13.05, 23.6],
+            [11.15, 23.6],
+            [11.15, 24.4],
+            [13.05, 24.4]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [11.95, 24.4],
+            [11.95, 22.5],
+            [11.15, 22.5],
+            [11.15, 24.4]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [12.25, 21.95],
+            [12.25, 26.05],
+            [13.05, 26.05],
+            [13.05, 21.95]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [12.084, 25.65],
+            [13.2, 26.766],
+            [13.766, 26.2],
+            [12.65, 25.084]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [12.8, 26.6],
+            [15.8, 26.6],
+            [15.8, 25.8],
+            [12.8, 25.8]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [15.4, 26.766],
+            [16.516, 25.65],
+            [15.95, 25.084],
+            [14.834, 26.2]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.35, 26.05],
+            [16.35, 21.95],
+            [15.55, 21.95],
+            [15.55, 26.05]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.516, 22.35],
+            [15.4, 21.234],
+            [14.834, 21.8],
+            [15.95, 22.916]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [15.8, 21.4],
+            [12.8, 21.4],
+            [12.8, 22.2],
+            [15.8, 22.2]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [13.2, 21.234],
+            [12.084, 22.35],
+            [12.65, 22.916],
+            [13.766, 21.8]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [13.9, 20.85],
+            [13.9, 22.2],
+            [14.7, 22.2],
+            [14.7, 20.85]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [13.9, 25.8],
+            [13.9, 27.15],
+            [14.7, 27.15],
+            [14.7, 25.8]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [13.625, 25.225],
+            [14.975, 25.225],
+            [14.975, 24.425],
+            [13.625, 24.425]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [13.625, 23.575],
+            [14.975, 23.575],
+            [14.975, 22.775],
+            [13.625, 22.775]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.913, 28.588],
+            [10.588, 28.588],
+            [10.588, 29.413],
+            [16.913, 29.413]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [10.588, 28.588],
+            [10.588, 32.094],
+            [11.413, 32.094],
+            [11.413, 28.588]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [10.417, 31.681],
+            [11.756, 33.021],
+            [12.34, 32.438],
+            [11, 31.098]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [11.344, 32.85],
+            [13.269, 32.85],
+            [13.269, 32.025],
+            [11.344, 32.025]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [12.856, 33.021],
+            [14.196, 31.681],
+            [13.613, 31.098],
+            [12.273, 32.438]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [14.025, 32.094],
+            [14.025, 28.588],
+            [13.2, 28.588],
+            [13.2, 32.094]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [13.045, 30.921],
+            [16.634, 33.143],
+            [17.068, 32.441],
+            [13.479, 30.22]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.087, 34.569],
+            [16.087, 37.594],
+            [16.913, 37.594],
+            [16.913, 34.569]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.5, 36.598],
+            [15.16, 37.938],
+            [15.744, 38.521],
+            [17.083, 37.181]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.156, 37.525],
+            [11.344, 37.525],
+            [11.344, 38.35],
+            [16.156, 38.35]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [12.34, 37.938],
+            [11, 36.598],
+            [10.417, 37.181],
+            [11.756, 38.521]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [11.413, 37.594],
+            [11.413, 34.569],
+            [10.588, 34.569],
+            [10.588, 37.594]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [11, 35.565],
+            [12.34, 34.225],
+            [11.756, 33.642],
+            [10.417, 34.981]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [11.344, 34.638],
+            [16.156, 34.638],
+            [16.156, 33.813],
+            [11.344, 33.813]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [15.16, 34.225],
+            [16.5, 35.565],
+            [17.083, 34.981],
+            [15.744, 33.642]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.913, 39.038],
+            [10.588, 39.038],
+            [10.588, 39.863],
+            [16.913, 39.863]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [10.588, 39.038],
+            [10.588, 42.475],
+            [11.413, 42.475],
+            [11.413, 39.038]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [10.417, 42.063],
+            [11.688, 43.333],
+            [12.271, 42.75],
+            [11, 41.479]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [11.275, 43.163],
+            [13.337, 43.163],
+            [13.337, 42.338],
+            [11.275, 42.338]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [12.925, 43.333],
+            [14.196, 42.063],
+            [13.613, 41.479],
+            [12.342, 42.75]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [14.025, 42.475],
+            [14.025, 39.038],
+            [13.2, 39.038],
+            [13.2, 42.475]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [13.031, 42.018],
+            [14.393, 43.607],
+            [15.019, 43.07],
+            [13.657, 41.481]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [14.025, 43.438],
+            [16.156, 43.438],
+            [16.156, 42.613],
+            [14.025, 42.613]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [15.744, 43.608],
+            [17.083, 42.269],
+            [16.5, 41.685],
+            [15.16, 43.025]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.913, 42.681],
+            [16.913, 39.038],
+            [16.087, 39.038],
+            [16.087, 42.681]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.087, 45.019],
+            [16.087, 48.044],
+            [16.913, 48.044],
+            [16.913, 45.019]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.5, 47.048],
+            [15.16, 48.388],
+            [15.744, 48.971],
+            [17.083, 47.631]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.156, 47.975],
+            [11.344, 47.975],
+            [11.344, 48.8],
+            [16.156, 48.8]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [12.34, 48.388],
+            [11, 47.048],
+            [10.417, 47.631],
+            [11.756, 48.971]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [11.413, 48.044],
+            [11.413, 45.019],
+            [10.588, 45.019],
+            [10.588, 48.044]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [11, 46.015],
+            [12.34, 44.675],
+            [11.756, 44.092],
+            [10.417, 45.431]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [11.344, 45.088],
+            [16.156, 45.088],
+            [16.156, 44.263],
+            [11.344, 44.263]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [15.16, 44.675],
+            [16.5, 46.015],
+            [17.083, 45.431],
+            [15.744, 44.092]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [10.588, 49.488],
+            [10.588, 54.025],
+            [11.413, 54.025],
+            [11.413, 49.488]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [10.588, 52.169],
+            [16.913, 52.169],
+            [16.913, 51.344],
+            [10.588, 51.344]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [12.34, 61.175],
+            [11, 59.835],
+            [10.417, 60.419],
+            [11.756, 61.758]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [11.413, 60.831],
+            [11.413, 57.944],
+            [10.588, 57.944],
+            [10.588, 60.831]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [11, 58.94],
+            [12.34, 57.6],
+            [11.756, 57.017],
+            [10.417, 58.356]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [11.344, 58.013],
+            [13.269, 58.013],
+            [13.269, 57.188],
+            [11.344, 57.188]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [12.273, 57.6],
+            [13.612, 58.94],
+            [14.196, 58.356],
+            [12.856, 57.017]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [13.2, 57.944],
+            [13.2, 60.969],
+            [14.025, 60.969],
+            [14.025, 57.944]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [13.029, 60.556],
+            [14.369, 61.896],
+            [14.952, 61.313],
+            [13.613, 59.973]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [13.956, 61.725],
+            [16.156, 61.725],
+            [16.156, 60.9],
+            [13.956, 60.9]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [15.744, 61.896],
+            [17.083, 60.556],
+            [16.5, 59.973],
+            [15.16, 61.313]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.913, 60.969],
+            [16.913, 57.944],
+            [16.087, 57.944],
+            [16.087, 60.969]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [17.083, 58.356],
+            [15.744, 57.017],
+            [15.16, 57.6],
+            [16.5, 58.94]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [10.588, 62.413],
+            [10.588, 66.95],
+            [11.413, 66.95],
+            [11.413, 62.413]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [10.588, 65.094],
+            [16.913, 65.094],
+            [16.913, 64.269],
+            [10.588, 64.269]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [10.588, 68.463],
+            [16.156, 68.463],
+            [16.156, 67.638],
+            [10.588, 67.638]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [15.16, 68.05],
+            [16.5, 69.39],
+            [17.083, 68.806],
+            [15.744, 67.467]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.087, 68.394],
+            [16.087, 71.419],
+            [16.913, 71.419],
+            [16.913, 68.394]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.5, 70.423],
+            [15.16, 71.763],
+            [15.744, 72.346],
+            [17.083, 71.006]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.156, 71.35],
+            [10.588, 71.35],
+            [10.588, 72.175],
+            [16.156, 72.175]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.913, 72.863],
+            [10.588, 72.863],
+            [10.588, 73.688],
+            [16.913, 73.688]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [10.588, 72.863],
+            [10.588, 76.163],
+            [11.413, 76.163],
+            [11.413, 72.863]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [10.417, 75.75],
+            [12.237, 77.571],
+            [12.821, 76.988],
+            [11, 75.167]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [11.825, 77.4],
+            [15.675, 77.4],
+            [15.675, 76.575],
+            [11.825, 76.575]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [15.263, 77.571],
+            [17.083, 75.75],
+            [16.5, 75.167],
+            [14.679, 76.988]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.913, 76.163],
+            [16.913, 72.863],
+            [16.087, 72.863],
+            [16.087, 76.163]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.913, 78.088],
+            [10.588, 78.088],
+            [10.588, 78.913],
+            [16.913, 78.913]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.087, 80.356],
+            [16.087, 83.381],
+            [16.913, 83.381],
+            [16.913, 80.356]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.5, 82.385],
+            [15.16, 83.725],
+            [15.744, 84.308],
+            [17.083, 82.969]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [16.156, 83.313],
+            [11.344, 83.313],
+            [11.344, 84.138],
+            [16.156, 84.138]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [12.34, 83.725],
+            [11, 82.385],
+            [10.417, 82.969],
+            [11.756, 84.308]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [11.413, 83.381],
+            [11.413, 80.356],
+            [10.588, 80.356],
+            [10.588, 83.381]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [11, 81.352],
+            [12.34, 80.013],
+            [11.756, 79.429],
+            [10.417, 80.769]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [11.344, 80.425],
+            [16.156, 80.425],
+            [16.156, 79.6],
+            [11.344, 79.6]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [15.16, 80.013],
+            [16.5, 81.352],
+            [17.083, 80.769],
+            [15.744, 79.429]
+          ]
+        },
+        "height": 1,
+        "offset": -16.8,
+        "mode": "cut"
+      }
+    ],
+    "color": "#2f7fd1",
+    "derived": {
+      "hash": "db2742651fb4398cc237d900",
+      "bounds": {
+        "min": [0, 2.2, -46],
+        "max": [26.3, 102.8, -16.3]
+      },
+      "volume_mm3": 12612.37,
+      "centerOfMass": [8.126, 49.481, -25.477],
+      "inertia": [16710142.3, 1728552.3, 16367331.6, -282070, -401502, -407984.7],
+      "triangles": 3754
+    }
+  }
 }

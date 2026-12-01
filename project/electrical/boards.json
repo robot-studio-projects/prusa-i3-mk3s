@@ -1,0 +1,20 @@
+{
+  "boards": [
+    {
+      "id": "PCB1",
+      "name": "Main board",
+      "sheets": [
+        {
+          "id": "SCH1",
+          "name": "Main schematic",
+          "frame": {
+            "paper": "A3",
+            "x": -1660,
+            "y": -1040
+          },
+          "editedAt": "2026-12-01T10:03:44.244Z"
+        }
+      ]
+    }
+  ]
+}

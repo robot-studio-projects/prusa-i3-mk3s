@@ -12,10 +12,10 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Title (Shopping list \227 Original Prusa i3 MK3S+) /Producer (Robot Studio) >>
+<< /Title (Shopping list \227 Robot Studio i3 MK3S+) /Producer (Robot Studio) >>
 endobj
 6 0 obj
-<< /Length 10338 >>
+<< /Length 10334 >>
 stream
 0.55 G 0.7 w 42 712.89 m 553.28 712.89 l S
 0.4 G 0.5 w 43 704.89 m 50 704.89 l S
@@ -136,7 +136,7 @@ stream
 0.4 G 0.5 w 43 141.89 m 43 148.89 l S
 0.85 G 0.4 w 42 135.89 m 553.28 135.89 l S
 BT /F2 20 Tf 0 g 42 781.89 Td (Shopping list) Tj ET
-BT /F1 10 Tf 0.4 g 42 763.89 Td (Original Prusa i3 MK3S+ \267 2026-12-01) Tj ET
+BT /F1 10 Tf 0.4 g 42 763.89 Td (Robot Studio i3 MK3S+ \267 2026-12-01) Tj ET
 BT /F2 12 Tf 0 g 42 729.89 Td (Electronics) Tj ET
 BT /F1 9 Tf 0.45 g 519.76 729.89 Td (6 pieces) Tj ET
 BT /F2 7 Tf 0.5 g 71.61 717.89 Td (QTY) Tj ET
@@ -247,7 +247,7 @@ BT /F2 9 Tf 0 g 81 140.89 Td (4) Tj ET
 BT /F2 9 Tf 0 g 96 140.89 Td (Rubber foot \(anti-vibration\)) Tj ET
 BT /F1 9 Tf 0.3 g 334 140.89 Td () Tj ET
 BT /F1 9 Tf 0.3 g 462 140.89 Td (ST2\226ST5) Tj ET
-BT /F1 7.5 Tf 0.55 g 377.56 34 Td (Robot Studio \267 Original Prusa i3 MK3S+ \267 page 1 of 1) Tj ET
+BT /F1 7.5 Tf 0.55 g 381.72 34 Td (Robot Studio \267 Robot Studio i3 MK3S+ \267 page 1 of 1) Tj ET
 endstream
 endobj
 7 0 obj
@@ -261,10 +261,10 @@ xref
 0000000115 00000 n 
 0000000212 00000 n 
 0000000314 00000 n 
-0000000412 00000 n 
-0000010803 00000 n 
+0000000410 00000 n 
+0000010797 00000 n 
 trailer
 << /Size 8 /Root 1 0 R /Info 5 0 R >>
 startxref
-10945
+10939
 %%EOF

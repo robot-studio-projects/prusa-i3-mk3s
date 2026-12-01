@@ -5,7 +5,8 @@
   "category": "custom",
   "specs": {
     "source_file": "Einsy-base.stl",
-    "volume_cm3": 41.66
+    "volume_cm3": 41.66,
+    "part_number": "RS-I3-031"
   },
   "geometry": {
     "primitives": [
@@ -29,16 +30,28 @@
       "axis": [0, 0, -1]
     },
     {
+      "id": "at_einsy_doors",
+      "kind": "face",
+      "position": [0, 92, 54],
+      "axis": [0, 0, -1]
+    },
+    {
       "id": "at_einsy",
       "kind": "face",
       "position": [55, 44.5, 8],
       "axis": [0, 0, 1]
     },
     {
-      "id": "at_einsy_doors",
+      "id": "at_heatbed_cable_clip",
       "kind": "face",
-      "position": [0, 92, 54],
-      "axis": [0, 0, -1]
+      "position": [70, 110, 0],
+      "axis": [0, 0, 1]
+    },
+    {
+      "id": "at_extruder_cable_clip",
+      "kind": "face",
+      "position": [-6, 28, 28],
+      "axis": [0, 0, 1]
     }
   ],
   "manufacturing": {
@@ -46,6 +59,7 @@
     "material": "PETG",
     "fill": 0.45,
     "note": "Prusa's file Einsy-base.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "tolerance": "c",
     "print": {
       "down": "-z",
       "layer_mm": 0.2,
@@ -60,7 +74,11 @@
         "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
       }
     ],
-    "tolerance": "c"
+    "drawing": {
+      "title": {
+        "drawn": "Robot Studio"
+      }
+    }
   },
   "solid": {
     "features": [

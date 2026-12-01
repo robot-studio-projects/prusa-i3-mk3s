@@ -5,7 +5,8 @@
   "category": "custom",
   "specs": {
     "source_file": "y-motor-holder.stp",
-    "volume_cm3": 11.44
+    "volume_cm3": 11.44,
+    "part_number": "RS-I3-007"
   },
   "geometry": {
     "primitives": [
@@ -20,6 +21,7 @@
     ]
   },
   "description": "Imported from y-motor-holder.stp.",
+  "mass_g": 6.5,
   "ports": [
     {
       "id": "base",
@@ -34,6 +36,32 @@
       "axis": [0, 0, -1]
     }
   ],
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file y-motor-holder.stp (STEP). Prusa prints the extruder parts in black.",
+    "tolerance": "c",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "drawing": {
+      "title": {
+        "drawn": "Robot Studio"
+      }
+    }
+  },
   "solid": {
     "features": [
       {
@@ -53,27 +81,5 @@
       "inertia": [2447959.7, 1448622.6, 3356003.5, -521794.9, -170018.5, 112827.5],
       "triangles": 2362
     }
-  },
-  "manufacturing": {
-    "process": "3d-print",
-    "material": "PETG",
-    "fill": 0.45,
-    "note": "Prusa's file y-motor-holder.stp (STEP). Prusa prints the extruder parts in black.",
-    "print": {
-      "down": "-z",
-      "layer_mm": 0.2,
-      "walls": 2,
-      "infill": 0.2,
-      "pattern": "grid",
-      "supports": "none"
-    },
-    "steps": [
-      {
-        "op": "print",
-        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
-      }
-    ],
-    "tolerance": "c"
-  },
-  "mass_g": 6.5
+  }
 }

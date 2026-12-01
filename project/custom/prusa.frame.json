@@ -5,7 +5,8 @@
   "category": "structure",
   "specs": {
     "material": "Aluminium 5052",
-    "volume_cm3": 320.33
+    "volume_cm3": 334.98,
+    "part_number": "RS-I3-001"
   },
   "geometry": {
     "primitives": [
@@ -20,10 +21,10 @@
     ]
   },
   "subcategory": "Custom · Solid",
-  "description": "Not published by Prusa. Derived: 6 mm plate; the Y extrusions, z-axis-bottom/top and the Einsy box bolt to it at the positions their printed parts give.",
+  "description": "Not published by Prusa. Derived: 6 mm plate; the Y extrusions, z-axis-bottom/top, the Einsy box and its door hinges bolt to it at the positions their printed parts give; the top bar is 40.57 mm high, as the spool holder grips it.",
   "refPrefix": "P",
   "tags": ["custom", "solid", "aluminium-5052"],
-  "mass_g": 858.5,
+  "mass_g": 897.8,
   "ports": [
     {
       "id": "at_ext205_L",
@@ -76,17 +77,37 @@
     {
       "id": "at_psu",
       "kind": "face",
-      "position": [160, 55, 140],
+      "position": [160, 57, 140],
+      "axis": [0, 0, 1]
+    },
+    {
+      "id": "at_einsy_hinge_a",
+      "kind": "face",
+      "position": [-140.5, 11, 248],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_einsy_hinge_b",
+      "kind": "face",
+      "position": [-134.5, 11, 133],
       "axis": [0, 0, 1]
     },
     {
       "id": "at_einsy_base",
       "kind": "face",
-      "position": [-137.5, 6, 140],
-      "axis": [-1, 0, 0]
+      "position": [-190, 6.5, 248.5],
+      "axis": [1, 0, 0]
+    },
+    {
+      "id": "at_spool_holder",
+      "kind": "face",
+      "position": [-17.5, -326, 352.92],
+      "axis": [1, 0, 0]
     }
   ],
   "manufacturing": {
+    "process": "laser-cut",
+    "material": "Aluminium 5052",
     "tolerance": "m",
     "stock": {
       "form": "sheet",
@@ -105,8 +126,11 @@
         "note": "Black anodise."
       }
     ],
-    "process": "laser-cut",
-    "material": "Aluminium 5052"
+    "drawing": {
+      "title": {
+        "drawn": "Robot Studio"
+      }
+    }
   },
   "solid": {
     "features": [
@@ -145,8 +169,8 @@
             [91, 32],
             [91, 37],
             [140, 37],
-            [140, 335],
-            [-140, 335]
+            [140, 326.21],
+            [-140, 326.21]
           ]
         },
         "height": 6,
@@ -312,27 +336,39 @@
       {
         "op": "hole",
         "diameter": 3.4,
-        "at": [-142.5, 0, 156.5],
+        "at": [-185, 0, 232],
         "axis": [0, 1, 0]
       },
       {
         "op": "hole",
         "diameter": 3.4,
-        "at": [-142.5, 0, 250.5],
+        "at": [-185, 0, 138],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3.4,
+        "at": [-143, 0, 231],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3.4,
+        "at": [-143, 0, 137],
         "axis": [0, 1, 0]
       }
     ],
     "color": "#cdd1d6",
     "derived": {
-      "hash": "000bbd4eec3adeaecc61c9d0",
+      "hash": "bdcd0bc97a398e9b2b383a0b",
       "bounds": {
         "min": [-190, 0, 2],
         "max": [190, 6, 365.77]
       },
-      "volume_mm3": 320325.1,
-      "centerOfMass": [0.048, 3, 184.208],
-      "inertia": [5230348950.5, 11883402385.2, 6654975385.4, 0, -299514.2, 0],
-      "triangles": 5912
+      "volume_mm3": 334983.35,
+      "centerOfMass": [0.107, 3, 190.668],
+      "inertia": [5532800545.2, 12278541525.4, 6747750880.4, 0, 218127.1, 0],
+      "triangles": 6328
     }
   }
 }

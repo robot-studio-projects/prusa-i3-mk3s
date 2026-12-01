@@ -5,7 +5,8 @@
   "category": "custom",
   "specs": {
     "source_file": "Einsy-hinges.2.stl",
-    "volume_cm3": 0.67
+    "volume_cm3": 0.67,
+    "part_number": "RS-I3-034"
   },
   "geometry": {
     "primitives": [
@@ -20,6 +21,47 @@
     ]
   },
   "description": "Imported from Einsy-hinges.2.stl.",
+  "mass_g": 0.4,
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_einsy_doors",
+      "kind": "face",
+      "position": [87.5, 1.5, 115.5],
+      "axis": [0, 1, 0]
+    }
+  ],
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file Einsy-hinges.2.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "tolerance": "c",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "drawing": {
+      "title": {
+        "drawn": "Robot Studio"
+      }
+    }
+  },
   "solid": {
     "features": [
       {
@@ -39,27 +81,5 @@
       "inertia": [20463.7, 14602.7, 11052.8, 2896.6, -1681.5, 2835.7],
       "triangles": 528
     }
-  },
-  "manufacturing": {
-    "process": "3d-print",
-    "material": "PETG",
-    "fill": 0.45,
-    "note": "Prusa's file Einsy-hinges.2.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
-    "print": {
-      "down": "-z",
-      "layer_mm": 0.2,
-      "walls": 2,
-      "infill": 0.2,
-      "pattern": "grid",
-      "supports": "none"
-    },
-    "steps": [
-      {
-        "op": "print",
-        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
-      }
-    ],
-    "tolerance": "c"
-  },
-  "mass_g": 0.4
+  }
 }

@@ -1,4 +1,4 @@
-Original Prusa i3 MK3S+ — what it takes to build it
+Robot Studio i3 MK3S+ — what it takes to build it
 Written by Robot Studio on 2026-12-01. Do the steps in order.
 
 1. Buy the standard parts — 1-buy/
@@ -21,9 +21,18 @@ Written by Robot Studio on 2026-12-01. Do the steps in order.
    - 1 × Einsy-doors — einsy-doors_x1.stl, einsy-doors_x1.3mf, einsy-doors_x1.step, einsy-doors_x1-drawing.pdf
      3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
      Prusa's file Einsy-doors.stl (STL, already in print orientation). Prusa prints the extruder parts in black.
+   - 1 × Einsy-hinge (lower) — einsy-hinge-lower_x1.stl, einsy-hinge-lower_x1.3mf, einsy-hinge-lower_x1.step, einsy-hinge-lower_x1-drawing.pdf
+     3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
+     Prusa's file Einsy-hinges.2.stl (STL, already in print orientation). Prusa prints the extruder parts in black.
+   - 1 × Einsy-hinge (upper) — einsy-hinge-upper_x1.stl, einsy-hinge-upper_x1.3mf, einsy-hinge-upper_x1.step, einsy-hinge-upper_x1-drawing.pdf
+     3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
+     Prusa's file Einsy-hinges.1.stl (STL, already in print orientation). Prusa prints the extruder parts in black.
    - 1 × Extruder-body — extruder-body_x1.stl, extruder-body_x1.3mf, extruder-body_x1.step, extruder-body_x1-drawing.pdf
      3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
      Prusa's file extruder-body.stp (STEP). Prusa prints the extruder parts in black.
+   - 1 × Extruder-cable-clip — extruder-cable-clip_x1.stl, extruder-cable-clip_x1.3mf, extruder-cable-clip_x1.step, extruder-cable-clip_x1-drawing.pdf
+     3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
+     Prusa's file Extruder-cable-clip.stl (STL, already in print orientation). Prusa prints the extruder parts in black.
    - 1 × Extruder-cover — extruder-cover_x1.stl, extruder-cover_x1.3mf, extruder-cover_x1.step, extruder-cover_x1-drawing.pdf
      3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
      Prusa's file extruder-cover.stp (STEP). Prusa prints the extruder parts in black.
@@ -36,15 +45,18 @@ Written by Robot Studio on 2026-12-01. Do the steps in order.
    - 1 × FS-cover — fs-cover_x1.stl, fs-cover_x1.3mf, fs-cover_x1.step, fs-cover_x1-drawing.pdf
      3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
      Prusa's file fs-cover.stp (STEP). Prusa prints the extruder parts in black.
+   - 1 × Heatbed-cable-clip — heatbed-cable-clip_x1.stl, heatbed-cable-clip_x1.3mf, heatbed-cable-clip_x1.step, heatbed-cable-clip_x1-drawing.pdf
+     3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
+     Prusa's file Heatbed-cable-clip.stl (STL, already in print orientation). Prusa prints the extruder parts in black.
    - 1 × Heatbed-cable-cover — heatbed-cable-cover_x1.stl, heatbed-cable-cover_x1.3mf, heatbed-cable-cover_x1.step, heatbed-cable-cover_x1-drawing.pdf
      3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
      Prusa's file heatbed-cable-cover.stl (STL, already in print orientation). Prusa prints the extruder parts in black.
    - 1 × Heatbed-cable-cover-clip — heatbed-cable-cover-clip_x1.stl, heatbed-cable-cover-clip_x1.3mf, heatbed-cable-cover-clip_x1.step, heatbed-cable-cover-clip_x1-drawing.pdf
      3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
      Prusa's file heatbed-cable-cover-clip.stl (STL, already in print orientation). Prusa prints the extruder parts in black.
-   - 1 × LCD-cover — lcd-cover_x1.stl, lcd-cover_x1.3mf, lcd-cover_x1.step, lcd-cover_x1-drawing.pdf
-     3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
-     Prusa's file LCD-cover-ORIGINAL-MK3.stl (STL, already in print orientation). Prusa prints the extruder parts in black.
+   - 1 × LCD-cover (Robot Studio) — lcd-cover-robot-studio_x1.stl, lcd-cover-robot-studio_x1.3mf, lcd-cover-robot-studio_x1.step, lcd-cover-robot-studio_x1-drawing.pdf
+     3D print — as modelled, its −Z face on the bed — PETG, 0.2 mm layers, 20 % grid infill, no supports; front face on the bed.
+     Prusa's LCD-cover with the Robot Studio badge and name engraved in the front face (printed face down, as Prusa prints it).
    - 1 × LCD-knob — lcd-knob_x1.stl, lcd-knob_x1.3mf, lcd-knob_x1.step, lcd-knob_x1-drawing.pdf
      3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
      Prusa's file LCD-knob.stp (STEP). Prusa prints the extruder parts in black.
@@ -54,6 +66,12 @@ Written by Robot Studio on 2026-12-01. Do the steps in order.
    - 1 × LCD-support (right) — lcd-support-right_x1.stl, lcd-support-right_x1.3mf, lcd-support-right_x1.step, lcd-support-right_x1-drawing.pdf
      3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
      Prusa's file lcd-supports.1.stl (STL, already in print orientation). Prusa prints the extruder parts in black.
+   - 1 × PSU-cover (Delta, Robot Studio) — psu-cover-delta-robot-studio_x1.stl, psu-cover-delta-robot-studio_x1.3mf, psu-cover-delta-robot-studio_x1.step, psu-cover-delta-robot-studio_x1-drawing.pdf
+     3D print — as modelled, its −Z face on the bed — PETG, 0.2 mm layers, 20 % grid infill, no supports.
+     Prusa's PSU-cover-Delta with the Robot Studio mark engraved on top.
+   - 1 × Spool-holder — spool-holder_x1.stl, spool-holder_x1.3mf, spool-holder_x1.step, spool-holder_x1-drawing.pdf
+     3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
+     Prusa's file Spool-holder.stl (STL, already in print orientation). Prusa prints the extruder parts in black.
    - 1 × X-carriage — x-carriage_x1.stl, x-carriage_x1.3mf, x-carriage_x1.step, x-carriage_x1-drawing.pdf
      3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
      Prusa's file x-carriage.stl (STL, already in print orientation). Prusa prints the extruder parts in black.
@@ -115,12 +133,12 @@ Written by Robot Studio on 2026-12-01. Do the steps in order.
      Finish — Black anodise.
      Thickness and alloy assumed: Prusa's DXF gives the outline only. Black anodise.
    Other processes · EN AC-51400-T5 (other/) — As its route says
-   - 2 × Extrusion 3030 × 120 (PAR-HWR-MK3-3030-120) — extrusion-3030-120-par-hwr-mk3-3030-120_x2.step, extrusion-3030-120-par-hwr-mk3-3030-120_x2-drawing.pdf, extrusion-3030-120-par-hwr-mk3-3030-120_x2-drawing.dxf, from flat bar 30 × 30 mm (3030 profile per Extrusions.pdf)
+   - 2 × Extrusion 3030 × 120 — extrusion-3030-120_x2.step, extrusion-3030-120_x2-drawing.pdf, extrusion-3030-120_x2-drawing.dxf, from flat bar 30 × 30 mm (3030 profile per Extrusions.pdf)
      Saw — Cut to 120 mm ±0.15.
      Thread — Tap all four Ø4.2 corner holes M5, 20 mm deep, at both ends.
      Finish — Black anodise.
      Black anodise. Length tolerance ±0.15 mm.
-   - 2 × Extrusion 3030 × 205 (PAR-HWR-MK3-3030-205) — extrusion-3030-205-par-hwr-mk3-3030-205_x2.step, extrusion-3030-205-par-hwr-mk3-3030-205_x2-drawing.pdf, extrusion-3030-205-par-hwr-mk3-3030-205_x2-drawing.dxf, from flat bar 30 × 30 mm (3030 profile per Extrusions.pdf)
+   - 2 × Extrusion 3030 × 205 — extrusion-3030-205_x2.step, extrusion-3030-205_x2-drawing.pdf, extrusion-3030-205_x2-drawing.dxf, from flat bar 30 × 30 mm (3030 profile per Extrusions.pdf)
      Saw — Cut to 205 mm ±0.15.
      Thread — Tap all four Ø4.2 corner holes M5, 20 mm deep, at both ends.
      Finish — Black anodise.

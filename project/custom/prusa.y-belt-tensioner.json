@@ -5,7 +5,8 @@
   "category": "custom",
   "specs": {
     "source_file": "y-belt-tensioner.stp",
-    "volume_cm3": 5.79
+    "volume_cm3": 5.79,
+    "part_number": "RS-I3-011"
   },
   "geometry": {
     "primitives": [
@@ -20,6 +21,7 @@
     ]
   },
   "description": "Imported from y-belt-tensioner.stp.",
+  "mass_g": 3.3,
   "ports": [
     {
       "id": "base",
@@ -28,6 +30,32 @@
       "axis": [0, 0, -1]
     }
   ],
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file y-belt-tensioner.stp (STEP). Prusa prints the extruder parts in black.",
+    "tolerance": "c",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "drawing": {
+      "title": {
+        "drawn": "Robot Studio"
+      }
+    }
+  },
   "solid": {
     "features": [
       {
@@ -47,27 +75,5 @@
       "inertia": [525706.7, 394162.9, 655440.8, -116695.5, 14080.8, 23135.3],
       "triangles": 1506
     }
-  },
-  "manufacturing": {
-    "process": "3d-print",
-    "material": "PETG",
-    "fill": 0.45,
-    "note": "Prusa's file y-belt-tensioner.stp (STEP). Prusa prints the extruder parts in black.",
-    "print": {
-      "down": "-z",
-      "layer_mm": 0.2,
-      "walls": 2,
-      "infill": 0.2,
-      "pattern": "grid",
-      "supports": "none"
-    },
-    "steps": [
-      {
-        "op": "print",
-        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
-      }
-    ],
-    "tolerance": "c"
-  },
-  "mass_g": 3.3
+  }
 }

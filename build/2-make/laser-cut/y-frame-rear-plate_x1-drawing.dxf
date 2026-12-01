@@ -19111,7 +19111,7 @@ TEXT
 40
 3
 1
-Original Prusa i3 MK3S+
+Robot Studio i3 MK3S+
 50
 0
 0
@@ -19189,7 +19189,7 @@ TEXT
 40
 3
 1
--
+Robot Studio
 50
 0
 0
@@ -20309,7 +20309,7 @@ TEXT
 40
 3
 1
-prusa.rear-plate
+RS-I3-003
 50
 0
 0

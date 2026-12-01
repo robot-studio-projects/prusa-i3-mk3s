@@ -1,11 +1,12 @@
 {
   "id": "prusa.extrusion-3030-120",
-  "name": "Extrusion 3030 × 120 (PAR-HWR-MK3-3030-120)",
+  "name": "Extrusion 3030 × 120",
   "domain": "mechanical",
   "category": "structure",
   "specs": {
     "material": "Aluminium 6061",
-    "volume_cm3": 37.95
+    "volume_cm3": 37.95,
+    "part_number": "RS-I3-005"
   },
   "geometry": {
     "primitives": [
@@ -20,7 +21,7 @@
     ]
   },
   "subcategory": "Custom · Solid",
-  "description": "Prusa's Y-frame extrusion, 120 mm ±0.15, all four Ø4.2 holes tapped M5 × 20 at both ends (Frame/Extrusions.pdf).",
+  "description": "Y-frame extrusion, 120 mm ±0.15, all four Ø4.2 holes tapped M5 × 20 at both ends. Source: Prusa's Frame/Extrusions.pdf (PAR-HWR-MK3-3030-120).",
   "refPrefix": "P",
   "tags": ["custom", "solid", "aluminium"],
   "mass_g": 102.5,
@@ -79,7 +80,12 @@
         "op": "finish",
         "note": "Black anodise."
       }
-    ]
+    ],
+    "drawing": {
+      "title": {
+        "drawn": "Robot Studio"
+      }
+    }
   },
   "solid": {
     "features": [

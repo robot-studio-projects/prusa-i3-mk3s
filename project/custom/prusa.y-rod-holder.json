@@ -5,7 +5,8 @@
   "category": "custom",
   "specs": {
     "source_file": "y-rod-holder.stp",
-    "volume_cm3": 2.65
+    "volume_cm3": 2.65,
+    "part_number": "RS-I3-009"
   },
   "geometry": {
     "primitives": [
@@ -20,6 +21,7 @@
     ]
   },
   "description": "Imported from y-rod-holder.stp.",
+  "mass_g": 1.5,
   "ports": [
     {
       "id": "base",
@@ -28,6 +30,32 @@
       "axis": [0, 0, -1]
     }
   ],
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file y-rod-holder.stp (STEP). Prusa prints the extruder parts in black.",
+    "tolerance": "c",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "drawing": {
+      "title": {
+        "drawn": "Robot Studio"
+      }
+    }
+  },
   "solid": {
     "features": [
       {
@@ -47,27 +75,5 @@
       "inertia": [72650.9, 182657, 207929.3, -9083.1, 21.5, 41.1],
       "triangles": 3754
     }
-  },
-  "manufacturing": {
-    "process": "3d-print",
-    "material": "PETG",
-    "fill": 0.45,
-    "note": "Prusa's file y-rod-holder.stp (STEP). Prusa prints the extruder parts in black.",
-    "print": {
-      "down": "-z",
-      "layer_mm": 0.2,
-      "walls": 2,
-      "infill": 0.2,
-      "pattern": "grid",
-      "supports": "none"
-    },
-    "steps": [
-      {
-        "op": "print",
-        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
-      }
-    ],
-    "tolerance": "c"
-  },
-  "mass_g": 1.5
+  }
 }

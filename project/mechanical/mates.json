@@ -895,7 +895,7 @@
         "name": "Z",
         "min": 0,
         "max": 210,
-        "value": 0,
+        "value": 60,
         "actuator": "M2",
         "transmission": "M2"
       }
@@ -1043,34 +1043,6 @@
       },
       "b": {
         "partId": "P30",
-        "portId": "base"
-      },
-      "offset": 0,
-      "flip": false,
-      "angle": 0
-    },
-    {
-      "id": "MT76",
-      "a": {
-        "partId": "P33",
-        "portId": "at_einsy"
-      },
-      "b": {
-        "partId": "U1",
-        "portId": "base"
-      },
-      "offset": 0,
-      "flip": false,
-      "angle": 0
-    },
-    {
-      "id": "MT77",
-      "a": {
-        "partId": "P1",
-        "portId": "at_psu"
-      },
-      "b": {
-        "partId": "PS2",
         "portId": "base"
       },
       "offset": 0,
@@ -1288,34 +1260,6 @@
       "angle": 0
     },
     {
-      "id": "MT75",
-      "a": {
-        "partId": "P1",
-        "portId": "at_einsy_base"
-      },
-      "b": {
-        "partId": "P33",
-        "portId": "base"
-      },
-      "offset": 0,
-      "flip": false,
-      "angle": 0
-    },
-    {
-      "id": "MT94",
-      "a": {
-        "partId": "P33",
-        "portId": "at_einsy_doors"
-      },
-      "b": {
-        "partId": "P42",
-        "portId": "base"
-      },
-      "offset": 0,
-      "flip": false,
-      "angle": 0
-    },
-    {
       "id": "MT78",
       "a": {
         "partId": "P23",
@@ -1351,6 +1295,146 @@
       },
       "b": {
         "partId": "P28",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT77",
+      "a": {
+        "partId": "P1",
+        "portId": "at_psu"
+      },
+      "b": {
+        "partId": "PS2",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT96",
+      "a": {
+        "partId": "PS2",
+        "portId": "at_psu_cover"
+      },
+      "b": {
+        "partId": "P44",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT94",
+      "a": {
+        "partId": "P1",
+        "portId": "at_einsy_hinge_a"
+      },
+      "b": {
+        "partId": "P45",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT97",
+      "a": {
+        "partId": "P1",
+        "portId": "at_einsy_hinge_b"
+      },
+      "b": {
+        "partId": "P46",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT98",
+      "a": {
+        "partId": "P46",
+        "portId": "at_einsy_doors"
+      },
+      "b": {
+        "partId": "P42",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT75",
+      "a": {
+        "partId": "P1",
+        "portId": "at_einsy_base"
+      },
+      "b": {
+        "partId": "P33",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT76",
+      "a": {
+        "partId": "P33",
+        "portId": "at_einsy"
+      },
+      "b": {
+        "partId": "U1",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT99",
+      "a": {
+        "partId": "P33",
+        "portId": "at_heatbed_cable_clip"
+      },
+      "b": {
+        "partId": "P47",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT100",
+      "a": {
+        "partId": "P33",
+        "portId": "at_extruder_cable_clip"
+      },
+      "b": {
+        "partId": "P48",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT101",
+      "a": {
+        "partId": "P1",
+        "portId": "at_spool_holder"
+      },
+      "b": {
+        "partId": "P49",
         "portId": "base"
       },
       "offset": 0,

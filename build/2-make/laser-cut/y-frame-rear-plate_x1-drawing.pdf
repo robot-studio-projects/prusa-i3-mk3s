@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 1190.551 841.89] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 48023 >>
+<< /Length 48022 >>
 stream
 2.835 0 0 2.835 0 0 cm
 1 J 1 j
@@ -671,9 +671,9 @@ BT /F1 2.3 Tf 1 0 0 1 131 37.2 Tm (Deburr) Tj ET
 BT /F1 2.3 Tf 1 0 0 1 126 33.9 Tm (3.) Tj ET
 BT /F1 2.3 Tf 1 0 0 1 131 33.9 Tm (Finish \227 Black anodise.) Tj ET
 BT /F1 1.7 Tf 1 0 0 1 231.5 20 Tm (PROJECT) Tj ET
-BT /F1 3 Tf 1 0 0 1 231.5 12.6 Tm (Original Prusa i3 MK3S+) Tj ET
+BT /F1 3 Tf 1 0 0 1 231.5 12.6 Tm (Robot Studio i3 MK3S+) Tj ET
 BT /F1 1.7 Tf 1 0 0 1 271.5 20 Tm (DRAWN BY) Tj ET
-BT /F1 3 Tf 1 0 0 1 271.5 12.6 Tm (\226) Tj ET
+BT /F1 3 Tf 1 0 0 1 271.5 12.6 Tm (Robot Studio) Tj ET
 BT /F1 1.7 Tf 1 0 0 1 297.5 20 Tm (SCALE) Tj ET
 BT /F1 3 Tf 1 0 0 1 297.5 12.6 Tm (1:2) Tj ET
 BT /F1 1.7 Tf 1 0 0 1 317.5 20 Tm (PROJECTION) Tj ET
@@ -699,7 +699,7 @@ BT /F1 3 Tf 1 0 0 1 391.5 25.6 Tm (1) Tj ET
 BT /F1 1.7 Tf 1 0 0 1 231.5 46 Tm (TITLE) Tj ET
 BT /F2 4.2 Tf 1 0 0 1 231.5 38.6 Tm (Y-frame rear plate) Tj ET
 BT /F1 1.7 Tf 1 0 0 1 326.5 46 Tm (DRAWING NUMBER) Tj ET
-BT /F1 3 Tf 1 0 0 1 326.5 38.6 Tm (prusa.rear-plate) Tj ET
+BT /F1 3 Tf 1 0 0 1 326.5 38.6 Tm (RS-I3-003) Tj ET
 BT /F1 1.7 Tf 1 0 0 1 391.5 46 Tm (REVISION) Tj ET
 BT /F1 3 Tf 1 0 0 1 391.5 38.6 Tm (\226) Tj ET
 endstream
@@ -720,11 +720,11 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000259 00000 n 
-0000048335 00000 n 
-0000048432 00000 n 
-0000048534 00000 n 
+0000048334 00000 n 
+0000048431 00000 n 
+0000048533 00000 n 
 trailer
 << /Size 8 /Root 1 0 R /Info 7 0 R >>
 startxref
-48629
+48628
 %%EOF

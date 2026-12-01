@@ -1,4 +1,4 @@
-Original Prusa i3 MK3S+ — how it goes together
+Robot Studio i3 MK3S+ — how it goes together
 
 No steps have been written for this robot yet. What follows is the order its sub-assemblies give:
 each is built before the one it goes into.
@@ -6,16 +6,17 @@ each is built before the one it goes into.
 THE KITS, IN THE ORDER THEY ARE BUILT
 
 A. Frame
-   Original Prusa i3 MK3S+ · 11 pieces
+   Robot Studio i3 MK3S+ · 12 pieces
        4 × Rubber foot (anti-vibration)  [ST2–ST5]
-       2 × Extrusion 3030 × 120 (PAR-HWR-MK3-3030-120) (made)  [P5, P7]
-       2 × Extrusion 3030 × 205 (PAR-HWR-MK3-3030-205) (made)  [P4, P6]
+       2 × Extrusion 3030 × 120 (made)  [P5, P7]
+       2 × Extrusion 3030 × 205 (made)  [P4, P6]
        1 × Main frame (Z frame) (made)  [P1]
+       1 × Spool-holder (made)  [P49]
        1 × Y-frame front plate (made)  [P2]
        1 × Y-frame rear plate (made)  [P3]
 
 B. Y axis
-   Original Prusa i3 MK3S+ · 13 pieces
+   Robot Studio i3 MK3S+ · 13 pieces
        4 × Y-rod-holder (made)  [P8–P11]
        1 × Y-belt-idler (made)  [P13]
        1 × Y-motor-holder (made)  [P12]
@@ -26,7 +27,7 @@ B. Y axis
        1 × NEMA 17 stepper 42×40 mm (17HS4401)  [M1]
 
 C. Y carriage
-   Original Prusa i3 MK3S+ · 22 pieces
+   Robot Studio i3 MK3S+ · 22 pieces
        1 × Heatbed-cable-cover (made)  [P40]
        1 × Heatbed-cable-cover-clip (made)  [P41]
        1 × Y-belt-holder (made)  [P31]
@@ -39,7 +40,7 @@ C. Y carriage
        3 × U-bolt M3 for LM8UU  [F10–F12]
 
 D. Z axis
-   Original Prusa i3 MK3S+ · 10 pieces
+   Robot Studio i3 MK3S+ · 10 pieces
        2 × Z-screw-cover (made)  [P19, P20]
        1 × Z-axis-bottom (left) (made)  [P16]
        1 × Z-axis-bottom (right) (made)  [P15]
@@ -49,7 +50,7 @@ D. Z axis
        2 × Z motor with Tr8×8 lead screw  [M2, M3]
 
 E. X axis
-   Original Prusa i3 MK3S+ · 15 pieces
+   Robot Studio i3 MK3S+ · 15 pieces
        1 × X-end-idler (made)  [P22]
        1 × X-end-motor (made)  [P21]
        4 × LM8UU linear ball bearing 8×15×24  [B6–B9]
@@ -61,14 +62,14 @@ E. X axis
        1 × NEMA 17 stepper 42×40 mm (17HS4401)  [M4]
 
 F. X carriage
-   Original Prusa i3 MK3S+ · 6 pieces
+   Robot Studio i3 MK3S+ · 6 pieces
        1 × Cable-holder (made)  [P35]
        1 × X-carriage (made)  [P23]
        1 × X-carriage-back (made)  [P34]
        3 × LM8UU linear ball bearing 8×15×24  [B12–B14]
 
 G. Extruder
-   Original Prusa i3 MK3S+ · 10 pieces
+   Robot Studio i3 MK3S+ · 10 pieces
        1 × Extruder-body (made)  [P24]
        1 × Extruder-cover (made)  [P27]
        1 × Extruder-idler (made)  [P28]
@@ -81,21 +82,26 @@ G. Extruder
        1 × SuperPINDA probe  [S1]
 
 H. Electronics
-   Original Prusa i3 MK3S+ · 4 pieces
+   Robot Studio i3 MK3S+ · 9 pieces
        1 × Einsy-base (made)  [P33]
        1 × Einsy-doors (made)  [P42]
+       1 × Einsy-hinge (lower) (made)  [P46]
+       1 × Einsy-hinge (upper) (made)  [P45]
+       1 × Extruder-cable-clip (made)  [P48]
+       1 × Heatbed-cable-clip (made)  [P47]
        1 × Delta 24 V 240 W power supply  [PS2]
        1 × Einsy RAMBo 1.1a  [U1]
+       1 × PSU-cover (Delta, Robot Studio) (made)  [P44]
 
 I. LCD
-   Original Prusa i3 MK3S+ · 5 pieces
-       1 × LCD-cover (made)  [P38]
+   Robot Studio i3 MK3S+ · 5 pieces
        1 × LCD-knob (made)  [P39]
        1 × LCD-support (left, SD shield) (made)  [P36]
        1 × LCD-support (right) (made)  [P37]
        1 × LCD controller 20×4 with encoder and SD  [DS1]
+       1 × LCD-cover (Robot Studio) (made)  [P38]
 
-J. Original Prusa i3 MK3S+
+J. Robot Studio i3 MK3S+
    Everything joined · 0 pieces
    Takes, built before: Frame, Y axis, Y carriage, Z axis, X axis, X carriage, Extruder, Electronics, LCD
 

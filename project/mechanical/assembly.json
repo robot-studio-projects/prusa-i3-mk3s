@@ -431,7 +431,7 @@
       "moduleId": "prusa.x-end-motor",
       "name": "X-end-motor",
       "assemblyId": "A5",
-      "position": [-182, -29.3, 141.765],
+      "position": [-182, -29.3, 201.765],
       "rotation": [-180, 0, 90]
     },
     {
@@ -439,7 +439,7 @@
       "moduleId": "prusa.x-end-idler",
       "name": "X-end-idler",
       "assemblyId": "A5",
-      "position": [182, -29.3, 141.765],
+      "position": [182, -29.3, 201.765],
       "rotation": [-180, 0, 90]
     },
     {
@@ -447,7 +447,7 @@
       "moduleId": "prusa.rod-8x370",
       "name": "Smooth rod Ø8 × 370 (X axis)",
       "assemblyId": "A5",
-      "position": [-189, -14.3, 135.765],
+      "position": [-189, -14.3, 195.765],
       "rotation": [90, 90, 0]
     },
     {
@@ -455,7 +455,7 @@
       "moduleId": "prusa.rod-8x370",
       "name": "Smooth rod Ø8 × 370 (X axis)",
       "assemblyId": "A5",
-      "position": [-189, -14.3, 90.765],
+      "position": [-189, -14.3, 150.765],
       "rotation": [90, 90, 0]
     },
     {
@@ -463,7 +463,7 @@
       "moduleId": "bearing.linear.lm8uu",
       "name": "LM8UU linear ball bearing 8×15×24",
       "assemblyId": "A5",
-      "position": [-182, -29.3, 126.765],
+      "position": [-182, -29.3, 186.765],
       "rotation": [0, 0, 0]
     },
     {
@@ -471,7 +471,7 @@
       "moduleId": "bearing.linear.lm8uu",
       "name": "LM8UU linear ball bearing 8×15×24",
       "assemblyId": "A5",
-      "position": [-182, -29.3, 98.765],
+      "position": [-182, -29.3, 158.765],
       "rotation": [0, 0, 0]
     },
     {
@@ -479,7 +479,7 @@
       "moduleId": "transmission.leadscrew.t8-nut",
       "name": "T8×8 brass flange nut",
       "assemblyId": "A5",
-      "position": [-165, -29.3, 145.265],
+      "position": [-165, -29.3, 205.265],
       "rotation": [-180, 0, 0]
     },
     {
@@ -487,7 +487,7 @@
       "moduleId": "bearing.linear.lm8uu",
       "name": "LM8UU linear ball bearing 8×15×24",
       "assemblyId": "A5",
-      "position": [182, -29.3, 126.765],
+      "position": [182, -29.3, 186.765],
       "rotation": [0, 0, 0]
     },
     {
@@ -495,7 +495,7 @@
       "moduleId": "bearing.linear.lm8uu",
       "name": "LM8UU linear ball bearing 8×15×24",
       "assemblyId": "A5",
-      "position": [182, -29.3, 98.765],
+      "position": [182, -29.3, 158.765],
       "rotation": [0, 0, 0]
     },
     {
@@ -503,7 +503,7 @@
       "moduleId": "transmission.leadscrew.t8-nut",
       "name": "T8×8 brass flange nut",
       "assemblyId": "A5",
-      "position": [165, -29.3, 145.265],
+      "position": [165, -29.3, 205.265],
       "rotation": [-180, 0, 0]
     },
     {
@@ -511,7 +511,7 @@
       "moduleId": "motor.stepper.nema17-40",
       "name": "X motor",
       "assemblyId": "A5",
-      "position": [-214, -5.8, 111.515],
+      "position": [-214, -5.8, 171.515],
       "rotation": [90, 0, 0],
       "actuator": {
         "mode": "position",
@@ -531,7 +531,7 @@
       "moduleId": "transmission.pulley.gt2-16t-b5",
       "name": "X pulley",
       "assemblyId": "A5",
-      "position": [-214, -7.8, 111.515],
+      "position": [-214, -7.8, 171.515],
       "rotation": [90, 0, 0]
     },
     {
@@ -539,7 +539,7 @@
       "moduleId": "bearing.ball.f623zz",
       "name": "F623ZZ flanged ball bearing 3×10×4",
       "assemblyId": "A5",
-      "position": [166.5, -14.3, 111.515],
+      "position": [166.5, -14.3, 171.515],
       "rotation": [-90, 0, -90]
     },
     {
@@ -547,7 +547,7 @@
       "moduleId": "bearing.ball.f623zz",
       "name": "F623ZZ flanged ball bearing 3×10×4",
       "assemblyId": "A5",
-      "position": [166.5, -18.3, 111.515],
+      "position": [166.5, -18.3, 171.515],
       "rotation": [90, 0, 0]
     },
     {
@@ -555,7 +555,7 @@
       "moduleId": "prusa.x-carriage",
       "name": "X-carriage",
       "assemblyId": "A6",
-      "position": [-19, -26.3, 90.765],
+      "position": [-19, -26.3, 150.765],
       "rotation": [-90, 0, 180]
     },
     {
@@ -563,7 +563,7 @@
       "moduleId": "bearing.linear.lm8uu",
       "name": "LM8UU linear ball bearing 8×15×24",
       "assemblyId": "A6",
-      "position": [-2.5, -14.3, 90.765],
+      "position": [-2.5, -14.3, 150.765],
       "rotation": [90, 90, 0]
     },
     {
@@ -571,7 +571,7 @@
       "moduleId": "bearing.linear.lm8uu",
       "name": "LM8UU linear ball bearing 8×15×24",
       "assemblyId": "A6",
-      "position": [-15, -14.3, 135.765],
+      "position": [-15, -14.3, 195.765],
       "rotation": [90, 90, 0]
     },
     {
@@ -579,7 +579,7 @@
       "moduleId": "bearing.linear.lm8uu",
       "name": "LM8UU linear ball bearing 8×15×24",
       "assemblyId": "A6",
-      "position": [10, -14.3, 135.765],
+      "position": [10, -14.3, 195.765],
       "rotation": [90, 90, 0]
     },
     {
@@ -587,7 +587,7 @@
       "moduleId": "prusa.extruder-body",
       "name": "Extruder-body",
       "assemblyId": "A7",
-      "position": [-2, -26.3, 106.265],
+      "position": [-2, -26.3, 166.265],
       "rotation": [90, 0, 0]
     },
     {
@@ -595,7 +595,7 @@
       "moduleId": "prusa.hotend-v6",
       "name": "Hotend E3D V6",
       "assemblyId": "A7",
-      "position": [-1.8, -43.3, 126.765],
+      "position": [-1.8, -43.3, 186.765],
       "rotation": [0, 0, 0]
     },
     {
@@ -603,7 +603,7 @@
       "moduleId": "prusa.superpinda",
       "name": "SuperPINDA",
       "assemblyId": "A7",
-      "position": [21, -38.3, 65.565],
+      "position": [21, -38.3, 125.565],
       "rotation": [0, 0, 0]
     },
     {
@@ -611,7 +611,7 @@
       "moduleId": "prusa.extruder-motor-plate",
       "name": "Extruder-motor-plate",
       "assemblyId": "A7",
-      "position": [-48, -54.3, 142.765],
+      "position": [-48, -54.3, 202.765],
       "rotation": [-90, 0, -180]
     },
     {
@@ -619,7 +619,7 @@
       "moduleId": "prusa.extruder-cover",
       "name": "Extruder-cover",
       "assemblyId": "A7",
-      "position": [-30, -78.3, 137.265],
+      "position": [-30, -78.3, 197.265],
       "rotation": [-90, 0, -180]
     },
     {
@@ -627,7 +627,7 @@
       "moduleId": "prusa.extruder-idler",
       "name": "Extruder-idler",
       "assemblyId": "A7",
-      "position": [40, -43.3, 158.265],
+      "position": [40, -43.3, 218.265],
       "rotation": [-90, -90, 0]
     },
     {
@@ -635,7 +635,7 @@
       "moduleId": "prusa.fs-cover",
       "name": "FS-cover",
       "assemblyId": "A7",
-      "position": [-2.2, -9.3, 159.265],
+      "position": [-2.2, -9.3, 219.265],
       "rotation": [0, 0, -180]
     },
     {
@@ -643,7 +643,7 @@
       "moduleId": "motor.stepper.nema17-20",
       "name": "Extruder motor",
       "assemblyId": "A7",
-      "position": [-6, -54.3, 142.765],
+      "position": [-6, -54.3, 202.765],
       "rotation": [-90, 0, 0]
     },
     {
@@ -651,7 +651,7 @@
       "moduleId": "prusa.fan-4010",
       "name": "Hotend fan",
       "assemblyId": "A7",
-      "position": [-24.6, -46.3, 99.265],
+      "position": [-24.6, -46.3, 159.265],
       "rotation": [90, -90, 0]
     },
     {
@@ -683,7 +683,7 @@
       "moduleId": "prusa.belt-x",
       "name": "X belt",
       "assemblyId": "A5",
-      "position": [-23.75, -16.3, 105.715],
+      "position": [-23.75, -16.3, 165.715],
       "rotation": [0, 0, 0]
     },
     {
@@ -691,23 +691,23 @@
       "moduleId": "prusa.einsy-base",
       "name": "Einsy-base",
       "assemblyId": "A8",
-      "position": [-137.5, 6, 140],
-      "rotation": [0, -90, 0]
+      "position": [-190, 6.5, 248.5],
+      "rotation": [0, 90, 0]
     },
     {
       "id": "U1",
       "moduleId": "prusa.einsy",
       "name": "Einsy RAMBo 1.1a",
       "assemblyId": "A8",
-      "position": [-145.5, 50.5, 195],
-      "rotation": [0, -90, 0]
+      "position": [-182, 51, 193.5],
+      "rotation": [0, 90, 0]
     },
     {
       "id": "PS2",
       "moduleId": "prusa.psu",
       "name": "PSU 24 V 240 W",
       "assemblyId": "A8",
-      "position": [160, 55, 140],
+      "position": [160, 57, 140],
       "rotation": [0, 0, 0]
     },
     {
@@ -715,7 +715,7 @@
       "moduleId": "prusa.x-carriage-back",
       "name": "X-carriage-back",
       "assemblyId": "A6",
-      "position": [-2, -26.1, 115.765],
+      "position": [-2, -26.1, 175.765],
       "rotation": [90, 0, 0]
     },
     {
@@ -723,7 +723,7 @@
       "moduleId": "prusa.cable-holder",
       "name": "Cable-holder",
       "assemblyId": "A6",
-      "position": [-2, -26.3, 115.765],
+      "position": [-2, -26.3, 175.765],
       "rotation": [-90, 0, 180]
     },
     {
@@ -843,16 +843,64 @@
       "moduleId": "prusa.einsy-doors",
       "name": "Einsy-doors",
       "assemblyId": "A8",
-      "position": [-191.5, 98, 140],
-      "rotation": [180, 90, 0]
+      "position": [-136, 98.5, 248.5],
+      "rotation": [180, -90, 0]
     },
     {
       "id": "P43",
       "moduleId": "prusa.fan-shroud",
       "name": "Fan-shroud",
       "assemblyId": "A7",
-      "position": [-4.4, -63.1, 76.065],
+      "position": [-4.4, -63.1, 136.065],
       "rotation": [0, 0, -180]
+    },
+    {
+      "id": "P44",
+      "moduleId": "prusa.psu-cover",
+      "name": "PSU-cover",
+      "assemblyId": "A8",
+      "position": [155.7, 4.5, 361],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "P45",
+      "moduleId": "prusa.einsy-hinge-a",
+      "name": "Einsy-hinge-top",
+      "assemblyId": "A8",
+      "position": [-140.5, 11, 248],
+      "rotation": [-180, 0, -90]
+    },
+    {
+      "id": "P46",
+      "moduleId": "prusa.einsy-hinge-b",
+      "name": "Einsy-hinge-bottom",
+      "assemblyId": "A8",
+      "position": [-134.5, 11, 133],
+      "rotation": [0, 0, 90]
+    },
+    {
+      "id": "P47",
+      "moduleId": "prusa.heatbed-cable-clip",
+      "name": "Heatbed-cable-clip",
+      "assemblyId": "A8",
+      "position": [-190, 116.5, 178.5],
+      "rotation": [0, 90, 0]
+    },
+    {
+      "id": "P48",
+      "moduleId": "prusa.extruder-cable-clip",
+      "name": "Extruder-cable-clip",
+      "assemblyId": "A8",
+      "position": [-162, 34.5, 254.5],
+      "rotation": [0, 90, 0]
+    },
+    {
+      "id": "P49",
+      "moduleId": "prusa.spool-holder",
+      "name": "Spool-holder",
+      "assemblyId": "A1",
+      "position": [-17.5, -326, 352.92],
+      "rotation": [90, 90, 0]
     }
   ]
 }

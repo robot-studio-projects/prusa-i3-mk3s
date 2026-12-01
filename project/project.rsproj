@@ -4,10 +4,10 @@
   "generator": "Robot Studio 0.1.0",
   "project": {
     "id": "s3ua6t25hywy",
-    "name": "Original Prusa i3 MK3S+",
-    "description": "The Original Prusa i3 MK3S+ 3D printer built in Robot Studio from Prusa's open-source repository (prusa3d/Original-Prusa-i3, MK3S branch): printed parts from Prusa's STEP and STL files, frame plates from their DXF drawings, travel and drives from Prusa Firmware 3.14.1. X 255, Y 216.5 and Z 210 mm of travel; Einsy RAMBo, 24 V PSU, MK52 heatbed, E3D V6 hotend, SuperPINDA.",
+    "name": "Robot Studio i3 MK3S+",
+    "description": "A 3D printer designed in Robot Studio on the open-source Original Prusa i3 MK3S+ (prusa3d/Original-Prusa-i3, MK3S branch; Prusa Firmware 3.14.1): printed parts from Prusa's STEP and STL files, frame plates from their DXF drawings, travel and drives from the firmware. X 255, Y 216.5 and Z 210 mm; Einsy RAMBo, 24 V PSU, MK52 heatbed, E3D V6 hotend, SuperPINDA. Licensed under the GNU GPL like Prusa's files.",
     "createdAt": "2026-11-30T17:54:16.450Z",
-    "updatedAt": "2026-12-01T09:47:22.963Z"
+    "updatedAt": "2026-12-01T10:51:38.241Z"
   },
   "files": [
     {
@@ -15,14 +15,14 @@
       "holds": "project",
       "kind": "assembly",
       "title": "Assembly",
-      "summary": "96 parts in 9 sub-assemblies"
+      "summary": "102 parts in 9 sub-assemblies"
     },
     {
       "path": "mechanical/mates.json",
       "holds": "project",
       "kind": "mates",
       "title": "Mates and joints",
-      "summary": "95 mates, 3 joints"
+      "summary": "101 mates, 3 joints"
     },
     {
       "path": "electrical/schematic/nets.json",
@@ -37,6 +37,19 @@
       "kind": "schematic",
       "title": "Schematic sheet",
       "summary": "11 symbols"
+    },
+    {
+      "path": "electrical/schematic/title.json",
+      "holds": "project",
+      "kind": "data",
+      "title": "Title block",
+      "summary": "What every page's title block says"
+    },
+    {
+      "path": "electrical/boards.json",
+      "holds": "project",
+      "kind": "data",
+      "title": "Boards"
     },
     {
       "path": "electrical/pcb/board.json",
@@ -57,7 +70,7 @@
       "holds": "project",
       "kind": "annotations",
       "title": "Notes for the agent",
-      "summary": "1 note waiting for the agent · 0 notes taken"
+      "summary": "0 notes waiting for the agent · 1 note taken"
     },
     {
       "path": "custom/prusa.y-motor-holder.json",
@@ -315,7 +328,7 @@
       "path": "custom/prusa.psu-cover.json",
       "holds": "module",
       "kind": "custom",
-      "title": "PSU-cover (Delta)",
+      "title": "PSU-cover (Delta, Robot Studio)",
       "summary": "3D print · PETG",
       "id": "prusa.psu-cover",
       "scope": "project"
@@ -351,7 +364,7 @@
       "path": "custom/prusa.lcd-cover.json",
       "holds": "module",
       "kind": "custom",
-      "title": "LCD-cover",
+      "title": "LCD-cover (Robot Studio)",
       "summary": "3D print · PETG",
       "id": "prusa.lcd-cover",
       "scope": "project"
@@ -396,7 +409,7 @@
       "path": "custom/prusa.extrusion-3030-205.json",
       "holds": "module",
       "kind": "custom",
-      "title": "Extrusion 3030 × 205 (PAR-HWR-MK3-3030-205)",
+      "title": "Extrusion 3030 × 205",
       "summary": "Other · EN AC-51400-T5",
       "id": "prusa.extrusion-3030-205",
       "scope": "project"
@@ -405,7 +418,7 @@
       "path": "custom/prusa.extrusion-3030-120.json",
       "holds": "module",
       "kind": "custom",
-      "title": "Extrusion 3030 × 120 (PAR-HWR-MK3-3030-120)",
+      "title": "Extrusion 3030 × 120",
       "summary": "Other · EN AC-51400-T5",
       "id": "prusa.extrusion-3030-120",
       "scope": "project"
@@ -825,7 +838,7 @@
       "path": "assets/models/e397dd7d6c18d53528a45faf1dae8a96.step",
       "holds": "asset",
       "kind": "model",
-      "title": "psu-cover-DELTA.step"
+      "title": "e397dd7d6c18d53528a45faf1dae8a96.step"
     },
     {
       "path": "assets/models/d8202696bdd15c759cfb5f4afc294f5e.stl",
@@ -849,7 +862,7 @@
       "path": "assets/models/dd675ba1439dce37d8e68689e0de913e.stl",
       "holds": "asset",
       "kind": "model",
-      "title": "LCD-cover-ORIGINAL-MK3.stl"
+      "title": "dd675ba1439dce37d8e68689e0de913e.stl"
     },
     {
       "path": "assets/models/8a9701789e07c3c08a210514f5821ab4.step",

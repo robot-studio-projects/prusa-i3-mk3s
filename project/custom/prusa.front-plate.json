@@ -5,7 +5,8 @@
   "category": "structure",
   "specs": {
     "material": "Aluminium 5052",
-    "volume_cm3": 50.76
+    "volume_cm3": 50.76,
+    "part_number": "RS-I3-002"
   },
   "geometry": {
     "primitives": [
@@ -101,7 +102,12 @@
         "op": "finish",
         "note": "Black anodise."
       }
-    ]
+    ],
+    "drawing": {
+      "title": {
+        "drawn": "Robot Studio"
+      }
+    }
   },
   "solid": {
     "features": [

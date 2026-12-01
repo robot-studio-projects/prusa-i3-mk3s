@@ -5,7 +5,8 @@
   "category": "custom",
   "specs": {
     "source_file": "Heatbed-cable-clip.stl",
-    "volume_cm3": 2.57
+    "volume_cm3": 2.57,
+    "part_number": "RS-I3-038"
   },
   "geometry": {
     "primitives": [
@@ -20,6 +21,41 @@
     ]
   },
   "description": "Imported from Heatbed-cable-clip.stl.",
+  "mass_g": 1.5,
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file Heatbed-cable-clip.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "tolerance": "c",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "drawing": {
+      "title": {
+        "drawn": "Robot Studio"
+      }
+    }
+  },
   "solid": {
     "features": [
       {
@@ -39,27 +75,5 @@
       "inertia": [82477.3, 128371.9, 162390.8, -3170.9, 2286.9, -8490.4],
       "triangles": 1408
     }
-  },
-  "manufacturing": {
-    "process": "3d-print",
-    "material": "PETG",
-    "fill": 0.45,
-    "note": "Prusa's file Heatbed-cable-clip.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
-    "print": {
-      "down": "-z",
-      "layer_mm": 0.2,
-      "walls": 2,
-      "infill": 0.2,
-      "pattern": "grid",
-      "supports": "none"
-    },
-    "steps": [
-      {
-        "op": "print",
-        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
-      }
-    ],
-    "tolerance": "c"
-  },
-  "mass_g": 1.5
+  }
 }

@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 1190.551 841.89] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 81027 >>
+<< /Length 81020 >>
 stream
 2.835 0 0 2.835 0 0 cm
 1 J 1 j
@@ -1473,9 +1473,9 @@ BT /F1 2.3 Tf 1 0 0 1 126 40.5 Tm (1.) Tj ET
 BT /F1 2.3 Tf 1 0 0 1 131 40.5 Tm (3D print \227 as modelled, its \226Z face on the bed \267 0.2 mm layers \267 2 walls \267 20 % grid) Tj ET
 BT /F1 2.3 Tf 1 0 0 1 131 37.2 Tm (infill \267 no supports \227 Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.) Tj ET
 BT /F1 1.7 Tf 1 0 0 1 231.5 20 Tm (PROJECT) Tj ET
-BT /F1 3 Tf 1 0 0 1 231.5 12.6 Tm (Original Prusa i3 MK3S+) Tj ET
+BT /F1 3 Tf 1 0 0 1 231.5 12.6 Tm (Robot Studio i3 MK3S+) Tj ET
 BT /F1 1.7 Tf 1 0 0 1 271.5 20 Tm (DRAWN BY) Tj ET
-BT /F1 3 Tf 1 0 0 1 271.5 12.6 Tm (\226) Tj ET
+BT /F1 3 Tf 1 0 0 1 271.5 12.6 Tm (Robot Studio) Tj ET
 BT /F1 1.7 Tf 1 0 0 1 297.5 20 Tm (SCALE) Tj ET
 BT /F1 3 Tf 1 0 0 1 297.5 12.6 Tm (2:1) Tj ET
 BT /F1 1.7 Tf 1 0 0 1 317.5 20 Tm (PROJECTION) Tj ET
@@ -1501,7 +1501,7 @@ BT /F1 3 Tf 1 0 0 1 391.5 25.6 Tm (1) Tj ET
 BT /F1 1.7 Tf 1 0 0 1 231.5 46 Tm (TITLE) Tj ET
 BT /F2 4.2 Tf 1 0 0 1 231.5 38.6 Tm (Y-belt-tensioner) Tj ET
 BT /F1 1.7 Tf 1 0 0 1 326.5 46 Tm (DRAWING NUMBER) Tj ET
-BT /F1 3 Tf 1 0 0 1 326.5 38.6 Tm (prusa.y-belt-tensioner) Tj ET
+BT /F1 3 Tf 1 0 0 1 326.5 38.6 Tm (RS-I3-011) Tj ET
 BT /F1 1.7 Tf 1 0 0 1 391.5 46 Tm (REVISION) Tj ET
 BT /F1 3 Tf 1 0 0 1 391.5 38.6 Tm (\226) Tj ET
 endstream
@@ -1522,11 +1522,11 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000259 00000 n 
-0000081339 00000 n 
-0000081436 00000 n 
-0000081538 00000 n 
+0000081332 00000 n 
+0000081429 00000 n 
+0000081531 00000 n 
 trailer
 << /Size 8 /Root 1 0 R /Info 7 0 R >>
 startxref
-81637
+81630
 %%EOF

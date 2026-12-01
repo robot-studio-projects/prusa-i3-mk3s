@@ -5,7 +5,8 @@
   "category": "custom",
   "specs": {
     "source_file": "z-axis-bottom.2.stl",
-    "volume_cm3": 23.8
+    "volume_cm3": 23.8,
+    "part_number": "RS-I3-013"
   },
   "geometry": {
     "primitives": [
@@ -20,6 +21,7 @@
     ]
   },
   "description": "Imported from z-axis-bottom.2.stl.",
+  "mass_g": 13.6,
   "ports": [
     {
       "id": "base",
@@ -46,6 +48,32 @@
       "axis": [0, 0, -1]
     }
   ],
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file z-axis-bottom.2.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "tolerance": "c",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "drawing": {
+      "title": {
+        "drawn": "Robot Studio"
+      }
+    }
+  },
   "solid": {
     "features": [
       {
@@ -65,27 +93,5 @@
       "inertia": [7579620.8, 7047656.7, 11325374.9, -154159, 1540884.5, 127527.5],
       "triangles": 4922
     }
-  },
-  "manufacturing": {
-    "process": "3d-print",
-    "material": "PETG",
-    "fill": 0.45,
-    "note": "Prusa's file z-axis-bottom.2.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
-    "print": {
-      "down": "-z",
-      "layer_mm": 0.2,
-      "walls": 2,
-      "infill": 0.2,
-      "pattern": "grid",
-      "supports": "none"
-    },
-    "steps": [
-      {
-        "op": "print",
-        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
-      }
-    ],
-    "tolerance": "c"
-  },
-  "mass_g": 13.6
+  }
 }

@@ -5,7 +5,8 @@
   "category": "custom",
   "specs": {
     "source_file": "fan-shroud.stp",
-    "volume_cm3": 3.42
+    "volume_cm3": 3.42,
+    "part_number": "RS-I3-028"
   },
   "geometry": {
     "primitives": [
@@ -48,7 +49,12 @@
         "op": "print",
         "note": "ASA or ABS, 0.2 mm layers, 20 % grid infill, no supports."
       }
-    ]
+    ],
+    "drawing": {
+      "title": {
+        "drawn": "Robot Studio"
+      }
+    }
   },
   "solid": {
     "features": [

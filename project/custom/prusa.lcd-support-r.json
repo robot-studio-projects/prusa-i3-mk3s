@@ -5,7 +5,8 @@
   "category": "custom",
   "specs": {
     "source_file": "lcd-supports.2.stl",
-    "volume_cm3": 13.66
+    "volume_cm3": 13.66,
+    "part_number": "RS-I3-042"
   },
   "geometry": {
     "primitives": [
@@ -40,6 +41,7 @@
     "material": "PETG",
     "fill": 0.45,
     "note": "Prusa's file lcd-supports.2.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "tolerance": "c",
     "print": {
       "down": "-z",
       "layer_mm": 0.2,
@@ -54,7 +56,11 @@
         "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
       }
     ],
-    "tolerance": "c"
+    "drawing": {
+      "title": {
+        "drawn": "Robot Studio"
+      }
+    }
   },
   "solid": {
     "features": [

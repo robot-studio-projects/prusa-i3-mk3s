@@ -9,9 +9,11 @@
         "label": "P38 · LCD-cover",
         "ids": ["P38"]
       },
-      "status": "queued",
+      "status": "done",
       "createdAt": "2026-12-01T09:08:24.982Z",
-      "sentAt": "2026-12-01T09:11:25.135Z"
+      "sentAt": "2026-12-01T09:11:25.135Z",
+      "takenAt": "2026-12-01T10:51:37.638Z",
+      "reply": "Done: the project is now Robot Studio i3 MK3S+. The LCD cover and the PSU cover carry the Robot Studio badge and name in place of Prusa's marks; every made part's drawing has a Robot Studio part number (RS-I3-001 to 043) and says Drawn: Robot Studio; the schematic title block is Robot Studio. No circuit board is designed here (the Einsy, LCD board and MK52 are bought), so there is no copper to mark. The README still credits the Original Prusa i3 MK3S+ as the source, with its links and the GPL."
     }
   ]
 }

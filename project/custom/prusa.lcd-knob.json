@@ -5,7 +5,8 @@
   "category": "custom",
   "specs": {
     "source_file": "LCD-knob.stp",
-    "volume_cm3": 2.3
+    "volume_cm3": 2.3,
+    "part_number": "RS-I3-040"
   },
   "geometry": {
     "primitives": [
@@ -34,6 +35,7 @@
     "material": "PETG",
     "fill": 0.45,
     "note": "Prusa's file LCD-knob.stp (STEP). Prusa prints the extruder parts in black.",
+    "tolerance": "c",
     "print": {
       "down": "-z",
       "layer_mm": 0.2,
@@ -48,7 +50,11 @@
         "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
       }
     ],
-    "tolerance": "c"
+    "drawing": {
+      "title": {
+        "drawn": "Robot Studio"
+      }
+    }
   },
   "solid": {
     "features": [

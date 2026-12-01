@@ -5,7 +5,8 @@
   "category": "custom",
   "specs": {
     "source_file": "extruder-cover.stp",
-    "volume_cm3": 13.49
+    "volume_cm3": 13.49,
+    "part_number": "RS-I3-023"
   },
   "geometry": {
     "primitives": [
@@ -20,6 +21,7 @@
     ]
   },
   "description": "Imported from extruder-cover.stp.",
+  "mass_g": 7.7,
   "ports": [
     {
       "id": "base",
@@ -34,6 +36,32 @@
       "axis": [1, 0, 0]
     }
   ],
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file extruder-cover.stp (STEP). Prusa prints the extruder parts in black.",
+    "tolerance": "c",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "drawing": {
+      "title": {
+        "drawn": "Robot Studio"
+      }
+    }
+  },
   "solid": {
     "features": [
       {
@@ -53,27 +81,5 @@
       "inertia": [2337095.2, 2967013.5, 4907377.4, -503209.5, -74873.9, 36902.3],
       "triangles": 6038
     }
-  },
-  "manufacturing": {
-    "process": "3d-print",
-    "material": "PETG",
-    "fill": 0.45,
-    "note": "Prusa's file extruder-cover.stp (STEP). Prusa prints the extruder parts in black.",
-    "print": {
-      "down": "-z",
-      "layer_mm": 0.2,
-      "walls": 2,
-      "infill": 0.2,
-      "pattern": "grid",
-      "supports": "none"
-    },
-    "steps": [
-      {
-        "op": "print",
-        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
-      }
-    ],
-    "tolerance": "c"
-  },
-  "mass_g": 7.7
+  }
 }
