@@ -1,0 +1,65 @@
+{
+  "id": "prusa.fs-lever",
+  "name": "FS-lever",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "fs-lever.stp",
+    "volume_cm3": 0.71
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [11.674999999999999, 20.766, 9.75]
+        },
+        "position": [4.0125, 6.867, -14.625],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from fs-lever.stp.",
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "ac25d8684727a090f4b32ed910264879.step"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "1df9225a104cf34d7ec48039",
+      "bounds": {
+        "min": [-1.825, -3.516, -19.5],
+        "max": [9.85, 17.25, -9.75]
+      },
+      "volume_mm3": 711.71,
+      "centerOfMass": [4.984, 5.5, -15.139],
+      "inertia": [26949.4, 10265.1, 25939.9, 5395.8, -1258.7, 2984.9],
+      "triangles": 936
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file fs-lever.stp (STEP). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 0.4
+}

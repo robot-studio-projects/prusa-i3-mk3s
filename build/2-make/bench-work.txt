@@ -1,0 +1,20 @@
+Original Prusa i3 MK3S+ — bench work
+What is done to the made parts after the machine that shaped them, by kind of work.
+
+Tools: M3 tap · tap drill Ø2.5
+
+Thread
+     2 × Extrusion 3030 × 120 (PAR-HWR-MK3-3030-120) — Tap all four Ø4.2 corner holes M5, 20 mm deep, at both ends.
+     2 × Extrusion 3030 × 205 (PAR-HWR-MK3-3030-205) — Tap all four Ø4.2 corner holes M5, 20 mm deep, at both ends.
+     1 × Y carriage — Tap the nine heatbed holes and the two belt holder holes M3.  [M3 tap · tap drill Ø2.5]
+Deburr
+     1 × Main frame (Z frame)
+     1 × Y carriage
+     1 × Y-frame front plate
+     1 × Y-frame rear plate
+Finish
+     2 × Extrusion 3030 × 120 (PAR-HWR-MK3-3030-120) — Black anodise.
+     2 × Extrusion 3030 × 205 (PAR-HWR-MK3-3030-205) — Black anodise.
+     1 × Main frame (Z frame) — Black anodise.
+     1 × Y-frame front plate — Black anodise.
+     1 × Y-frame rear plate — Black anodise.

@@ -1,0 +1,872 @@
+{
+  "format": "robot-studio-package/1",
+  "schema": "robot-studio/1",
+  "generator": "Robot Studio 0.1.0",
+  "project": {
+    "id": "s3ua6t25hywy",
+    "name": "Original Prusa i3 MK3S+",
+    "description": "The Original Prusa i3 MK3S+ 3D printer built in Robot Studio from Prusa's open-source repository (prusa3d/Original-Prusa-i3, MK3S branch): printed parts from Prusa's STEP and STL files, frame plates from their DXF drawings, travel and drives from Prusa Firmware 3.14.1. X 255, Y 216.5 and Z 210 mm of travel; Einsy RAMBo, 24 V PSU, MK52 heatbed, E3D V6 hotend, SuperPINDA.",
+    "createdAt": "2026-11-30T17:54:16.450Z",
+    "updatedAt": "2026-12-01T08:46:13.113Z"
+  },
+  "files": [
+    {
+      "path": "mechanical/assembly.json",
+      "holds": "project",
+      "kind": "assembly",
+      "title": "Assembly",
+      "summary": "95 parts in 9 sub-assemblies"
+    },
+    {
+      "path": "mechanical/mates.json",
+      "holds": "project",
+      "kind": "mates",
+      "title": "Mates and joints",
+      "summary": "94 mates, 3 joints"
+    },
+    {
+      "path": "electrical/schematic/nets.json",
+      "holds": "project",
+      "kind": "nets",
+      "title": "Netlist",
+      "summary": "32 nets"
+    },
+    {
+      "path": "electrical/schematic/sheet.json",
+      "holds": "parts",
+      "kind": "schematic",
+      "title": "Schematic sheet",
+      "summary": "11 symbols"
+    },
+    {
+      "path": "electrical/pcb/board.json",
+      "holds": "project",
+      "kind": "pcb",
+      "title": "Board",
+      "summary": "100 × 80 mm · 0 footprints · 0 tracks"
+    },
+    {
+      "path": "controls/controls.json",
+      "holds": "project",
+      "kind": "controls",
+      "title": "Controls",
+      "summary": "0 controls"
+    },
+    {
+      "path": "custom/prusa.y-motor-holder.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Y-motor-holder",
+      "summary": "3D print · PETG",
+      "id": "prusa.y-motor-holder",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.y-belt-idler.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Y-belt-idler",
+      "summary": "3D print · PETG",
+      "id": "prusa.y-belt-idler",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.y-rod-holder.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Y-rod-holder",
+      "summary": "3D print · PETG",
+      "id": "prusa.y-rod-holder",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.y-belt-holder.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Y-belt-holder",
+      "summary": "3D print · PETG",
+      "id": "prusa.y-belt-holder",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.y-belt-tensioner.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Y-belt-tensioner",
+      "summary": "3D print · PETG",
+      "id": "prusa.y-belt-tensioner",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.z-axis-bottom-l.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Z-axis-bottom (left)",
+      "summary": "3D print · PETG",
+      "id": "prusa.z-axis-bottom-l",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.z-axis-bottom-r.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Z-axis-bottom (right)",
+      "summary": "3D print · PETG",
+      "id": "prusa.z-axis-bottom-r",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.z-axis-top-l.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Z-axis-top (left)",
+      "summary": "3D print · PETG",
+      "id": "prusa.z-axis-top-l",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.z-axis-top-r.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Z-axis-top (right)",
+      "summary": "3D print · PETG",
+      "id": "prusa.z-axis-top-r",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.z-screw-cover.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Z-screw-cover",
+      "summary": "3D print · PETG",
+      "id": "prusa.z-screw-cover",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.x-end-motor.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "X-end-motor",
+      "summary": "3D print · PETG",
+      "id": "prusa.x-end-motor",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.x-end-idler.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "X-end-idler",
+      "summary": "3D print · PETG",
+      "id": "prusa.x-end-idler",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.x-carriage.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "X-carriage",
+      "summary": "3D print · PETG",
+      "id": "prusa.x-carriage",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.x-carriage-back.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "X-carriage-back",
+      "summary": "3D print · PETG",
+      "id": "prusa.x-carriage-back",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.cable-holder.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Cable-holder",
+      "summary": "3D print · PETG",
+      "id": "prusa.cable-holder",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.extruder-body.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Extruder-body",
+      "summary": "3D print · PETG",
+      "id": "prusa.extruder-body",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.extruder-cover.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Extruder-cover",
+      "summary": "3D print · PETG",
+      "id": "prusa.extruder-cover",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.extruder-idler.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Extruder-idler",
+      "summary": "3D print · PETG",
+      "id": "prusa.extruder-idler",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.extruder-motor-plate.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Extruder-motor-plate",
+      "summary": "3D print · PETG",
+      "id": "prusa.extruder-motor-plate",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.fs-cover.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "FS-cover",
+      "summary": "3D print · PETG",
+      "id": "prusa.fs-cover",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.fs-lever.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "FS-lever",
+      "summary": "3D print · PETG",
+      "id": "prusa.fs-lever",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.fan-shroud.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Fan-shroud",
+      "summary": "3D print · PETG",
+      "id": "prusa.fan-shroud",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.print-fan-support.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Print-fan-support",
+      "summary": "3D print · PETG",
+      "id": "prusa.print-fan-support",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.extruder-cable-clip.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Extruder-cable-clip",
+      "summary": "3D print · PETG",
+      "id": "prusa.extruder-cable-clip",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.einsy-base.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Einsy-base",
+      "summary": "3D print · PETG",
+      "id": "prusa.einsy-base",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.einsy-doors.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Einsy-doors",
+      "summary": "3D print · PETG",
+      "id": "prusa.einsy-doors",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.einsy-hinge-a.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Einsy-hinge (upper)",
+      "summary": "3D print · PETG",
+      "id": "prusa.einsy-hinge-a",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.einsy-hinge-b.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Einsy-hinge (lower)",
+      "summary": "3D print · PETG",
+      "id": "prusa.einsy-hinge-b",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.psu-cover.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "PSU-cover (Delta)",
+      "summary": "3D print · PETG",
+      "id": "prusa.psu-cover",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.heatbed-cable-cover.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Heatbed-cable-cover",
+      "summary": "3D print · PETG",
+      "id": "prusa.heatbed-cable-cover",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.heatbed-cable-cover-clip.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Heatbed-cable-cover-clip",
+      "summary": "3D print · PETG",
+      "id": "prusa.heatbed-cable-cover-clip",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.heatbed-cable-clip.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Heatbed-cable-clip",
+      "summary": "3D print · PETG",
+      "id": "prusa.heatbed-cable-clip",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.lcd-cover.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "LCD-cover",
+      "summary": "3D print · PETG",
+      "id": "prusa.lcd-cover",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.lcd-knob.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "LCD-knob",
+      "summary": "3D print · PETG",
+      "id": "prusa.lcd-knob",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.lcd-support-l.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "LCD-support (right)",
+      "summary": "3D print · PETG",
+      "id": "prusa.lcd-support-l",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.lcd-support-r.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "LCD-support (left, SD shield)",
+      "summary": "3D print · PETG",
+      "id": "prusa.lcd-support-r",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.spool-holder.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Spool-holder",
+      "summary": "3D print · PETG",
+      "id": "prusa.spool-holder",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.extrusion-3030-205.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Extrusion 3030 × 205 (PAR-HWR-MK3-3030-205)",
+      "summary": "Other · EN AC-51400-T5",
+      "id": "prusa.extrusion-3030-205",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.extrusion-3030-120.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Extrusion 3030 × 120 (PAR-HWR-MK3-3030-120)",
+      "summary": "Other · EN AC-51400-T5",
+      "id": "prusa.extrusion-3030-120",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.front-plate.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Y-frame front plate",
+      "summary": "Laser cut · Aluminium 5052",
+      "id": "prusa.front-plate",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.rear-plate.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Y-frame rear plate",
+      "summary": "Laser cut · Aluminium 5052",
+      "id": "prusa.rear-plate",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.frame.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Main frame (Z frame)",
+      "summary": "Laser cut · Aluminium 5052",
+      "id": "prusa.frame",
+      "scope": "project"
+    },
+    {
+      "path": "custom/prusa.y-carriage.json",
+      "holds": "module",
+      "kind": "custom",
+      "title": "Y carriage",
+      "summary": "Laser cut · Aluminium 5052",
+      "id": "prusa.y-carriage",
+      "scope": "project"
+    },
+    {
+      "path": "library/linear/prusa.rod-8x370.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "Smooth rod Ø8 × 370 (X axis)",
+      "summary": "Linear motion",
+      "id": "prusa.rod-8x370",
+      "scope": "project"
+    },
+    {
+      "path": "library/linear/prusa.rod-8x330.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "Smooth rod Ø8 × 330 (Y axis)",
+      "summary": "Linear motion",
+      "id": "prusa.rod-8x330",
+      "scope": "project"
+    },
+    {
+      "path": "library/linear/prusa.rod-8x320.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "Smooth rod Ø8 × 320 (Z axis)",
+      "summary": "Linear motion",
+      "id": "prusa.rod-8x320",
+      "scope": "project"
+    },
+    {
+      "path": "library/motor/prusa.z-motor.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "Z motor with Tr8×8 lead screw",
+      "summary": "Motors",
+      "id": "prusa.z-motor",
+      "scope": "project"
+    },
+    {
+      "path": "library/power/prusa.mk52.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "Magnetic heatbed MK52 24 V",
+      "summary": "Power",
+      "id": "prusa.mk52",
+      "scope": "project"
+    },
+    {
+      "path": "library/structure/prusa.steel-sheet.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "Spring steel sheet with PEI 254 × 241",
+      "summary": "Structure",
+      "id": "prusa.steel-sheet",
+      "scope": "project"
+    },
+    {
+      "path": "library/fastener/prusa.heatbed-spacer.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "Heatbed spacer Ø6 × 5",
+      "summary": "Fasteners",
+      "id": "prusa.heatbed-spacer",
+      "scope": "project"
+    },
+    {
+      "path": "library/custom/prusa.hotend-v6.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "E3D V6 hotend (Prusa edition), 0.4 nozzle",
+      "summary": "Custom parts",
+      "id": "prusa.hotend-v6",
+      "scope": "project"
+    },
+    {
+      "path": "library/sensor/prusa.superpinda.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "SuperPINDA probe",
+      "summary": "Sensors",
+      "id": "prusa.superpinda",
+      "scope": "project"
+    },
+    {
+      "path": "library/custom/prusa.fan-4010.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "Noctua NF-A4x10 5V (hotend fan)",
+      "summary": "Custom parts",
+      "id": "prusa.fan-4010",
+      "scope": "project"
+    },
+    {
+      "path": "library/transmission/prusa.belt-y.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "GT2 belt 6 mm, Y axis (650 mm)",
+      "summary": "Transmission",
+      "id": "prusa.belt-y",
+      "scope": "project"
+    },
+    {
+      "path": "library/transmission/prusa.belt-x.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "GT2 belt 6 mm, X axis (850 mm)",
+      "summary": "Transmission",
+      "id": "prusa.belt-x",
+      "scope": "project"
+    },
+    {
+      "path": "library/controller/prusa.einsy.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "Einsy RAMBo 1.1a",
+      "summary": "Controllers",
+      "id": "prusa.einsy",
+      "scope": "project"
+    },
+    {
+      "path": "library/power/prusa.psu.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "Delta 24 V 240 W power supply",
+      "summary": "Power",
+      "id": "prusa.psu",
+      "scope": "project"
+    },
+    {
+      "path": "library/display/prusa.lcd-board.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "LCD controller 20×4 with encoder and SD",
+      "summary": "Displays",
+      "id": "prusa.lcd-board",
+      "scope": "project"
+    },
+    {
+      "path": "library/structure/prusa.rubber-foot.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "Rubber foot (anti-vibration)",
+      "summary": "Structure",
+      "id": "prusa.rubber-foot",
+      "scope": "project"
+    },
+    {
+      "path": "library/fastener/prusa.u-bolt.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "U-bolt M3 for LM8UU",
+      "summary": "Fasteners",
+      "id": "prusa.u-bolt",
+      "scope": "project"
+    },
+    {
+      "path": "library/motor/motor.stepper.nema17-20.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "NEMA 17 pancake stepper 42×20 mm",
+      "summary": "Motors",
+      "id": "motor.stepper.nema17-20",
+      "scope": "library"
+    },
+    {
+      "path": "library/motor/motor.stepper.nema17-40.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "NEMA 17 stepper 42×40 mm (17HS4401)",
+      "summary": "Motors",
+      "id": "motor.stepper.nema17-40",
+      "scope": "library"
+    },
+    {
+      "path": "library/bearing/bearing.ball.f623zz.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "F623ZZ flanged ball bearing 3×10×4",
+      "summary": "Bearings",
+      "id": "bearing.ball.f623zz",
+      "scope": "library"
+    },
+    {
+      "path": "library/bearing/bearing.linear.lm8uu.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "LM8UU linear ball bearing 8×15×24",
+      "summary": "Bearings",
+      "id": "bearing.linear.lm8uu",
+      "scope": "library"
+    },
+    {
+      "path": "library/transmission/transmission.pulley.gt2-16t-b5.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "GT2 pulley 16T, bore 5 mm",
+      "summary": "Transmission",
+      "id": "transmission.pulley.gt2-16t-b5",
+      "scope": "library"
+    },
+    {
+      "path": "library/transmission/transmission.leadscrew.t8-nut.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "T8×8 brass flange nut",
+      "summary": "Transmission",
+      "id": "transmission.leadscrew.t8-nut",
+      "scope": "library"
+    },
+    {
+      "path": "assets/models/96ef4a393e2539f1c1f1ccce5949967d.step",
+      "holds": "asset",
+      "kind": "model",
+      "title": "y-motor-holder.stp"
+    },
+    {
+      "path": "assets/models/a64d84867e3853f9a7432b2183b108e6.step",
+      "holds": "asset",
+      "kind": "model",
+      "title": "y-belt-idler.stp"
+    },
+    {
+      "path": "assets/models/811c1e67ee57dd6fc6e3520447afcfbe.step",
+      "holds": "asset",
+      "kind": "model",
+      "title": "y-rod-holder.stp"
+    },
+    {
+      "path": "assets/models/f42fef3afcc52aa1acc9f3871b20062f.step",
+      "holds": "asset",
+      "kind": "model",
+      "title": "y-belt-holder.stp"
+    },
+    {
+      "path": "assets/models/37a519b14f2fa4eded41e24fd47869a1.step",
+      "holds": "asset",
+      "kind": "model",
+      "title": "y-belt-tensioner.stp"
+    },
+    {
+      "path": "assets/models/2b242c366c8fe100cce446ced1b5d3b5.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "z-axis-bottom.1.stl"
+    },
+    {
+      "path": "assets/models/09d3193e639ece5106855c0dad0595e7.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "z-axis-bottom.2.stl"
+    },
+    {
+      "path": "assets/models/d117a679d9150852f3c86dd363d5273a.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "z-axis-top.1.stl"
+    },
+    {
+      "path": "assets/models/6e2e3f85016b4b9191330a4e72f40912.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "z-axis-top.2.stl"
+    },
+    {
+      "path": "assets/models/2f926271157dcb35bc7d35583abb2274.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "z-screw-cover.stl"
+    },
+    {
+      "path": "assets/models/df3ddb666f4549673fbbffe1629a51f9.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "x-end-motor.stl"
+    },
+    {
+      "path": "assets/models/2240ee5c24d9cc20dad80b31d0e3e6bc.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "x-end-idler.stl"
+    },
+    {
+      "path": "assets/models/e2f2a83ef59ebf6464708cabaa593d9a.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "x-carriage.stl"
+    },
+    {
+      "path": "assets/models/17a2a8f39fde6814757c14248a778a87.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "x-carriage-back.stl"
+    },
+    {
+      "path": "assets/models/c43c402b4032f400d043dcef0354f6f8.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "cable-holder.stl"
+    },
+    {
+      "path": "assets/models/2fb2879ee5e7993de2fe7c820cd29745.step",
+      "holds": "asset",
+      "kind": "model",
+      "title": "extruder-body.stp"
+    },
+    {
+      "path": "assets/models/fe350a14419ca5035655a260a92da922.step",
+      "holds": "asset",
+      "kind": "model",
+      "title": "extruder-cover.stp"
+    },
+    {
+      "path": "assets/models/e8fd6cb486ace10d7815f5806fc87518.step",
+      "holds": "asset",
+      "kind": "model",
+      "title": "extruder-idler.stp"
+    },
+    {
+      "path": "assets/models/1b251185ba682c8d1e1ec45c84ad88d9.step",
+      "holds": "asset",
+      "kind": "model",
+      "title": "extruder-motor-plate.stp"
+    },
+    {
+      "path": "assets/models/5f06c15e08e6b4e0120b43d2484dc214.step",
+      "holds": "asset",
+      "kind": "model",
+      "title": "fs-cover.stp"
+    },
+    {
+      "path": "assets/models/ac25d8684727a090f4b32ed910264879.step",
+      "holds": "asset",
+      "kind": "model",
+      "title": "fs-lever.stp"
+    },
+    {
+      "path": "assets/models/351e6a6b70abaf6a0d9817a35d6acb0f.step",
+      "holds": "asset",
+      "kind": "model",
+      "title": "fan-shroud.stp"
+    },
+    {
+      "path": "assets/models/a4f99127f86d2cf2dfd443146d6b3384.step",
+      "holds": "asset",
+      "kind": "model",
+      "title": "print-fan-support.stp"
+    },
+    {
+      "path": "assets/models/b66e9aa3b144a1dca7ab729b9b054753.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "Extruder-cable-clip.stl"
+    },
+    {
+      "path": "assets/models/9964f258a405a4373b1cc94dc42ae5bb.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "Einsy-base.stl"
+    },
+    {
+      "path": "assets/models/7e7e60fc229d46b133dcbd6f5b253a43.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "Einsy-doors.stl"
+    },
+    {
+      "path": "assets/models/95fb3c385a8b52abced571b54217ee29.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "Einsy-hinges.1.stl"
+    },
+    {
+      "path": "assets/models/c0ee0336888d4cb8c8ad1bd1c77cdc96.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "Einsy-hinges.2.stl"
+    },
+    {
+      "path": "assets/models/e397dd7d6c18d53528a45faf1dae8a96.step",
+      "holds": "asset",
+      "kind": "model",
+      "title": "psu-cover-DELTA.step"
+    },
+    {
+      "path": "assets/models/d8202696bdd15c759cfb5f4afc294f5e.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "heatbed-cable-cover.stl"
+    },
+    {
+      "path": "assets/models/99e84404833321f49795983bd3ef78d3.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "heatbed-cable-cover-clip.stl"
+    },
+    {
+      "path": "assets/models/0a093f996cefb3c5ab6e609828dcf3fd.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "Heatbed-cable-clip.stl"
+    },
+    {
+      "path": "assets/models/dd675ba1439dce37d8e68689e0de913e.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "LCD-cover-ORIGINAL-MK3.stl"
+    },
+    {
+      "path": "assets/models/8a9701789e07c3c08a210514f5821ab4.step",
+      "holds": "asset",
+      "kind": "model",
+      "title": "LCD-knob.stp"
+    },
+    {
+      "path": "assets/models/e99e6dd17b29d43503f84f7952b74b54.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "lcd-supports.1.stl"
+    },
+    {
+      "path": "assets/models/75884c14bd77485c791d5ba7f80a2337.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "lcd-supports.2.stl"
+    },
+    {
+      "path": "assets/models/00b7da75b5ea8e548560ff0654f758f2.stl",
+      "holds": "asset",
+      "kind": "model",
+      "title": "Spool-holder.stl"
+    }
+  ]
+}

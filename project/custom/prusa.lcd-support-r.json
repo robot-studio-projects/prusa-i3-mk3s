@@ -1,0 +1,79 @@
+{
+  "id": "prusa.lcd-support-r",
+  "name": "LCD-support (left, SD shield)",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "lcd-supports.2.stl",
+    "volume_cm3": 13.66
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [65.69200000000001, 47.48, 20]
+        },
+        "position": [-28.654, 22.929, 10],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from lcd-supports.2.stl.",
+  "mass_g": 7.8,
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_lcd_board",
+      "kind": "face",
+      "position": [-18.137, 23.936, -55],
+      "axis": [0.7071067811865475, 0.7071067811865475, 0]
+    }
+  ],
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file lcd-supports.2.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "75884c14bd77485c791d5ba7f80a2337.stl"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "d7af85316b83565fac3a527f",
+      "bounds": {
+        "min": [-61.5, -0.811, 0],
+        "max": [4.192, 46.669, 20]
+      },
+      "volume_mm3": 13660.1,
+      "centerOfMass": [-34.088, 18.253, 5.651],
+      "inertia": [2184997.3, 3617608.8, 5405826, 1519195, -105909.4, -16024.4],
+      "triangles": 912
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "parts": {
+    "M1": {
+      "schematic": {
+        "x": 1140,
+        "y": 40
+      },
+      "schematicEditedAt": "2026-12-01T08:07:47.712Z"
+    },
+    "PS1": {
+      "schematicEditedAt": "2026-12-01T08:08:44.844Z"
+    },
+    "M2": {
+      "schematicEditedAt": "2026-12-01T08:07:48.134Z"
+    },
+    "M3": {
+      "schematicEditedAt": "2026-12-01T08:07:48.134Z"
+    },
+    "M4": {
+      "schematic": {
+        "x": 1140,
+        "y": 320
+      },
+      "schematicEditedAt": "2026-12-01T08:07:47.300Z"
+    },
+    "P25": {
+      "schematicEditedAt": "2026-12-01T08:08:44.736Z"
+    },
+    "S1": {
+      "schematicEditedAt": "2026-12-01T08:08:44.629Z"
+    },
+    "M5": {
+      "schematic": {
+        "x": 1140,
+        "y": 600
+      },
+      "schematicEditedAt": "2026-12-01T08:07:48.563Z"
+    },
+    "P30": {
+      "schematicEditedAt": "2026-12-01T08:08:44.520Z"
+    },
+    "U1": {
+      "schematic": {
+        "x": 420,
+        "y": 40
+      },
+      "schematicEditedAt": "2026-12-01T08:08:44.424Z"
+    },
+    "PS2": {
+      "schematic": {
+        "x": 80,
+        "y": 80
+      },
+      "schematicEditedAt": "2026-12-01T08:08:44.322Z"
+    }
+  }
+}

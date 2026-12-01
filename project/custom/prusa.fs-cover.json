@@ -1,0 +1,73 @@
+{
+  "id": "prusa.fs-cover",
+  "name": "FS-cover",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "fs-cover.stp",
+    "volume_cm3": 2.61
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [36, 28, 4]
+        },
+        "position": [-4.25, 31, 6],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from fs-cover.stp.",
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "5f06c15e08e6b4e0120b43d2484dc214.step"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "fc756e3a988c321146a06116",
+      "bounds": {
+        "min": [-22.25, 17, 4],
+        "max": [13.75, 45, 8]
+      },
+      "volume_mm3": 2612.7,
+      "centerOfMass": [-3.486, 30.987, 5.898],
+      "inertia": [177652.1, 246046.5, 416365.5, 7881.5, 2482, -1194],
+      "triangles": 2092
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file fs-cover.stp (STEP). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 1.5
+}

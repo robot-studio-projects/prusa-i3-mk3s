@@ -1,0 +1,253 @@
+{
+  "id": "prusa.einsy",
+  "name": "Einsy RAMBo 1.1a",
+  "domain": "electromechanical",
+  "category": "controller",
+  "specs": {
+    "mcu": "ATmega2560",
+    "drivers": "4 × TMC2130",
+    "input_V": 24,
+    "mount_holes": "4 × M3, 95 × 61 mm"
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [105, 75, 1.6]
+        },
+        "position": [0, 0, 0.8],
+        "color": "#1f5130"
+      },
+      {
+        "shape": {
+          "type": "box",
+          "size": [60, 50, 10]
+        },
+        "position": [-10, 0, 6.6],
+        "color": "#2b2e33"
+      }
+    ]
+  },
+  "description": "Ultimachine Einsy RAMBo 1.1a: ATmega2560 at 16 MHz, four Trinamic TMC2130 stepper drivers (SPI, StallGuard sensorless homing), MOSFETs for hotend, bed and fans, 24 V. Runs Prusa Firmware (MK3S variant). Board size and connector positions approximate.",
+  "group": "electronics",
+  "mass_g": 80,
+  "pins": [
+    {
+      "id": "VIN_24V",
+      "name": "VIN_24V",
+      "kind": "power_in",
+      "vmin": 12,
+      "vmax": 24
+    },
+    {
+      "id": "GND",
+      "name": "GND",
+      "kind": "ground"
+    },
+    {
+      "id": "BED_VIN_24V",
+      "name": "BED_VIN_24V",
+      "kind": "power_in",
+      "vmin": 12,
+      "vmax": 24
+    },
+    {
+      "id": "BED_GND",
+      "name": "BED_GND",
+      "kind": "ground"
+    },
+    {
+      "id": "X_1A",
+      "name": "X_1A",
+      "kind": "output"
+    },
+    {
+      "id": "X_1B",
+      "name": "X_1B",
+      "kind": "output"
+    },
+    {
+      "id": "X_2A",
+      "name": "X_2A",
+      "kind": "output"
+    },
+    {
+      "id": "X_2B",
+      "name": "X_2B",
+      "kind": "output"
+    },
+    {
+      "id": "Y_1A",
+      "name": "Y_1A",
+      "kind": "output"
+    },
+    {
+      "id": "Y_1B",
+      "name": "Y_1B",
+      "kind": "output"
+    },
+    {
+      "id": "Y_2A",
+      "name": "Y_2A",
+      "kind": "output"
+    },
+    {
+      "id": "Y_2B",
+      "name": "Y_2B",
+      "kind": "output"
+    },
+    {
+      "id": "Z_1A",
+      "name": "Z_1A",
+      "kind": "output"
+    },
+    {
+      "id": "Z_1B",
+      "name": "Z_1B",
+      "kind": "output"
+    },
+    {
+      "id": "Z_2A",
+      "name": "Z_2A",
+      "kind": "output"
+    },
+    {
+      "id": "Z_2B",
+      "name": "Z_2B",
+      "kind": "output"
+    },
+    {
+      "id": "E_1A",
+      "name": "E_1A",
+      "kind": "output"
+    },
+    {
+      "id": "E_1B",
+      "name": "E_1B",
+      "kind": "output"
+    },
+    {
+      "id": "E_2A",
+      "name": "E_2A",
+      "kind": "output"
+    },
+    {
+      "id": "E_2B",
+      "name": "E_2B",
+      "kind": "output"
+    },
+    {
+      "id": "HOTEND_HEAT+",
+      "name": "HOTEND_HEAT+",
+      "kind": "output"
+    },
+    {
+      "id": "HOTEND_HEAT-",
+      "name": "HOTEND_HEAT-",
+      "kind": "output"
+    },
+    {
+      "id": "BED_HEAT+",
+      "name": "BED_HEAT+",
+      "kind": "output"
+    },
+    {
+      "id": "BED_HEAT-",
+      "name": "BED_HEAT-",
+      "kind": "output"
+    },
+    {
+      "id": "THERM0",
+      "name": "THERM0",
+      "kind": "input"
+    },
+    {
+      "id": "THERM_BED",
+      "name": "THERM_BED",
+      "kind": "input"
+    },
+    {
+      "id": "THERM_PINDA",
+      "name": "THERM_PINDA",
+      "kind": "input"
+    },
+    {
+      "id": "THERM_GND",
+      "name": "THERM_GND",
+      "kind": "ground"
+    },
+    {
+      "id": "FAN0+",
+      "name": "FAN0+",
+      "kind": "power_out",
+      "voltage": 5
+    },
+    {
+      "id": "FAN0-",
+      "name": "FAN0-",
+      "kind": "passive"
+    },
+    {
+      "id": "FAN0_TACH",
+      "name": "FAN0_TACH",
+      "kind": "input"
+    },
+    {
+      "id": "FAN1+",
+      "name": "FAN1+",
+      "kind": "power_out",
+      "voltage": 5
+    },
+    {
+      "id": "FAN1-",
+      "name": "FAN1-",
+      "kind": "passive"
+    },
+    {
+      "id": "FAN1_TACH",
+      "name": "FAN1_TACH",
+      "kind": "input"
+    },
+    {
+      "id": "PINDA_5V",
+      "name": "PINDA_5V",
+      "kind": "power_out",
+      "voltage": 5
+    },
+    {
+      "id": "PINDA_GND",
+      "name": "PINDA_GND",
+      "kind": "ground"
+    },
+    {
+      "id": "PINDA_OUT",
+      "name": "PINDA_OUT",
+      "kind": "input"
+    },
+    {
+      "id": "IR_5V",
+      "name": "IR_5V",
+      "kind": "power_out",
+      "voltage": 5
+    },
+    {
+      "id": "IR_GND",
+      "name": "IR_GND",
+      "kind": "ground"
+    },
+    {
+      "id": "IR_OUT",
+      "name": "IR_OUT",
+      "kind": "input"
+    }
+  ],
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "transmission.leadscrew.t8-nut",
+  "name": "T8×8 brass flange nut",
+  "domain": "mechanical",
+  "category": "transmission",
+  "subcategory": "Lead screw",
+  "description": "Brass nut for Tr8×8 lead screws: Ø22 mm flange with four M3 holes on Ø16 mm, Ø10.2 mm body, 15 mm long.",
+  "tags": ["lead screw nut", "t8"],
+  "specs": {
+    "thread": "Tr8×8",
+    "flange_diameter_mm": 22,
+    "body_diameter_mm": 10.2,
+    "length_mm": 15,
+    "mount": "4× M3 on Ø16 mm"
+  },
+  "mass_g": 14,
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "extrude",
+          "points": [
+            [11, 0],
+            [10.865, 1.721],
+            [10.462, 3.399],
+            [9.801, 4.994],
+            [8.899, 6.466],
+            [7.778, 7.778],
+            [6.466, 8.899],
+            [4.994, 9.801],
+            [3.399, 10.462],
+            [1.721, 10.865],
+            [0, 11],
+            [-1.721, 10.865],
+            [-3.399, 10.462],
+            [-4.994, 9.801],
+            [-6.466, 8.899],
+            [-7.778, 7.778],
+            [-8.899, 6.466],
+            [-9.801, 4.994],
+            [-10.462, 3.399],
+            [-10.865, 1.721],
+            [-11, 0],
+            [-10.865, -1.721],
+            [-10.462, -3.399],
+            [-9.801, -4.994],
+            [-8.899, -6.466],
+            [-7.778, -7.778],
+            [-6.466, -8.899],
+            [-4.994, -9.801],
+            [-3.399, -10.462],
+            [-1.721, -10.865],
+            [0, -11],
+            [1.721, -10.865],
+            [3.399, -10.462],
+            [4.994, -9.801],
+            [6.466, -8.899],
+            [7.778, -7.778],
+            [8.899, -6.466],
+            [9.801, -4.994],
+            [10.462, -3.399],
+            [10.865, -1.721]
+          ],
+          "height": 3.5,
+          "circles": [
+            [0, 0, 4],
+            [8, 0, 1.75],
+            [-8, 0, 1.75],
+            [0, 8, 1.75],
+            [0, -8, 1.75]
+          ]
+        },
+        "position": [0, 0, 1.75],
+        "color": "#c9a24a",
+        "material": "metal"
+      },
+      {
+        "shape": {
+          "type": "tube",
+          "outerRadius": 5.1,
+          "innerRadius": 4,
+          "height": 10
+        },
+        "position": [0, 0, 8.5],
+        "color": "#c9a24a",
+        "material": "metal"
+      },
+      {
+        "shape": {
+          "type": "tube",
+          "outerRadius": 5.1,
+          "innerRadius": 4,
+          "height": 1.5
+        },
+        "position": [0, 0, -0.75],
+        "color": "#c9a24a",
+        "material": "metal"
+      }
+    ]
+  },
+  "ports": [
+    {
+      "id": "bore",
+      "kind": "bore",
+      "position": [0, 0, 0],
+      "axis": [0, 0, 1],
+      "diameter": 8,
+      "length": 15
+    },
+    {
+      "id": "flange",
+      "kind": "face",
+      "position": [0, 0, 3.5],
+      "axis": [0, 0, 1]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "prusa.lcd-cover",
+  "name": "LCD-cover",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "LCD-cover-ORIGINAL-MK3.stl",
+    "volume_cm3": 44.47
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [155, 70.65599999999999, 26]
+        },
+        "position": [0.5, 20.727999999999998, 13],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from LCD-cover-ORIGINAL-MK3.stl.",
+  "mass_g": 25.4,
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_lcd_knob",
+      "kind": "face",
+      "position": [62.5, 21.0004, -1.4998],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file LCD-cover-ORIGINAL-MK3.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "dd675ba1439dce37d8e68689e0de913e.stl"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "93dc1b900f270b6a5c787689",
+      "bounds": {
+        "min": [-77, -14.6, 0],
+        "max": [78, 56.056, 26]
+      },
+      "volume_mm3": 44470.06,
+      "centerOfMass": [5.992, 20.28, 9.103],
+      "inertia": [32986397.3, 136211196.5, 164564707.3, -5422007.4, 171935.7, 2665674.8],
+      "triangles": 3960
+    }
+  }
+}

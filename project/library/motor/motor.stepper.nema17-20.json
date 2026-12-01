@@ -1,0 +1,164 @@
+{
+  "id": "motor.stepper.nema17-20",
+  "name": "NEMA 17 pancake stepper 42×20 mm",
+  "domain": "electromechanical",
+  "category": "motor",
+  "subcategory": "Stepper",
+  "standard": "NEMA ICS 16",
+  "description": "Bipolar hybrid stepper, 1.8°/step (200 steps/rev), NEMA 17 frame. Needs a stepper driver (A4988, DRV8825, TMC2209 …).",
+  "tags": ["stepper", "nema17", "bipolar", "استپر", "موتور"],
+  "specs": {
+    "frame_mm": 42.3,
+    "body_length_mm": 20,
+    "shaft_diameter_mm": 5,
+    "shaft_length_mm": 20,
+    "pilot_diameter_mm": 22,
+    "mount_hole_pitch_mm": 31,
+    "mount_thread": "M3",
+    "step_angle_deg": 1.8,
+    "holding_torque_Nm": 0.13,
+    "rated_current_A": 1,
+    "phase_resistance_ohm": 3.5
+  },
+  "mass_g": 140,
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [42.3, 42.3, 4.4]
+        },
+        "position": [0, 0, -2.2],
+        "color": "#c9cdd3",
+        "material": "metal"
+      },
+      {
+        "shape": {
+          "type": "box",
+          "size": [41.699999999999996, 41.699999999999996, 11.2]
+        },
+        "position": [0, 0, -10],
+        "color": "#1b1c20",
+        "material": "metal"
+      },
+      {
+        "shape": {
+          "type": "box",
+          "size": [42.3, 42.3, 4.4]
+        },
+        "position": [0, 0, -17.8],
+        "color": "#c9cdd3",
+        "material": "metal"
+      },
+      {
+        "shape": {
+          "type": "cylinder",
+          "radius": 11,
+          "height": 2
+        },
+        "position": [0, 0, 1],
+        "color": "#c9cdd3",
+        "material": "metal"
+      },
+      {
+        "shape": {
+          "type": "cylinder",
+          "radius": 2.5,
+          "height": 20
+        },
+        "position": [0, 0, 12],
+        "color": "#dfe3e8",
+        "material": "metal"
+      },
+      {
+        "shape": {
+          "type": "box",
+          "size": [16, 6, 6]
+        },
+        "position": [0, -23.15, -15],
+        "color": "#e8e8e4",
+        "material": "plastic"
+      }
+    ]
+  },
+  "pins": [
+    {
+      "side": "left",
+      "name": "A+",
+      "kind": "passive",
+      "pos": [-3.75, 0],
+      "id": "A+"
+    },
+    {
+      "side": "left",
+      "name": "A-",
+      "kind": "passive",
+      "pos": [-1.25, 0],
+      "id": "A-"
+    },
+    {
+      "side": "left",
+      "name": "B+",
+      "kind": "passive",
+      "pos": [1.25, 0],
+      "id": "B+"
+    },
+    {
+      "side": "left",
+      "name": "B-",
+      "kind": "passive",
+      "pos": [3.75, 0],
+      "id": "B-"
+    }
+  ],
+  "ports": [
+    {
+      "id": "shaft",
+      "kind": "shaft",
+      "position": [0, 0, 2],
+      "axis": [0, 0, 1],
+      "diameter": 5,
+      "length": 20,
+      "note": "Output shaft (base at the pilot)"
+    },
+    {
+      "id": "face",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, 1],
+      "note": "Mounting face"
+    },
+    {
+      "id": "hole1",
+      "kind": "hole",
+      "position": [15.5, 15.5, 0],
+      "axis": [0, 0, 1],
+      "diameter": 3
+    },
+    {
+      "id": "hole2",
+      "kind": "hole",
+      "position": [-15.5, 15.5, 0],
+      "axis": [0, 0, 1],
+      "diameter": 3
+    },
+    {
+      "id": "hole3",
+      "kind": "hole",
+      "position": [-15.5, -15.5, 0],
+      "axis": [0, 0, 1],
+      "diameter": 3
+    },
+    {
+      "id": "hole4",
+      "kind": "hole",
+      "position": [15.5, -15.5, 0],
+      "axis": [0, 0, 1],
+      "diameter": 3
+    }
+  ],
+  "footprint": {
+    "width": 12.5,
+    "height": 6
+  }
+}

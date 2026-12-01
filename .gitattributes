@@ -1,0 +1,6 @@
+* text=auto
+*.step binary
+*.pdf binary
+*.dxf -text
+*.stl binary
+*.3mf binary

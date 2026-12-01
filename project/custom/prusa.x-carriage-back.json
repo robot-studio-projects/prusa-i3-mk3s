@@ -1,0 +1,73 @@
+{
+  "id": "prusa.x-carriage-back",
+  "name": "X-carriage-back",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "x-carriage-back.stl",
+    "volume_cm3": 12.89
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [52, 74.5, 8.000000000000002]
+        },
+        "position": [-0.5, -2.75, -19.1],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from x-carriage-back.stl.",
+  "mass_g": 7.4,
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file x-carriage-back.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "17a2a8f39fde6814757c14248a778a87.stl"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "396d0ade034f6da65cd4da05",
+      "bounds": {
+        "min": [-26.5, -40, -23.1],
+        "max": [25.5, 34.5, -15.1]
+      },
+      "volume_mm3": 12890.48,
+      "centerOfMass": [-0.81, 1.169, -19.537],
+      "inertia": [5571541.7, 1611593.2, 7054845.1, 57810.3, -3199.1, 1985.1],
+      "triangles": 3164
+    }
+  }
+}

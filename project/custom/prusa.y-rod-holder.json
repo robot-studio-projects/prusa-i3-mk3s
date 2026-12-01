@@ -1,0 +1,73 @@
+{
+  "id": "prusa.y-rod-holder",
+  "name": "Y-rod-holder",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "y-rod-holder.stp",
+    "volume_cm3": 2.65
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [27.955, 17.375, 10]
+        },
+        "position": [-1.0225, -3.1875, -5],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from y-rod-holder.stp.",
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "811c1e67ee57dd6fc6e3520447afcfbe.step"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "e27e42c6a931b80c013324a8",
+      "bounds": {
+        "min": [-15, -11.875, -10],
+        "max": [12.955, 5.5, 0]
+      },
+      "volume_mm3": 2649.33,
+      "centerOfMass": [-1.304, -2.491, -5.006],
+      "inertia": [72650.9, 182657, 207929.3, -9083.1, 21.5, 41.1],
+      "triangles": 3754
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file y-rod-holder.stp (STEP). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 1.5
+}

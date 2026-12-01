@@ -1,0 +1,850 @@
+{
+  "assemblies": [
+    {
+      "id": "A1",
+      "name": "Frame"
+    },
+    {
+      "id": "A2",
+      "name": "Y axis"
+    },
+    {
+      "id": "A3",
+      "name": "Y carriage"
+    },
+    {
+      "id": "A4",
+      "name": "Z axis"
+    },
+    {
+      "id": "A5",
+      "name": "X axis"
+    },
+    {
+      "id": "A6",
+      "name": "X carriage"
+    },
+    {
+      "id": "A7",
+      "name": "Extruder"
+    },
+    {
+      "id": "A8",
+      "name": "Electronics"
+    },
+    {
+      "id": "A9",
+      "name": "LCD"
+    }
+  ],
+  "parts": [
+    {
+      "id": "P1",
+      "moduleId": "prusa.frame",
+      "name": "Main frame (Z frame)",
+      "assemblyId": "A1",
+      "position": [0, 0, 0],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "P2",
+      "moduleId": "prusa.front-plate",
+      "name": "Y-frame front plate",
+      "assemblyId": "A1",
+      "position": [0, -211, 0],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "P3",
+      "moduleId": "prusa.rear-plate",
+      "name": "Y-frame rear plate",
+      "assemblyId": "A1",
+      "position": [0, 126, 0],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "P4",
+      "moduleId": "prusa.extrusion-3030-205",
+      "name": "Extrusion 3030 × 205 (PAR-HWR-MK3-3030-205)",
+      "assemblyId": "A1",
+      "position": [-85, -205, 21.5],
+      "rotation": [-90, 0, -90]
+    },
+    {
+      "id": "P5",
+      "moduleId": "prusa.extrusion-3030-120",
+      "name": "Extrusion 3030 × 120 (PAR-HWR-MK3-3030-120)",
+      "assemblyId": "A1",
+      "position": [-122, 6, 21.5],
+      "rotation": [-90, 0, -90]
+    },
+    {
+      "id": "P6",
+      "moduleId": "prusa.extrusion-3030-205",
+      "name": "Extrusion 3030 × 205 (PAR-HWR-MK3-3030-205)",
+      "assemblyId": "A1",
+      "position": [85, -205, 21.5],
+      "rotation": [-90, 0, -90]
+    },
+    {
+      "id": "P7",
+      "moduleId": "prusa.extrusion-3030-120",
+      "name": "Extrusion 3030 × 120 (PAR-HWR-MK3-3030-120)",
+      "assemblyId": "A1",
+      "position": [122, 6, 21.5],
+      "rotation": [-90, 0, -90]
+    },
+    {
+      "id": "P8",
+      "moduleId": "prusa.y-rod-holder",
+      "name": "Y-rod-holder",
+      "assemblyId": "A2",
+      "position": [85, -205, 40],
+      "rotation": [90, 0, -180]
+    },
+    {
+      "id": "P9",
+      "moduleId": "prusa.y-rod-holder",
+      "name": "Y-rod-holder",
+      "assemblyId": "A2",
+      "position": [85, 116, 40],
+      "rotation": [90, 0, -180]
+    },
+    {
+      "id": "P10",
+      "moduleId": "prusa.y-rod-holder",
+      "name": "Y-rod-holder",
+      "assemblyId": "A2",
+      "position": [-85, -195, 40],
+      "rotation": [-90, 0, 0]
+    },
+    {
+      "id": "P11",
+      "moduleId": "prusa.y-rod-holder",
+      "name": "Y-rod-holder",
+      "assemblyId": "A2",
+      "position": [-85, 126, 40],
+      "rotation": [-90, 0, 0]
+    },
+    {
+      "id": "L1",
+      "moduleId": "prusa.rod-8x330",
+      "name": "Smooth rod Ø8 × 330 (Y axis)",
+      "assemblyId": "A2",
+      "position": [-85, -204.5, 47],
+      "rotation": [-90, 0, -90]
+    },
+    {
+      "id": "L2",
+      "moduleId": "prusa.rod-8x330",
+      "name": "Smooth rod Ø8 × 330 (Y axis)",
+      "assemblyId": "A2",
+      "position": [85, -204.5, 47],
+      "rotation": [-90, 0, -90]
+    },
+    {
+      "id": "P12",
+      "moduleId": "prusa.y-motor-holder",
+      "name": "Y-motor-holder",
+      "assemblyId": "A2",
+      "position": [-20, 105, 29],
+      "rotation": [90, 90, 0]
+    },
+    {
+      "id": "M1",
+      "moduleId": "motor.stepper.nema17-40",
+      "name": "Y motor",
+      "assemblyId": "A2",
+      "position": [-20, 104.8, 29],
+      "rotation": [90, 90, 0],
+      "actuator": {
+        "mode": "position",
+        "stall_Nm": 0.42,
+        "no_load_rad_s": 100,
+        "reducer_ratio": 1,
+        "rotor_inertia_kg_m2": 0.0000054,
+        "delay_s": 0,
+        "source": {
+          "kind": "assumed",
+          "reference": "Y motor: NEMA 17 1.8°, typical 17HS4401-class values; Prusa publishes no motor datasheet for the MK3S+."
+        }
+      }
+    },
+    {
+      "id": "T1",
+      "moduleId": "transmission.pulley.gt2-16t-b5",
+      "name": "Y pulley",
+      "assemblyId": "A2",
+      "position": [-11, 104.8, 29],
+      "rotation": [90, 90, 0]
+    },
+    {
+      "id": "P13",
+      "moduleId": "prusa.y-belt-idler",
+      "name": "Y-belt-idler",
+      "assemblyId": "A2",
+      "position": [0, -186, 30.3],
+      "rotation": [-90, 0, -180]
+    },
+    {
+      "id": "B1",
+      "moduleId": "bearing.ball.f623zz",
+      "name": "F623ZZ flanged ball bearing 3×10×4",
+      "assemblyId": "A2",
+      "position": [-2.25, -186, 30.3],
+      "rotation": [90, -90, 0]
+    },
+    {
+      "id": "B2",
+      "moduleId": "bearing.ball.f623zz",
+      "name": "F623ZZ flanged ball bearing 3×10×4",
+      "assemblyId": "A2",
+      "position": [1.75, -186, 30.3],
+      "rotation": [90, 90, 0]
+    },
+    {
+      "id": "P14",
+      "moduleId": "prusa.y-carriage",
+      "name": "Y carriage",
+      "assemblyId": "A3",
+      "position": [0, -43.3, 52.59],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "B3",
+      "moduleId": "bearing.linear.lm8uu",
+      "name": "LM8UU linear ball bearing 8×15×24",
+      "assemblyId": "A3",
+      "position": [-85, -78.3, 47],
+      "rotation": [-90, 0, -90]
+    },
+    {
+      "id": "B4",
+      "moduleId": "bearing.linear.lm8uu",
+      "name": "LM8UU linear ball bearing 8×15×24",
+      "assemblyId": "A3",
+      "position": [-85, -8.3, 47],
+      "rotation": [-90, 0, -90]
+    },
+    {
+      "id": "B5",
+      "moduleId": "bearing.linear.lm8uu",
+      "name": "LM8UU linear ball bearing 8×15×24",
+      "assemblyId": "A3",
+      "position": [85, -43.3, 47],
+      "rotation": [-90, 0, -90]
+    },
+    {
+      "id": "F1",
+      "moduleId": "prusa.heatbed-spacer",
+      "name": "Heatbed spacer Ø6 × 5",
+      "assemblyId": "A3",
+      "position": [-111.5, -148.3, 55.59],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "F2",
+      "moduleId": "prusa.heatbed-spacer",
+      "name": "Heatbed spacer Ø6 × 5",
+      "assemblyId": "A3",
+      "position": [-111.5, -43.3, 55.59],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "F3",
+      "moduleId": "prusa.heatbed-spacer",
+      "name": "Heatbed spacer Ø6 × 5",
+      "assemblyId": "A3",
+      "position": [-111.5, 61.7, 55.59],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "F4",
+      "moduleId": "prusa.heatbed-spacer",
+      "name": "Heatbed spacer Ø6 × 5",
+      "assemblyId": "A3",
+      "position": [-1.5, -148.3, 55.59],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "F5",
+      "moduleId": "prusa.heatbed-spacer",
+      "name": "Heatbed spacer Ø6 × 5",
+      "assemblyId": "A3",
+      "position": [-1.5, -43.3, 55.59],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "F6",
+      "moduleId": "prusa.heatbed-spacer",
+      "name": "Heatbed spacer Ø6 × 5",
+      "assemblyId": "A3",
+      "position": [-1.5, 61.7, 55.59],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "F7",
+      "moduleId": "prusa.heatbed-spacer",
+      "name": "Heatbed spacer Ø6 × 5",
+      "assemblyId": "A3",
+      "position": [103.5, -148.3, 55.59],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "F8",
+      "moduleId": "prusa.heatbed-spacer",
+      "name": "Heatbed spacer Ø6 × 5",
+      "assemblyId": "A3",
+      "position": [103.5, -43.3, 55.59],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "F9",
+      "moduleId": "prusa.heatbed-spacer",
+      "name": "Heatbed spacer Ø6 × 5",
+      "assemblyId": "A3",
+      "position": [103.5, 61.7, 55.59],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "PS1",
+      "moduleId": "prusa.mk52",
+      "name": "Heatbed MK52",
+      "assemblyId": "A3",
+      "position": [-1.5, -43.3, 60.59],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "ST1",
+      "moduleId": "prusa.steel-sheet",
+      "name": "Print sheet",
+      "assemblyId": "A3",
+      "position": [-1.5, -43.3, 63.765],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "P15",
+      "moduleId": "prusa.z-axis-bottom-r",
+      "name": "Z-axis-bottom (right)",
+      "assemblyId": "A4",
+      "position": [185, 0, 50.265],
+      "rotation": [-180, 0, 90]
+    },
+    {
+      "id": "P16",
+      "moduleId": "prusa.z-axis-bottom-l",
+      "name": "Z-axis-bottom (left)",
+      "assemblyId": "A4",
+      "position": [-198, 0, 50.265],
+      "rotation": [-180, 0, 90]
+    },
+    {
+      "id": "P17",
+      "moduleId": "prusa.z-axis-top-r",
+      "name": "Z-axis-top (right)",
+      "assemblyId": "A4",
+      "position": [185, 0, 365.765],
+      "rotation": [-180, 0, 90]
+    },
+    {
+      "id": "P18",
+      "moduleId": "prusa.z-axis-top-l",
+      "name": "Z-axis-top (left)",
+      "assemblyId": "A4",
+      "position": [-197, 0, 365.765],
+      "rotation": [-180, 0, 90]
+    },
+    {
+      "id": "L3",
+      "moduleId": "prusa.rod-8x320",
+      "name": "Smooth rod Ø8 × 320 (Z axis)",
+      "assemblyId": "A4",
+      "position": [-182, -29.3, 45.115],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "M2",
+      "moduleId": "prusa.z-motor",
+      "name": "Z motor left",
+      "assemblyId": "A4",
+      "position": [-165, -29.3, 43.265],
+      "rotation": [0, 0, 0],
+      "actuator": {
+        "mode": "position",
+        "stall_Nm": 0.4,
+        "no_load_rad_s": 100,
+        "reducer_ratio": 1,
+        "rotor_inertia_kg_m2": 0.0000035,
+        "delay_s": 0,
+        "source": {
+          "kind": "assumed",
+          "reference": "Z motor left: NEMA 17 1.8°, typical 17HS4401-class values; Prusa publishes no motor datasheet for the MK3S+."
+        }
+      }
+    },
+    {
+      "id": "P19",
+      "moduleId": "prusa.z-screw-cover",
+      "name": "Z-screw-cover",
+      "assemblyId": "A4",
+      "position": [-165, -29.3, 45.465],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "L4",
+      "moduleId": "prusa.rod-8x320",
+      "name": "Smooth rod Ø8 × 320 (Z axis)",
+      "assemblyId": "A4",
+      "position": [182, -29.3, 45.115],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "M3",
+      "moduleId": "prusa.z-motor",
+      "name": "Z motor right",
+      "assemblyId": "A4",
+      "position": [165, -29.3, 43.265],
+      "rotation": [0, 0, 0],
+      "actuator": {
+        "mode": "position",
+        "stall_Nm": 0.4,
+        "no_load_rad_s": 100,
+        "reducer_ratio": 1,
+        "rotor_inertia_kg_m2": 0.0000035,
+        "delay_s": 0,
+        "source": {
+          "kind": "assumed",
+          "reference": "Z motor right: NEMA 17 1.8°, typical 17HS4401-class values; Prusa publishes no motor datasheet for the MK3S+."
+        }
+      }
+    },
+    {
+      "id": "P20",
+      "moduleId": "prusa.z-screw-cover",
+      "name": "Z-screw-cover",
+      "assemblyId": "A4",
+      "position": [165, -29.3, 45.465],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "P21",
+      "moduleId": "prusa.x-end-motor",
+      "name": "X-end-motor",
+      "assemblyId": "A5",
+      "position": [-182, -29.3, 141.765],
+      "rotation": [-180, 0, 90]
+    },
+    {
+      "id": "P22",
+      "moduleId": "prusa.x-end-idler",
+      "name": "X-end-idler",
+      "assemblyId": "A5",
+      "position": [182, -29.3, 141.765],
+      "rotation": [-180, 0, 90]
+    },
+    {
+      "id": "L5",
+      "moduleId": "prusa.rod-8x370",
+      "name": "Smooth rod Ø8 × 370 (X axis)",
+      "assemblyId": "A5",
+      "position": [-189, -14.3, 135.765],
+      "rotation": [90, 90, 0]
+    },
+    {
+      "id": "L6",
+      "moduleId": "prusa.rod-8x370",
+      "name": "Smooth rod Ø8 × 370 (X axis)",
+      "assemblyId": "A5",
+      "position": [-189, -14.3, 90.765],
+      "rotation": [90, 90, 0]
+    },
+    {
+      "id": "B6",
+      "moduleId": "bearing.linear.lm8uu",
+      "name": "LM8UU linear ball bearing 8×15×24",
+      "assemblyId": "A5",
+      "position": [-182, -29.3, 126.765],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "B7",
+      "moduleId": "bearing.linear.lm8uu",
+      "name": "LM8UU linear ball bearing 8×15×24",
+      "assemblyId": "A5",
+      "position": [-182, -29.3, 98.765],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "T2",
+      "moduleId": "transmission.leadscrew.t8-nut",
+      "name": "T8×8 brass flange nut",
+      "assemblyId": "A5",
+      "position": [-165, -29.3, 145.265],
+      "rotation": [-180, 0, 0]
+    },
+    {
+      "id": "B8",
+      "moduleId": "bearing.linear.lm8uu",
+      "name": "LM8UU linear ball bearing 8×15×24",
+      "assemblyId": "A5",
+      "position": [182, -29.3, 126.765],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "B9",
+      "moduleId": "bearing.linear.lm8uu",
+      "name": "LM8UU linear ball bearing 8×15×24",
+      "assemblyId": "A5",
+      "position": [182, -29.3, 98.765],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "T3",
+      "moduleId": "transmission.leadscrew.t8-nut",
+      "name": "T8×8 brass flange nut",
+      "assemblyId": "A5",
+      "position": [165, -29.3, 145.265],
+      "rotation": [-180, 0, 0]
+    },
+    {
+      "id": "M4",
+      "moduleId": "motor.stepper.nema17-40",
+      "name": "X motor",
+      "assemblyId": "A5",
+      "position": [-214, -5.8, 111.515],
+      "rotation": [90, 0, 0],
+      "actuator": {
+        "mode": "position",
+        "stall_Nm": 0.42,
+        "no_load_rad_s": 100,
+        "reducer_ratio": 1,
+        "rotor_inertia_kg_m2": 0.0000054,
+        "delay_s": 0,
+        "source": {
+          "kind": "assumed",
+          "reference": "X motor: NEMA 17 1.8°, typical 17HS4401-class values; Prusa publishes no motor datasheet for the MK3S+."
+        }
+      }
+    },
+    {
+      "id": "T4",
+      "moduleId": "transmission.pulley.gt2-16t-b5",
+      "name": "X pulley",
+      "assemblyId": "A5",
+      "position": [-214, -7.8, 111.515],
+      "rotation": [90, 0, 0]
+    },
+    {
+      "id": "B10",
+      "moduleId": "bearing.ball.f623zz",
+      "name": "F623ZZ flanged ball bearing 3×10×4",
+      "assemblyId": "A5",
+      "position": [166.5, -14.3, 111.515],
+      "rotation": [-90, 0, -90]
+    },
+    {
+      "id": "B11",
+      "moduleId": "bearing.ball.f623zz",
+      "name": "F623ZZ flanged ball bearing 3×10×4",
+      "assemblyId": "A5",
+      "position": [166.5, -18.3, 111.515],
+      "rotation": [90, 0, 0]
+    },
+    {
+      "id": "P23",
+      "moduleId": "prusa.x-carriage",
+      "name": "X-carriage",
+      "assemblyId": "A6",
+      "position": [-19, -26.3, 90.765],
+      "rotation": [-90, 0, 180]
+    },
+    {
+      "id": "B12",
+      "moduleId": "bearing.linear.lm8uu",
+      "name": "LM8UU linear ball bearing 8×15×24",
+      "assemblyId": "A6",
+      "position": [-2.5, -14.3, 90.765],
+      "rotation": [90, 90, 0]
+    },
+    {
+      "id": "B13",
+      "moduleId": "bearing.linear.lm8uu",
+      "name": "LM8UU linear ball bearing 8×15×24",
+      "assemblyId": "A6",
+      "position": [-15, -14.3, 135.765],
+      "rotation": [90, 90, 0]
+    },
+    {
+      "id": "B14",
+      "moduleId": "bearing.linear.lm8uu",
+      "name": "LM8UU linear ball bearing 8×15×24",
+      "assemblyId": "A6",
+      "position": [10, -14.3, 135.765],
+      "rotation": [90, 90, 0]
+    },
+    {
+      "id": "P24",
+      "moduleId": "prusa.extruder-body",
+      "name": "Extruder-body",
+      "assemblyId": "A7",
+      "position": [-2, -26.3, 106.265],
+      "rotation": [90, 0, 0]
+    },
+    {
+      "id": "P25",
+      "moduleId": "prusa.hotend-v6",
+      "name": "Hotend E3D V6",
+      "assemblyId": "A7",
+      "position": [-1.8, -43.3, 126.765],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "S1",
+      "moduleId": "prusa.superpinda",
+      "name": "SuperPINDA",
+      "assemblyId": "A7",
+      "position": [21, -38.3, 65.565],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "P26",
+      "moduleId": "prusa.extruder-motor-plate",
+      "name": "Extruder-motor-plate",
+      "assemblyId": "A7",
+      "position": [-48, -54.3, 142.765],
+      "rotation": [-90, 0, -180]
+    },
+    {
+      "id": "P27",
+      "moduleId": "prusa.extruder-cover",
+      "name": "Extruder-cover",
+      "assemblyId": "A7",
+      "position": [-30, -78.3, 137.265],
+      "rotation": [-90, 0, -180]
+    },
+    {
+      "id": "P28",
+      "moduleId": "prusa.extruder-idler",
+      "name": "Extruder-idler",
+      "assemblyId": "A7",
+      "position": [40, -43.3, 158.265],
+      "rotation": [-90, -90, 0]
+    },
+    {
+      "id": "P29",
+      "moduleId": "prusa.fs-cover",
+      "name": "FS-cover",
+      "assemblyId": "A7",
+      "position": [-2.2, -9.3, 159.265],
+      "rotation": [0, 0, -180]
+    },
+    {
+      "id": "M5",
+      "moduleId": "motor.stepper.nema17-20",
+      "name": "Extruder motor",
+      "assemblyId": "A7",
+      "position": [-6, -54.3, 142.765],
+      "rotation": [-90, 0, 0]
+    },
+    {
+      "id": "P30",
+      "moduleId": "prusa.fan-4010",
+      "name": "Hotend fan",
+      "assemblyId": "A7",
+      "position": [-24.6, -46.3, 99.265],
+      "rotation": [90, -90, 0]
+    },
+    {
+      "id": "P31",
+      "moduleId": "prusa.y-belt-holder",
+      "name": "Y-belt-holder",
+      "assemblyId": "A3",
+      "position": [0, -43.3, 52.59],
+      "rotation": [-90, -90, 0]
+    },
+    {
+      "id": "P32",
+      "moduleId": "prusa.y-belt-tensioner",
+      "name": "Y-belt-tensioner",
+      "assemblyId": "A3",
+      "position": [0, -43.3, 52.59],
+      "rotation": [-90, -90, 0]
+    },
+    {
+      "id": "T5",
+      "moduleId": "prusa.belt-y",
+      "name": "Y belt",
+      "assemblyId": "A2",
+      "position": [0, -40.6, 23.2],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "T6",
+      "moduleId": "prusa.belt-x",
+      "name": "X belt",
+      "assemblyId": "A5",
+      "position": [-23.75, -16.3, 105.715],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "P33",
+      "moduleId": "prusa.einsy-base",
+      "name": "Einsy-base",
+      "assemblyId": "A8",
+      "position": [-137.5, 6, 140],
+      "rotation": [0, -90, 0]
+    },
+    {
+      "id": "U1",
+      "moduleId": "prusa.einsy",
+      "name": "Einsy RAMBo 1.1a",
+      "assemblyId": "A8",
+      "position": [-145.5, 50.5, 195],
+      "rotation": [0, -90, 0]
+    },
+    {
+      "id": "PS2",
+      "moduleId": "prusa.psu",
+      "name": "PSU 24 V 240 W",
+      "assemblyId": "A8",
+      "position": [160, 55, 140],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "P34",
+      "moduleId": "prusa.x-carriage-back",
+      "name": "X-carriage-back",
+      "assemblyId": "A6",
+      "position": [-2, -26.1, 115.765],
+      "rotation": [90, 0, 0]
+    },
+    {
+      "id": "P35",
+      "moduleId": "prusa.cable-holder",
+      "name": "Cable-holder",
+      "assemblyId": "A6",
+      "position": [-2, -26.3, 115.765],
+      "rotation": [-90, 0, 180]
+    },
+    {
+      "id": "P36",
+      "moduleId": "prusa.lcd-support-r",
+      "name": "LCD-support (left, SD shield)",
+      "assemblyId": "A9",
+      "position": [-55, -272.5, -1],
+      "rotation": [90, -90, 0]
+    },
+    {
+      "id": "P37",
+      "moduleId": "prusa.lcd-support-l",
+      "name": "LCD-support (right)",
+      "assemblyId": "A9",
+      "position": [65, -212.5, -3],
+      "rotation": [-90, -90, 0]
+    },
+    {
+      "id": "DS1",
+      "moduleId": "prusa.lcd-board",
+      "name": "LCD board",
+      "assemblyId": "A9",
+      "position": [0, -254.363, 22.936],
+      "rotation": [45, 0, 0]
+    },
+    {
+      "id": "P38",
+      "moduleId": "prusa.lcd-cover",
+      "name": "LCD-cover",
+      "assemblyId": "A9",
+      "position": [-0.5, -253.549, 47.932],
+      "rotation": [-135, 0, 0]
+    },
+    {
+      "id": "P39",
+      "moduleId": "prusa.lcd-knob",
+      "name": "LCD-knob",
+      "assemblyId": "A9",
+      "position": [62, -269.459, 34.143],
+      "rotation": [45, 0, 0]
+    },
+    {
+      "id": "ST2",
+      "moduleId": "prusa.rubber-foot",
+      "name": "Rubber foot",
+      "assemblyId": "A1",
+      "position": [-85, -190, 6.5],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "ST3",
+      "moduleId": "prusa.rubber-foot",
+      "name": "Rubber foot",
+      "assemblyId": "A1",
+      "position": [85, -190, 6.5],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "ST4",
+      "moduleId": "prusa.rubber-foot",
+      "name": "Rubber foot",
+      "assemblyId": "A1",
+      "position": [-122, 111, 6.5],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "ST5",
+      "moduleId": "prusa.rubber-foot",
+      "name": "Rubber foot",
+      "assemblyId": "A1",
+      "position": [122, 111, 6.5],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "F10",
+      "moduleId": "prusa.u-bolt",
+      "name": "U-bolt",
+      "assemblyId": "A3",
+      "position": [-85, -78.3, 36.5],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "F11",
+      "moduleId": "prusa.u-bolt",
+      "name": "U-bolt",
+      "assemblyId": "A3",
+      "position": [-85, -8.3, 36.5],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "F12",
+      "moduleId": "prusa.u-bolt",
+      "name": "U-bolt",
+      "assemblyId": "A3",
+      "position": [85, -43.3, 36.5],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "P40",
+      "moduleId": "prusa.heatbed-cable-cover",
+      "name": "Heatbed-cable-cover",
+      "assemblyId": "A3",
+      "position": [-1.5, 77.2, 60.59],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "P41",
+      "moduleId": "prusa.heatbed-cable-cover-clip",
+      "name": "Heatbed-cable-cover-clip",
+      "assemblyId": "A3",
+      "position": [-1.5, 77.2, 60.59],
+      "rotation": [0, 0, 0]
+    },
+    {
+      "id": "P42",
+      "moduleId": "prusa.einsy-doors",
+      "name": "Einsy-doors",
+      "assemblyId": "A8",
+      "position": [-191.5, 98, 140],
+      "rotation": [180, 90, 0]
+    }
+  ]
+}

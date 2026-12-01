@@ -1,0 +1,91 @@
+{
+  "id": "prusa.z-axis-bottom-r",
+  "name": "Z-axis-bottom (right)",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "z-axis-bottom.2.stl",
+    "volume_cm3": 23.8
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [50, 52.5, 36]
+        },
+        "position": [25, 21.25, 18],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from z-axis-bottom.2.stl.",
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_zrod_R",
+      "kind": "hole",
+      "position": [29.3, 3, 5.15],
+      "axis": [0, 0, 1]
+    },
+    {
+      "id": "at_zmotor_R",
+      "kind": "face",
+      "position": [29.3, 20, 7],
+      "axis": [0, 0, 1]
+    },
+    {
+      "id": "at_zcover_R",
+      "kind": "face",
+      "position": [29.3, 20, 4.8],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "09d3193e639ece5106855c0dad0595e7.stl"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "b5df6c990ab6d499dabc010d",
+      "bounds": {
+        "min": [0, -5, 0],
+        "max": [50, 47.5, 36]
+      },
+      "volume_mm3": 23797.9,
+      "centerOfMass": [16.755, 21.558, 9.114],
+      "inertia": [7579620.8, 7047656.7, 11325374.9, -154159, 1540884.5, 127527.5],
+      "triangles": 4922
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file z-axis-bottom.2.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 13.6
+}

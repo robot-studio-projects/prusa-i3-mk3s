@@ -1,0 +1,79 @@
+{
+  "id": "prusa.extruder-motor-plate",
+  "name": "Extruder-motor-plate",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "extruder-motor-plate.stp",
+    "volume_cm3": 11.57
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [48, 54.85, 11]
+        },
+        "position": [-39, -6.925000000000001, 5.5],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from extruder-motor-plate.stp.",
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_e_motor",
+      "kind": "face",
+      "position": [-42, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "1b251185ba682c8d1e1ec45c84ad88d9.step"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "815d86677dd1fddd42c74462",
+      "bounds": {
+        "min": [-63, -34.35, 0],
+        "max": [-15, 20.5, 11]
+      },
+      "volume_mm3": 11566.7,
+      "centerOfMass": [-38.681, -8.07, 4.903],
+      "inertia": [2861480.5, 1718305.5, 4369119.3, -577687.7, -15993.9, -7156],
+      "triangles": 9344
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file extruder-motor-plate.stp (STEP). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 6.6
+}

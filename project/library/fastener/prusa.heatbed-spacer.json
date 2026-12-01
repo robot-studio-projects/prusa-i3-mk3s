@@ -1,0 +1,36 @@
+{
+  "id": "prusa.heatbed-spacer",
+  "name": "Heatbed spacer Ø6 × 5",
+  "domain": "mechanical",
+  "category": "fastener",
+  "specs": {
+    "outer_diameter_mm": 6,
+    "inner_diameter_mm": 3.2,
+    "height_mm": 5
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "tube",
+          "outerRadius": 3,
+          "innerRadius": 1.6,
+          "height": 5
+        },
+        "position": [0, 0, 2.5],
+        "color": "#9aa1aa"
+      }
+    ]
+  },
+  "description": "Aluminium spacer between the Y carriage and the heatbed (nine). Height assumed 5 mm.",
+  "group": "structure",
+  "mass_g": 0.3,
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ]
+}

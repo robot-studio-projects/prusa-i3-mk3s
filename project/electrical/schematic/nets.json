@@ -1,0 +1,484 @@
+{
+  "nets": [
+    {
+      "id": "N1",
+      "name": "24V",
+      "nodes": [
+        {
+          "partId": "PS2",
+          "pinId": "V+"
+        },
+        {
+          "partId": "U1",
+          "pinId": "VIN_24V"
+        },
+        {
+          "partId": "U1",
+          "pinId": "BED_VIN_24V"
+        }
+      ]
+    },
+    {
+      "id": "N2",
+      "name": "GND",
+      "nodes": [
+        {
+          "partId": "PS2",
+          "pinId": "V-"
+        },
+        {
+          "partId": "U1",
+          "pinId": "GND"
+        },
+        {
+          "partId": "U1",
+          "pinId": "BED_GND"
+        }
+      ]
+    },
+    {
+      "id": "N3",
+      "name": "X_1A",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "X_1A"
+        },
+        {
+          "partId": "M4",
+          "pinId": "A+"
+        }
+      ]
+    },
+    {
+      "id": "N4",
+      "name": "X_1B",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "X_1B"
+        },
+        {
+          "partId": "M4",
+          "pinId": "A-"
+        }
+      ]
+    },
+    {
+      "id": "N5",
+      "name": "X_2A",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "X_2A"
+        },
+        {
+          "partId": "M4",
+          "pinId": "B+"
+        }
+      ]
+    },
+    {
+      "id": "N6",
+      "name": "X_2B",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "X_2B"
+        },
+        {
+          "partId": "M4",
+          "pinId": "B-"
+        }
+      ]
+    },
+    {
+      "id": "N7",
+      "name": "Y_1A",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "Y_1A"
+        },
+        {
+          "partId": "M1",
+          "pinId": "A+"
+        }
+      ]
+    },
+    {
+      "id": "N8",
+      "name": "Y_1B",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "Y_1B"
+        },
+        {
+          "partId": "M1",
+          "pinId": "A-"
+        }
+      ]
+    },
+    {
+      "id": "N9",
+      "name": "Y_2A",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "Y_2A"
+        },
+        {
+          "partId": "M1",
+          "pinId": "B+"
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "name": "Y_2B",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "Y_2B"
+        },
+        {
+          "partId": "M1",
+          "pinId": "B-"
+        }
+      ]
+    },
+    {
+      "id": "N11",
+      "name": "Z_1A",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "Z_1A"
+        },
+        {
+          "partId": "M2",
+          "pinId": "A+"
+        },
+        {
+          "partId": "M3",
+          "pinId": "A+"
+        }
+      ]
+    },
+    {
+      "id": "N12",
+      "name": "Z_1B",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "Z_1B"
+        },
+        {
+          "partId": "M2",
+          "pinId": "A-"
+        },
+        {
+          "partId": "M3",
+          "pinId": "A-"
+        }
+      ]
+    },
+    {
+      "id": "N13",
+      "name": "Z_2A",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "Z_2A"
+        },
+        {
+          "partId": "M2",
+          "pinId": "B+"
+        },
+        {
+          "partId": "M3",
+          "pinId": "B+"
+        }
+      ]
+    },
+    {
+      "id": "N14",
+      "name": "Z_2B",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "Z_2B"
+        },
+        {
+          "partId": "M2",
+          "pinId": "B-"
+        },
+        {
+          "partId": "M3",
+          "pinId": "B-"
+        }
+      ]
+    },
+    {
+      "id": "N15",
+      "name": "E_1A",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "E_1A"
+        },
+        {
+          "partId": "M5",
+          "pinId": "A+"
+        }
+      ]
+    },
+    {
+      "id": "N16",
+      "name": "E_1B",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "E_1B"
+        },
+        {
+          "partId": "M5",
+          "pinId": "A-"
+        }
+      ]
+    },
+    {
+      "id": "N17",
+      "name": "E_2A",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "E_2A"
+        },
+        {
+          "partId": "M5",
+          "pinId": "B+"
+        }
+      ]
+    },
+    {
+      "id": "N18",
+      "name": "E_2B",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "E_2B"
+        },
+        {
+          "partId": "M5",
+          "pinId": "B-"
+        }
+      ]
+    },
+    {
+      "id": "N19",
+      "name": "HOTEND_HEAT+",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "HOTEND_HEAT+"
+        },
+        {
+          "partId": "P25",
+          "pinId": "HEAT+"
+        }
+      ]
+    },
+    {
+      "id": "N20",
+      "name": "HOTEND_HEAT-",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "HOTEND_HEAT-"
+        },
+        {
+          "partId": "P25",
+          "pinId": "HEAT-"
+        }
+      ]
+    },
+    {
+      "id": "N21",
+      "name": "BED_HEAT+",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "BED_HEAT+"
+        },
+        {
+          "partId": "PS1",
+          "pinId": "HEAT+"
+        }
+      ]
+    },
+    {
+      "id": "N22",
+      "name": "BED_HEAT-",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "BED_HEAT-"
+        },
+        {
+          "partId": "PS1",
+          "pinId": "HEAT-"
+        }
+      ]
+    },
+    {
+      "id": "N23",
+      "name": "THERM0",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "THERM0"
+        },
+        {
+          "partId": "P25",
+          "pinId": "THERM"
+        }
+      ]
+    },
+    {
+      "id": "N24",
+      "name": "THERM_BED",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "THERM_BED"
+        },
+        {
+          "partId": "PS1",
+          "pinId": "THERM"
+        }
+      ]
+    },
+    {
+      "id": "N25",
+      "name": "THERM_PINDA",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "THERM_PINDA"
+        },
+        {
+          "partId": "S1",
+          "pinId": "THERM"
+        }
+      ]
+    },
+    {
+      "id": "N26",
+      "name": "THERM_GND",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "THERM_GND"
+        },
+        {
+          "partId": "P25",
+          "pinId": "THERM_GND"
+        },
+        {
+          "partId": "PS1",
+          "pinId": "THERM_GND"
+        },
+        {
+          "partId": "S1",
+          "pinId": "THERM_GND"
+        }
+      ]
+    },
+    {
+      "id": "N27",
+      "name": "FAN0+",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "FAN0+"
+        },
+        {
+          "partId": "P30",
+          "pinId": "+5V"
+        }
+      ]
+    },
+    {
+      "id": "N28",
+      "name": "FAN0-",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "FAN0-"
+        },
+        {
+          "partId": "P30",
+          "pinId": "GND"
+        }
+      ]
+    },
+    {
+      "id": "N29",
+      "name": "FAN0_TACH",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "FAN0_TACH"
+        },
+        {
+          "partId": "P30",
+          "pinId": "TACH"
+        }
+      ]
+    },
+    {
+      "id": "N30",
+      "name": "PINDA_5V",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "PINDA_5V"
+        },
+        {
+          "partId": "S1",
+          "pinId": "5V"
+        }
+      ]
+    },
+    {
+      "id": "N31",
+      "name": "PINDA_GND",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "PINDA_GND"
+        },
+        {
+          "partId": "S1",
+          "pinId": "GND"
+        }
+      ]
+    },
+    {
+      "id": "N32",
+      "name": "PINDA_OUT",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "PINDA_OUT"
+        },
+        {
+          "partId": "S1",
+          "pinId": "OUT"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "prusa.z-screw-cover",
+  "name": "Z-screw-cover",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "z-screw-cover.stl",
+    "volume_cm3": 0.43
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [16, 16, 5]
+        },
+        "position": [0, 0, 2.5],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from z-screw-cover.stl.",
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "2f926271157dcb35bc7d35583abb2274.stl"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "216ec4a7f10c23b731518170",
+      "bounds": {
+        "min": [-8, -8, 0],
+        "max": [8, 8, 5]
+      },
+      "volume_mm3": 430.92,
+      "centerOfMass": [0, 0, 1.782],
+      "inertia": [8203.8, 8203.8, 15104, 0, 0, 0],
+      "triangles": 4382
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file z-screw-cover.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 0.2
+}

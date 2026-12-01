@@ -1,0 +1,37 @@
+{
+  "id": "prusa.rod-8x320",
+  "name": "Smooth rod Ø8 × 320 (Z axis)",
+  "domain": "mechanical",
+  "category": "linear",
+  "specs": {
+    "diameter_mm": 8,
+    "length_mm": 320,
+    "material": "hardened steel"
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "cylinder",
+          "radius": 4,
+          "height": 320
+        },
+        "position": [0, 0, 160],
+        "color": "#c9ced6"
+      }
+    ]
+  },
+  "description": "Hardened, ground steel rod for the Z axis, 8 mm h6 × 320 mm (Prusa: Z rods 370/330/320).",
+  "group": "motion",
+  "mass_g": 126,
+  "ports": [
+    {
+      "id": "axis",
+      "kind": "shaft",
+      "position": [0, 0, 0],
+      "axis": [0, 0, 1],
+      "diameter": 8,
+      "length": 320
+    }
+  ]
+}

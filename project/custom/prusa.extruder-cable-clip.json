@@ -1,0 +1,65 @@
+{
+  "id": "prusa.extruder-cable-clip",
+  "name": "Extruder-cable-clip",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "Extruder-cable-clip.stl",
+    "volume_cm3": 1.77
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [12.9, 26.852, 13.5]
+        },
+        "position": [2.45, 0, 6.75],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from Extruder-cable-clip.stl.",
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "b66e9aa3b144a1dca7ab729b9b054753.stl"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "526cacfcb58a985101753e99",
+      "bounds": {
+        "min": [-4, -13.426, 0],
+        "max": [8.9, 13.426, 13.5]
+      },
+      "volume_mm3": 1765.4,
+      "centerOfMass": [2.263, 0, 5.827],
+      "inertia": [106023.4, 41254.6, 105403.9, -2, 2069.5, 1.7],
+      "triangles": 870
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file Extruder-cable-clip.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 1
+}

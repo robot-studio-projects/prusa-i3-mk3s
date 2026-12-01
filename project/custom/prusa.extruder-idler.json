@@ -1,0 +1,73 @@
+{
+  "id": "prusa.extruder-idler",
+  "name": "Extruder-idler",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "extruder-idler.stp",
+    "volume_cm3": 5.51
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [25.5, 32.5, 16.700000000000003]
+        },
+        "position": [2.25, 11.25, 33.85],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from extruder-idler.stp.",
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "e8fd6cb486ace10d7815f5806fc87518.step"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "3bb49b33bcd9afe6931e9a5e",
+      "bounds": {
+        "min": [-10.5, -5, 25.5],
+        "max": [15, 27.5, 42.2]
+      },
+      "volume_mm3": 5512.43,
+      "centerOfMass": [1.343, 10.808, 30.512],
+      "inertia": [461282.2, 382397.5, 719149.5, -46762.8, -7430.3, 8476.2],
+      "triangles": 2377
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file extruder-idler.stp (STEP). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 3.2
+}

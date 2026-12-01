@@ -1,0 +1,34 @@
+{
+  "id": "prusa.steel-sheet",
+  "name": "Spring steel sheet with PEI 254 × 241",
+  "domain": "mechanical",
+  "category": "structure",
+  "specs": {
+    "width_mm": 254,
+    "depth_mm": 241,
+    "thickness_mm": 0.8
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [254, 241, 0.8]
+        },
+        "position": [0, 0, 0.4],
+        "color": "#b8a36a"
+      }
+    ]
+  },
+  "description": "Removable magnetic print sheet, located by the heatbed's two rear pins.",
+  "group": "motion",
+  "mass_g": 380,
+  "ports": [
+    {
+      "id": "bottom",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ]
+}

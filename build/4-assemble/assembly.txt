@@ -1,0 +1,100 @@
+Original Prusa i3 MK3S+ — how it goes together
+
+No steps have been written for this robot yet. What follows is the order its sub-assemblies give:
+each is built before the one it goes into.
+
+THE KITS, IN THE ORDER THEY ARE BUILT
+
+A. Frame
+   Original Prusa i3 MK3S+ · 11 pieces
+       4 × Rubber foot (anti-vibration)  [ST2–ST5]
+       2 × Extrusion 3030 × 120 (PAR-HWR-MK3-3030-120) (made)  [P5, P7]
+       2 × Extrusion 3030 × 205 (PAR-HWR-MK3-3030-205) (made)  [P4, P6]
+       1 × Main frame (Z frame) (made)  [P1]
+       1 × Y-frame front plate (made)  [P2]
+       1 × Y-frame rear plate (made)  [P3]
+
+B. Y axis
+   Original Prusa i3 MK3S+ · 13 pieces
+       4 × Y-rod-holder (made)  [P8–P11]
+       1 × Y-belt-idler (made)  [P13]
+       1 × Y-motor-holder (made)  [P12]
+       2 × F623ZZ flanged ball bearing 3×10×4  [B1, B2]
+       2 × Smooth rod Ø8 × 330 (Y axis)  [L1, L2]
+       1 × GT2 belt 6 mm, Y axis (650 mm)  [T5]
+       1 × GT2 pulley 16T, bore 5 mm  [T1]
+       1 × NEMA 17 stepper 42×40 mm (17HS4401)  [M1]
+
+C. Y carriage
+   Original Prusa i3 MK3S+ · 22 pieces
+       1 × Heatbed-cable-cover (made)  [P40]
+       1 × Heatbed-cable-cover-clip (made)  [P41]
+       1 × Y-belt-holder (made)  [P31]
+       1 × Y-belt-tensioner (made)  [P32]
+       3 × LM8UU linear ball bearing 8×15×24  [B3–B5]
+       1 × Spring steel sheet with PEI 254 × 241  [ST1]
+       1 × Y carriage (made)  [P14]
+       1 × Magnetic heatbed MK52 24 V  [PS1]
+       9 × Heatbed spacer Ø6 × 5  [F1–F9]
+       3 × U-bolt M3 for LM8UU  [F10–F12]
+
+D. Z axis
+   Original Prusa i3 MK3S+ · 10 pieces
+       2 × Z-screw-cover (made)  [P19, P20]
+       1 × Z-axis-bottom (left) (made)  [P16]
+       1 × Z-axis-bottom (right) (made)  [P15]
+       1 × Z-axis-top (left) (made)  [P18]
+       1 × Z-axis-top (right) (made)  [P17]
+       2 × Smooth rod Ø8 × 320 (Z axis)  [L3, L4]
+       2 × Z motor with Tr8×8 lead screw  [M2, M3]
+
+E. X axis
+   Original Prusa i3 MK3S+ · 15 pieces
+       1 × X-end-idler (made)  [P22]
+       1 × X-end-motor (made)  [P21]
+       4 × LM8UU linear ball bearing 8×15×24  [B6–B9]
+       2 × F623ZZ flanged ball bearing 3×10×4  [B10, B11]
+       2 × Smooth rod Ø8 × 370 (X axis)  [L5, L6]
+       2 × T8×8 brass flange nut  [T2, T3]
+       1 × GT2 belt 6 mm, X axis (850 mm)  [T6]
+       1 × GT2 pulley 16T, bore 5 mm  [T4]
+       1 × NEMA 17 stepper 42×40 mm (17HS4401)  [M4]
+
+F. X carriage
+   Original Prusa i3 MK3S+ · 6 pieces
+       1 × Cable-holder (made)  [P35]
+       1 × X-carriage (made)  [P23]
+       1 × X-carriage-back (made)  [P34]
+       3 × LM8UU linear ball bearing 8×15×24  [B12–B14]
+
+G. Extruder
+   Original Prusa i3 MK3S+ · 9 pieces
+       1 × Extruder-body (made)  [P24]
+       1 × Extruder-cover (made)  [P27]
+       1 × Extruder-idler (made)  [P28]
+       1 × Extruder-motor-plate (made)  [P26]
+       1 × FS-cover (made)  [P29]
+       1 × E3D V6 hotend (Prusa edition), 0.4 nozzle  [P25]
+       1 × NEMA 17 pancake stepper 42×20 mm  [M5]
+       1 × Noctua NF-A4x10 5V (hotend fan)  [P30]
+       1 × SuperPINDA probe  [S1]
+
+H. Electronics
+   Original Prusa i3 MK3S+ · 4 pieces
+       1 × Einsy-base (made)  [P33]
+       1 × Einsy-doors (made)  [P42]
+       1 × Delta 24 V 240 W power supply  [PS2]
+       1 × Einsy RAMBo 1.1a  [U1]
+
+I. LCD
+   Original Prusa i3 MK3S+ · 5 pieces
+       1 × LCD-cover (made)  [P38]
+       1 × LCD-knob (made)  [P39]
+       1 × LCD-support (left, SD shield) (made)  [P36]
+       1 × LCD-support (right) (made)  [P37]
+       1 × LCD controller 20×4 with encoder and SD  [DS1]
+
+J. Original Prusa i3 MK3S+
+   Everything joined · 0 pieces
+   Takes, built before: Frame, Y axis, Y carriage, Z axis, X axis, X carriage, Extruder, Electronics, LCD
+

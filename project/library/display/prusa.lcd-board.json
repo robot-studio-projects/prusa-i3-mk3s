@@ -1,0 +1,64 @@
+{
+  "id": "prusa.lcd-board",
+  "name": "LCD controller 20×4 with encoder and SD",
+  "domain": "mechanical",
+  "category": "display",
+  "specs": {
+    "display": "20×4 character LCD",
+    "board_mm": "150×56.5×1.6"
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [150, 53.5, 1.6]
+        },
+        "position": [0, -0.75, 0.8],
+        "color": "#1f5130"
+      },
+      {
+        "shape": {
+          "type": "box",
+          "size": [98, 48, 9]
+        },
+        "position": [-12.75, -0.5, 6.1],
+        "color": "#2a3b5c"
+      },
+      {
+        "shape": {
+          "type": "box",
+          "size": [12, 12, 6.5]
+        },
+        "position": [62, -2.75, 4.85],
+        "color": "#555a60"
+      },
+      {
+        "shape": {
+          "type": "cylinder",
+          "radius": 3,
+          "height": 11
+        },
+        "position": [62, -2.75, 13.6],
+        "color": "#9aa1aa"
+      }
+    ]
+  },
+  "description": "Prusa MK3 LCD board: 20×4 character display, rotary encoder with push button, SD card slot, reset button, buzzer; on EXP1/EXP2 cables to the Einsy. Board outline 150 × 56.5 assumed from the supports' slots and the cover.",
+  "group": "electronics",
+  "mass_g": 90,
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_lcd_cover",
+      "kind": "face",
+      "position": [-0.5, 18.2504, 17.0993],
+      "axis": [0, 0, -1]
+    }
+  ]
+}

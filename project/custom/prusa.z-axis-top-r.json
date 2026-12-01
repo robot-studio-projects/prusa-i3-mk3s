@@ -1,0 +1,73 @@
+{
+  "id": "prusa.z-axis-top-r",
+  "name": "Z-axis-top (right)",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "z-axis-top.2.stl",
+    "volume_cm3": 7.71
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [38, 45, 16]
+        },
+        "position": [19, 17.5, 8],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from z-axis-top.2.stl.",
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "6e2e3f85016b4b9191330a4e72f40912.stl"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "298d716bb8a37b7461a727c9",
+      "bounds": {
+        "min": [0, -5, 0],
+        "max": [38, 40, 16]
+      },
+      "volume_mm3": 7705.56,
+      "centerOfMass": [12.926, 12.726, 5.278],
+      "inertia": [1256491, 1179094.4, 2199996.7, 379648.7, 140759.3, -23740.3],
+      "triangles": 1498
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file z-axis-top.2.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 4.4
+}

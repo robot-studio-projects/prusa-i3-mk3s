@@ -1,0 +1,73 @@
+{
+  "id": "prusa.y-belt-holder",
+  "name": "Y-belt-holder",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "y-belt-holder.stp",
+    "volume_cm3": 5.35
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [21.5, 26.44, 18]
+        },
+        "position": [13.75, 13.22, 0],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from y-belt-holder.stp.",
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "f42fef3afcc52aa1acc9f3871b20062f.step"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "ffe10fd5449bd585614b2256",
+      "bounds": {
+        "min": [3, 0, -9],
+        "max": [24.5, 26.44, 9]
+      },
+      "volume_mm3": 5346.39,
+      "centerOfMass": [11.269, 10.87, -1.095],
+      "inertia": [459303.8, 261457.3, 484409.6, 53253.2, -6852.4, 20445.2],
+      "triangles": 1648
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file y-belt-holder.stp (STEP). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 3.1
+}

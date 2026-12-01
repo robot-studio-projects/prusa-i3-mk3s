@@ -1,0 +1,103 @@
+{
+  "id": "prusa.x-end-idler",
+  "name": "X-end-idler",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "x-end-idler.stl",
+    "volume_cm3": 34.58
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [37, 39.998999999999995, 58]
+        },
+        "position": [-6, 9.4995, 29],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from x-end-idler.stl.",
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_zbearing_R1",
+      "kind": "face",
+      "position": [0, 0, 27],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_zbearing_R2",
+      "kind": "face",
+      "position": [0, 0, 55],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_trnut_R",
+      "kind": "face",
+      "position": [0, 17, 0],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_x_idler_bearing_1",
+      "kind": "shaft",
+      "position": [-15, 15.5, 30.25],
+      "axis": [-1, 0, 0]
+    },
+    {
+      "id": "at_x_idler_bearing_2",
+      "kind": "shaft",
+      "position": [-11, 15.5, 30.25],
+      "axis": [1, 0, 0]
+    }
+  ],
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "2240ee5c24d9cc20dad80b31d0e3e6bc.stl"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "b4ae1340d814b9a83575c86a",
+      "bounds": {
+        "min": [-24.5, -10.5, 0],
+        "max": [12.5, 29.499, 58]
+      },
+      "volume_mm3": 34577.04,
+      "centerOfMass": [-9.935, 7.419, 27.205],
+      "inertia": [16110693.9, 14862490.5, 7928628.5, 462389.8, 658190.8, 709082.2],
+      "triangles": 5944
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file x-end-idler.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 19.8
+}

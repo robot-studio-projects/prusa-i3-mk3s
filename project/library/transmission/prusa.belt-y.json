@@ -1,0 +1,34 @@
+{
+  "id": "prusa.belt-y",
+  "name": "GT2 belt 6 mm, Y axis (650 mm)",
+  "domain": "mechanical",
+  "category": "transmission",
+  "specs": {
+    "pitch_mm": 2,
+    "width_mm": 6,
+    "length_mm": 650
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [6, 290.8, 1.4]
+        },
+        "position": [0, 0, 0],
+        "color": "#222222"
+      }
+    ]
+  },
+  "description": "Open GT2 belt, 6 mm wide, from the Y carriage clamp round the Y motor pulley and the front idler back to the tensioner. Drawn: its free lower run. Length per Prusa kit: 650 mm (assumed).",
+  "group": "motion",
+  "mass_g": 8,
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ]
+}

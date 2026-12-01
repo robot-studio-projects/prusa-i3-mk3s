@@ -1,0 +1,63 @@
+{
+  "id": "prusa.superpinda",
+  "name": "SuperPINDA probe",
+  "domain": "mechanical",
+  "category": "sensor",
+  "specs": {
+    "diameter_mm": 8,
+    "length_mm": 45
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "cylinder",
+          "radius": 4,
+          "height": 45
+        },
+        "position": [0, 0, 22.5],
+        "color": "#33373d"
+      }
+    ]
+  },
+  "description": "Inductive Z probe, Ø8, thermally stable; reads the MK52's calibration points. Set 1 mm above the nozzle tip.",
+  "group": "electronics",
+  "mass_g": 25,
+  "pins": [
+    {
+      "id": "5V",
+      "name": "5V",
+      "kind": "power_in",
+      "vmin": 4.5,
+      "vmax": 5.5
+    },
+    {
+      "id": "GND",
+      "name": "GND",
+      "kind": "ground"
+    },
+    {
+      "id": "OUT",
+      "name": "OUT",
+      "kind": "output"
+    },
+    {
+      "id": "THERM",
+      "name": "THERM",
+      "kind": "passive"
+    },
+    {
+      "id": "THERM_GND",
+      "name": "THERM_GND",
+      "kind": "ground"
+    }
+  ],
+  "ports": [
+    {
+      "id": "tip",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ]
+}

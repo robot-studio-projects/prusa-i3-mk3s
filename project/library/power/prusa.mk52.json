@@ -1,0 +1,84 @@
+{
+  "id": "prusa.mk52",
+  "name": "Magnetic heatbed MK52 24 V",
+  "domain": "mechanical",
+  "category": "power",
+  "specs": {
+    "width_mm": 254,
+    "depth_mm": 241,
+    "thickness_mm": 3.175,
+    "voltage_V": 24,
+    "max_temp_C": 120
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [254, 241, 3.175]
+        },
+        "position": [0, 0, 1.5875],
+        "color": "#1d1f22"
+      },
+      {
+        "shape": {
+          "type": "box",
+          "size": [60, 15, 3.175]
+        },
+        "position": [0, 128, 1.5875],
+        "color": "#1d1f22"
+      }
+    ]
+  },
+  "description": "Prusa MK52: 254 mm wide, 3.175 mm thick aluminium PCB heatbed with magnets, 24 V. Mounted on nine M3 screws and spacers.",
+  "group": "electronics",
+  "mass_g": 600,
+  "pins": [
+    {
+      "id": "HEAT+",
+      "name": "HEAT+",
+      "kind": "passive"
+    },
+    {
+      "id": "HEAT-",
+      "name": "HEAT-",
+      "kind": "passive"
+    },
+    {
+      "id": "THERM",
+      "name": "THERM",
+      "kind": "passive"
+    },
+    {
+      "id": "THERM_GND",
+      "name": "THERM_GND",
+      "kind": "ground"
+    }
+  ],
+  "ports": [
+    {
+      "id": "bottom",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "top",
+      "kind": "face",
+      "position": [0, 0, 3.175],
+      "axis": [0, 0, 1]
+    },
+    {
+      "id": "at_heatbed_cable_cover",
+      "kind": "face",
+      "position": [0, 120.5, 0],
+      "axis": [0, 0, 1]
+    },
+    {
+      "id": "at_heatbed_cable_cover_clip",
+      "kind": "face",
+      "position": [0, 120.5, 0],
+      "axis": [0, 0, 1]
+    }
+  ]
+}

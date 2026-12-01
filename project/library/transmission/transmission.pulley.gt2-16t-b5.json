@@ -1,0 +1,76 @@
+{
+  "id": "transmission.pulley.gt2-16t-b5",
+  "name": "GT2 pulley 16T, bore 5 mm",
+  "domain": "mechanical",
+  "category": "transmission",
+  "subcategory": "Timing pulley",
+  "description": "GT2 (2 mm pitch) timing pulley for 6 mm belt, 16 teeth, pitch Ø10.19 mm, two M3 set screws in the hub.",
+  "tags": ["pulley", "gt2", "belt", "timing", "پولی"],
+  "specs": {
+    "teeth": 16,
+    "pitch_mm": 2,
+    "pitch_diameter_mm": 10.19,
+    "bore_mm": 5,
+    "belt_width_mm": 6,
+    "travel_per_rev_mm": 32
+  },
+  "mass_g": 2.2,
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "tube",
+          "outerRadius": 6.465,
+          "innerRadius": 2.5,
+          "height": 6
+        },
+        "position": [0, 0, 3],
+        "color": "#c9cdd3",
+        "material": "metal"
+      },
+      {
+        "shape": {
+          "type": "tube",
+          "outerRadius": 6.465,
+          "innerRadius": 2.5,
+          "height": 1
+        },
+        "position": [0, 0, 6.5],
+        "color": "#c9cdd3",
+        "material": "metal"
+      },
+      {
+        "shape": {
+          "type": "tube",
+          "outerRadius": 4.715,
+          "innerRadius": 2.5,
+          "height": 7
+        },
+        "position": [0, 0, 10.5],
+        "color": "#6f747d",
+        "material": "metal"
+      },
+      {
+        "shape": {
+          "type": "tube",
+          "outerRadius": 6.465,
+          "innerRadius": 2.5,
+          "height": 1
+        },
+        "position": [0, 0, 14.5],
+        "color": "#c9cdd3",
+        "material": "metal"
+      }
+    ]
+  },
+  "ports": [
+    {
+      "id": "bore",
+      "kind": "bore",
+      "position": [0, 0, 0],
+      "axis": [0, 0, 1],
+      "diameter": 5,
+      "length": 15
+    }
+  ]
+}

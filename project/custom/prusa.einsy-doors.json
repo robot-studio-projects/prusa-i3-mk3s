@@ -1,0 +1,73 @@
+{
+  "id": "prusa.einsy-doors",
+  "name": "Einsy-doors",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "Einsy-doors.stl",
+    "volume_cm3": 21.15
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [105.5, 91.975, 16]
+        },
+        "position": [52.75, 45.9875, 8],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from Einsy-doors.stl.",
+  "mass_g": 12.1,
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file Einsy-doors.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "7e7e60fc229d46b133dcbd6f5b253a43.stl"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "d372cb7eeb79d7c814e57906",
+      "bounds": {
+        "min": [0, 0, 0],
+        "max": [105.5, 91.975, 16]
+      },
+      "volume_mm3": 21154.72,
+      "centerOfMass": [46.166, 39.21, 3.884],
+      "inertia": [20040438, 29659860.9, 48944997.7, 2718841.2, 426034, 851245.2],
+      "triangles": 2334
+    }
+  }
+}

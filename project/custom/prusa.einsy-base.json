@@ -1,0 +1,85 @@
+{
+  "id": "prusa.einsy-base",
+  "name": "Einsy-base",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "Einsy-base.stl",
+    "volume_cm3": 41.66
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [128.5, 101, 38]
+        },
+        "position": [54.25, 50.5, 19],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from Einsy-base.stl.",
+  "mass_g": 23.8,
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_einsy",
+      "kind": "face",
+      "position": [55, 44.5, 8],
+      "axis": [0, 0, 1]
+    },
+    {
+      "id": "at_einsy_doors",
+      "kind": "face",
+      "position": [0, 92, 54],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file Einsy-base.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "9964f258a405a4373b1cc94dc42ae5bb.stl"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "67cd5d5bab317bda70974cb8",
+      "bounds": {
+        "min": [-10, 0, 0],
+        "max": [118.5, 101, 38]
+      },
+      "volume_mm3": 41661.76,
+      "centerOfMass": [46.19, 55.779, 11.738],
+      "inertia": [53568625.2, 71160707.7, 114890863.7, -13496131.8, 5079344.8, -3144009.9],
+      "triangles": 8652
+    }
+  }
+}

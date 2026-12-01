@@ -1,0 +1,79 @@
+{
+  "id": "prusa.extruder-cover",
+  "name": "Extruder-cover",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "extruder-cover.stp",
+    "volume_cm3": 13.49
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [64.997, 42.5, 23]
+        },
+        "position": [-37.9985, -37.3, 23.5],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from extruder-cover.stp.",
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_hotend_fan",
+      "kind": "face",
+      "position": [-5.4, -38, 32],
+      "axis": [1, 0, 0]
+    }
+  ],
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "fe350a14419ca5035655a260a92da922.step"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "e50cd073ada38cb2c69a6996",
+      "bounds": {
+        "min": [-70.497, -58.55, 12],
+        "max": [-5.5, -16.05, 35]
+      },
+      "volume_mm3": 13488.19,
+      "centerOfMass": [-29.741, -36.714, 18.02],
+      "inertia": [2337095.2, 2967013.5, 4907377.4, -503209.5, -74873.9, 36902.3],
+      "triangles": 6038
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file extruder-cover.stp (STEP). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 7.7
+}

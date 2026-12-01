@@ -1,0 +1,65 @@
+{
+  "id": "prusa.fan-shroud",
+  "name": "Fan-shroud",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "fan-shroud.stp",
+    "volume_cm3": 3.42
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [43.3, 27.631999999999998, 19.9]
+        },
+        "position": [-3.9000000000000004, -4.341, 1.8500000000000005],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from fan-shroud.stp.",
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "351e6a6b70abaf6a0d9817a35d6acb0f.step"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "bb459731faae7f331c81d764",
+      "bounds": {
+        "min": [-25.55, -18.157, -8.1],
+        "max": [17.75, 9.475, 11.8]
+      },
+      "volume_mm3": 3416.35,
+      "centerOfMass": [-1.317, -3.132, -0.49],
+      "inertia": [196799.7, 650107.7, 656094.6, -31995.5, 1031.8, -16588.5],
+      "triangles": 3500
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file fan-shroud.stp (STEP). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 2
+}

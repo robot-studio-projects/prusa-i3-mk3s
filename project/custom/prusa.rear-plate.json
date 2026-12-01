@@ -1,0 +1,202 @@
+{
+  "id": "prusa.rear-plate",
+  "name": "Y-frame rear plate",
+  "domain": "mechanical",
+  "category": "structure",
+  "specs": {
+    "material": "Aluminium 5052",
+    "volume_cm3": 73.79
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [278, 6, 50]
+        },
+        "position": [0, 3, 25],
+        "color": "#cdd1d6"
+      }
+    ]
+  },
+  "subcategory": "Custom · Solid",
+  "description": "From MK3-rear-plate.dxf. Carries the Y motor holder and the rear Y rod holders.",
+  "refPrefix": "P",
+  "tags": ["custom", "solid", "aluminium-5052"],
+  "mass_g": 197.8,
+  "ports": [
+    {
+      "id": "on_ext120_L",
+      "kind": "face",
+      "position": [-122, 0, 21.5],
+      "axis": [0, -1, 0]
+    },
+    {
+      "id": "at_yholder_RL",
+      "kind": "face",
+      "position": [-85, 0, 40],
+      "axis": [0, 1, 0]
+    },
+    {
+      "id": "at_yholder_RR",
+      "kind": "face",
+      "position": [85, -10, 40],
+      "axis": [0, -1, 0]
+    },
+    {
+      "id": "at_y_motor_holder",
+      "kind": "face",
+      "position": [-20, -21, 29],
+      "axis": [1, 0, 0]
+    }
+  ],
+  "manufacturing": {
+    "process": "laser-cut",
+    "material": "Aluminium 5052",
+    "note": "Thickness and alloy assumed: Prusa's DXF gives the outline only. Black anodise.",
+    "tolerance": "m",
+    "stock": {
+      "form": "sheet",
+      "size": [6]
+    },
+    "steps": [
+      {
+        "op": "laser",
+        "note": "Water jet or laser: outline and every hole from the DXF."
+      },
+      {
+        "op": "deburr"
+      },
+      {
+        "op": "finish",
+        "note": "Black anodise."
+      }
+    ]
+  },
+  "solid": {
+    "features": [
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [-89, 2],
+            [89, 2],
+            [91, 0],
+            [136, 0],
+            [139, 6],
+            [139, 36],
+            [137, 38],
+            [100, 38],
+            [93, 50],
+            [-93, 50],
+            [-100, 38],
+            [-137, 38],
+            [-139, 36],
+            [-139, 6],
+            [-136, 0],
+            [-91, 0]
+          ]
+        },
+        "height": 6,
+        "plane": "XZ"
+      },
+      {
+        "op": "hole",
+        "diameter": 5,
+        "at": [-133.6, 0, 9.9],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5,
+        "at": [-133.6, 0, 33.1],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5,
+        "at": [-110.4, 0, 9.9],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5,
+        "at": [-110.4, 0, 33.1],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5,
+        "at": [110.4, 0, 9.9],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5,
+        "at": [110.4, 0, 33.1],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5,
+        "at": [133.6, 0, 9.9],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5,
+        "at": [133.6, 0, 33.1],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3,
+        "at": [0, 0, 10],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3,
+        "at": [0, 0, 32],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3,
+        "at": [-90.5, 0, 40],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3,
+        "at": [-79.5, 0, 40],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3,
+        "at": [79.5, 0, 40],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3,
+        "at": [90.5, 0, 40],
+        "axis": [0, 1, 0]
+      }
+    ],
+    "color": "#cdd1d6",
+    "derived": {
+      "hash": "5bc8f70a137bb8c4c478b913",
+      "bounds": {
+        "min": [-139, 0, 0],
+        "max": [139, 6, 50]
+      },
+      "volume_mm3": 73791.05,
+      "centerOfMass": [0, 3, 24.158],
+      "inertia": [13726909, 441174810.6, 427890647.9, 0, 0, 0],
+      "triangles": 2972
+    }
+  }
+}

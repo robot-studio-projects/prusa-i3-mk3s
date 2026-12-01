@@ -1,0 +1,37 @@
+{
+  "id": "prusa.rod-8x370",
+  "name": "Smooth rod Ø8 × 370 (X axis)",
+  "domain": "mechanical",
+  "category": "linear",
+  "specs": {
+    "diameter_mm": 8,
+    "length_mm": 370,
+    "material": "hardened steel"
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "cylinder",
+          "radius": 4,
+          "height": 370
+        },
+        "position": [0, 0, 185],
+        "color": "#c9ced6"
+      }
+    ]
+  },
+  "description": "Hardened, ground steel rod for the X axis, 8 mm h6 × 370 mm (Prusa: X rods 370/330/320).",
+  "group": "motion",
+  "mass_g": 146,
+  "ports": [
+    {
+      "id": "axis",
+      "kind": "shaft",
+      "position": [0, 0, 0],
+      "axis": [0, 0, 1],
+      "diameter": 8,
+      "length": 370
+    }
+  ]
+}

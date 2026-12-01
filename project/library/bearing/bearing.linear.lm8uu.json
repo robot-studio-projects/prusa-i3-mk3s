@@ -1,0 +1,100 @@
+{
+  "id": "bearing.linear.lm8uu",
+  "name": "LM8UU linear ball bearing 8×15×24",
+  "domain": "mechanical",
+  "category": "bearing",
+  "subcategory": "Linear ball",
+  "description": "Linear ball bushing of the Asian dimension series: recirculating balls carry a carriage along a hardened round rod with next to no friction. Seals at both ends (UU). Held in its bore by two retaining rings or a clamp. Load ratings as listed in THK, General Catalog No. 515-1E, Linear Bushing, pages A4-42–A4-65: another maker's bearing of this designation has the same boundary dimensions and may be rated differently.",
+  "tags": ["linear bearing", "bushing", "بلبرینگ خطی", "LM8UU", "8x15x24"],
+  "specs": {
+    "designation": "LM8UU",
+    "bore_mm": 8,
+    "outer_diameter_mm": 15,
+    "length_mm": 24,
+    "dynamic_load_N": 265,
+    "static_load_N": 402
+  },
+  "mass_g": 13.5,
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "tube",
+          "outerRadius": 7.5,
+          "innerRadius": 4.6,
+          "height": 24
+        },
+        "position": [0, 0, 0],
+        "color": "#dfe3e8",
+        "material": "metal"
+      },
+      {
+        "shape": {
+          "type": "tube",
+          "outerRadius": 4.6,
+          "innerRadius": 4,
+          "height": 22.8
+        },
+        "position": [0, 0, 0],
+        "color": "#1b1c20",
+        "material": "plastic"
+      },
+      {
+        "shape": {
+          "type": "tube",
+          "outerRadius": 7.55,
+          "innerRadius": 7.1,
+          "height": 1.1
+        },
+        "position": [0, 0, 7.199999999999999],
+        "color": "#6f747d",
+        "material": "metal"
+      },
+      {
+        "shape": {
+          "type": "tube",
+          "outerRadius": 7.55,
+          "innerRadius": 7.1,
+          "height": 1.1
+        },
+        "position": [0, 0, -7.199999999999999],
+        "color": "#6f747d",
+        "material": "metal"
+      }
+    ]
+  },
+  "ports": [
+    {
+      "id": "bore",
+      "kind": "bore",
+      "position": [0, 0, 0],
+      "axis": [0, 0, 1],
+      "diameter": 8,
+      "length": 24,
+      "note": "Inner ring bore (shaft fit)"
+    },
+    {
+      "id": "outer",
+      "kind": "shaft",
+      "position": [0, 0, 0],
+      "axis": [0, 0, 1],
+      "diameter": 15,
+      "length": 24,
+      "note": "Outer ring OD (housing fit)"
+    },
+    {
+      "id": "face_a",
+      "kind": "face",
+      "position": [0, 0, 12],
+      "axis": [0, 0, 1],
+      "note": "Side face +Z"
+    },
+    {
+      "id": "face_b",
+      "kind": "face",
+      "position": [0, 0, -12],
+      "axis": [0, 0, -1],
+      "note": "Side face −Z"
+    }
+  ]
+}

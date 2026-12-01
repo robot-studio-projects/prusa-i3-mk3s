@@ -1,0 +1,37 @@
+{
+  "id": "prusa.rod-8x330",
+  "name": "Smooth rod Ø8 × 330 (Y axis)",
+  "domain": "mechanical",
+  "category": "linear",
+  "specs": {
+    "diameter_mm": 8,
+    "length_mm": 330,
+    "material": "hardened steel"
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "cylinder",
+          "radius": 4,
+          "height": 330
+        },
+        "position": [0, 0, 165],
+        "color": "#c9ced6"
+      }
+    ]
+  },
+  "description": "Hardened, ground steel rod for the Y axis, 8 mm h6 × 330 mm (Prusa: Y rods 370/330/320).",
+  "group": "motion",
+  "mass_g": 130,
+  "ports": [
+    {
+      "id": "axis",
+      "kind": "shaft",
+      "position": [0, 0, 0],
+      "axis": [0, 0, 1],
+      "diameter": 8,
+      "length": 330
+    }
+  ]
+}

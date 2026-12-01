@@ -1,0 +1,65 @@
+{
+  "id": "prusa.spool-holder",
+  "name": "Spool-holder",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "Spool-holder.stl",
+    "volume_cm3": 105.62
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [72.26799999999997, 192.639, 120.602]
+        },
+        "position": [356.43100000000004, 63.857499999999995, 60.301],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from Spool-holder.stl.",
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "00b7da75b5ea8e548560ff0654f758f2.stl"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "2d7948b8119985d15387c8f2",
+      "bounds": {
+        "min": [320.297, -32.462, 0],
+        "max": [392.565, 160.177, 120.602]
+      },
+      "volume_mm3": 105624.19,
+      "centerOfMass": [361.049, 89.124, 34.661],
+      "inertia": [510760386.6, 175444512.8, 408486501.9, -105128440.4, -38099167.9, -128650131.9],
+      "triangles": 8224
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file Spool-holder.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 60.4
+}

@@ -1,0 +1,1347 @@
+{
+  "mates": [
+    {
+      "id": "MT1",
+      "a": {
+        "partId": "P1",
+        "portId": "at_ext205_L"
+      },
+      "b": {
+        "partId": "P4",
+        "portId": "end_b"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT2",
+      "a": {
+        "partId": "P1",
+        "portId": "at_ext120_L"
+      },
+      "b": {
+        "partId": "P5",
+        "portId": "end_a"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT3",
+      "a": {
+        "partId": "P1",
+        "portId": "at_zbottom_L"
+      },
+      "b": {
+        "partId": "P16",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT4",
+      "a": {
+        "partId": "P1",
+        "portId": "at_ztop_L"
+      },
+      "b": {
+        "partId": "P18",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT5",
+      "a": {
+        "partId": "P1",
+        "portId": "at_ext205_R"
+      },
+      "b": {
+        "partId": "P6",
+        "portId": "end_b"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT6",
+      "a": {
+        "partId": "P1",
+        "portId": "at_ext120_R"
+      },
+      "b": {
+        "partId": "P7",
+        "portId": "end_a"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT7",
+      "a": {
+        "partId": "P1",
+        "portId": "at_zbottom_R"
+      },
+      "b": {
+        "partId": "P15",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT8",
+      "a": {
+        "partId": "P1",
+        "portId": "at_ztop_R"
+      },
+      "b": {
+        "partId": "P17",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT9",
+      "a": {
+        "partId": "P4",
+        "portId": "end_a"
+      },
+      "b": {
+        "partId": "P2",
+        "portId": "on_ext205_L"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT10",
+      "a": {
+        "partId": "P5",
+        "portId": "end_b"
+      },
+      "b": {
+        "partId": "P3",
+        "portId": "on_ext120_L"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT11",
+      "a": {
+        "partId": "P2",
+        "portId": "at_yholder_FL"
+      },
+      "b": {
+        "partId": "P10",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT12",
+      "a": {
+        "partId": "P2",
+        "portId": "at_yholder_FR"
+      },
+      "b": {
+        "partId": "P8",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT13",
+      "a": {
+        "partId": "P2",
+        "portId": "at_y_belt_idler"
+      },
+      "b": {
+        "partId": "P13",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT14",
+      "a": {
+        "partId": "P3",
+        "portId": "at_yholder_RL"
+      },
+      "b": {
+        "partId": "P11",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT15",
+      "a": {
+        "partId": "P3",
+        "portId": "at_yholder_RR"
+      },
+      "b": {
+        "partId": "P9",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT16",
+      "a": {
+        "partId": "P3",
+        "portId": "at_y_motor_holder"
+      },
+      "b": {
+        "partId": "P12",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT17",
+      "a": {
+        "partId": "P2",
+        "portId": "at_yrod_L"
+      },
+      "b": {
+        "partId": "L1",
+        "portId": "axis"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT18",
+      "a": {
+        "partId": "P2",
+        "portId": "at_yrod_R"
+      },
+      "b": {
+        "partId": "L2",
+        "portId": "axis"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT19",
+      "a": {
+        "partId": "P12",
+        "portId": "at_y_motor"
+      },
+      "b": {
+        "partId": "M1",
+        "portId": "face"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT20",
+      "a": {
+        "partId": "P13",
+        "portId": "at_y_idler_bearing_1"
+      },
+      "b": {
+        "partId": "B1",
+        "portId": "bore"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT21",
+      "a": {
+        "partId": "P13",
+        "portId": "at_y_idler_bearing_2"
+      },
+      "b": {
+        "partId": "B2",
+        "portId": "bore"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT22",
+      "a": {
+        "partId": "P16",
+        "portId": "at_zrod_L"
+      },
+      "b": {
+        "partId": "L3",
+        "portId": "axis"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT23",
+      "a": {
+        "partId": "P16",
+        "portId": "at_zmotor_L"
+      },
+      "b": {
+        "partId": "M2",
+        "portId": "face"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT24",
+      "a": {
+        "partId": "P16",
+        "portId": "at_zcover_L"
+      },
+      "b": {
+        "partId": "P19",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT25",
+      "a": {
+        "partId": "P15",
+        "portId": "at_zrod_R"
+      },
+      "b": {
+        "partId": "L4",
+        "portId": "axis"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT26",
+      "a": {
+        "partId": "P15",
+        "portId": "at_zmotor_R"
+      },
+      "b": {
+        "partId": "M3",
+        "portId": "face"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT27",
+      "a": {
+        "partId": "P15",
+        "portId": "at_zcover_R"
+      },
+      "b": {
+        "partId": "P20",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT28",
+      "a": {
+        "partId": "B5",
+        "portId": "face_a"
+      },
+      "b": {
+        "partId": "P14",
+        "portId": "on_ybearing_R"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT29",
+      "a": {
+        "partId": "P14",
+        "portId": "at_ybearing_L1"
+      },
+      "b": {
+        "partId": "B3",
+        "portId": "face_b"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT30",
+      "a": {
+        "partId": "P14",
+        "portId": "at_ybearing_L2"
+      },
+      "b": {
+        "partId": "B4",
+        "portId": "face_b"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT31",
+      "a": {
+        "partId": "P14",
+        "portId": "at_spacer_1"
+      },
+      "b": {
+        "partId": "F1",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT32",
+      "a": {
+        "partId": "P14",
+        "portId": "at_spacer_2"
+      },
+      "b": {
+        "partId": "F2",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT33",
+      "a": {
+        "partId": "P14",
+        "portId": "at_spacer_3"
+      },
+      "b": {
+        "partId": "F3",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT34",
+      "a": {
+        "partId": "P14",
+        "portId": "at_spacer_4"
+      },
+      "b": {
+        "partId": "F4",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT35",
+      "a": {
+        "partId": "P14",
+        "portId": "at_spacer_5"
+      },
+      "b": {
+        "partId": "F5",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT36",
+      "a": {
+        "partId": "P14",
+        "portId": "at_spacer_6"
+      },
+      "b": {
+        "partId": "F6",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT37",
+      "a": {
+        "partId": "P14",
+        "portId": "at_spacer_7"
+      },
+      "b": {
+        "partId": "F7",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT38",
+      "a": {
+        "partId": "P14",
+        "portId": "at_spacer_8"
+      },
+      "b": {
+        "partId": "F8",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT39",
+      "a": {
+        "partId": "P14",
+        "portId": "at_spacer_9"
+      },
+      "b": {
+        "partId": "F9",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT40",
+      "a": {
+        "partId": "P14",
+        "portId": "at_mk52"
+      },
+      "b": {
+        "partId": "PS1",
+        "portId": "bottom"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT41",
+      "a": {
+        "partId": "P14",
+        "portId": "at_sheet"
+      },
+      "b": {
+        "partId": "ST1",
+        "portId": "bottom"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT42",
+      "a": {
+        "partId": "B6",
+        "portId": "face_a"
+      },
+      "b": {
+        "partId": "P21",
+        "portId": "on_zbearing_L1"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT43",
+      "a": {
+        "partId": "P21",
+        "portId": "at_zbearing_L2"
+      },
+      "b": {
+        "partId": "B7",
+        "portId": "face_b"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT44",
+      "a": {
+        "partId": "P21",
+        "portId": "at_trnut_L"
+      },
+      "b": {
+        "partId": "T2",
+        "portId": "flange"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT45",
+      "a": {
+        "partId": "P21",
+        "portId": "at_xrod_top"
+      },
+      "b": {
+        "partId": "L5",
+        "portId": "axis"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT46",
+      "a": {
+        "partId": "P21",
+        "portId": "at_xrod_bottom"
+      },
+      "b": {
+        "partId": "L6",
+        "portId": "axis"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT47",
+      "a": {
+        "partId": "P21",
+        "portId": "at_x_motor"
+      },
+      "b": {
+        "partId": "M4",
+        "portId": "face"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT48",
+      "a": {
+        "partId": "P21",
+        "portId": "at_xend_idler"
+      },
+      "b": {
+        "partId": "P22",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT49",
+      "a": {
+        "partId": "P22",
+        "portId": "at_zbearing_R1"
+      },
+      "b": {
+        "partId": "B8",
+        "portId": "face_b"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT50",
+      "a": {
+        "partId": "P22",
+        "portId": "at_zbearing_R2"
+      },
+      "b": {
+        "partId": "B9",
+        "portId": "face_b"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT51",
+      "a": {
+        "partId": "P22",
+        "portId": "at_trnut_R"
+      },
+      "b": {
+        "partId": "T3",
+        "portId": "flange"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT52",
+      "a": {
+        "partId": "P22",
+        "portId": "at_x_idler_bearing_1"
+      },
+      "b": {
+        "partId": "B10",
+        "portId": "bore"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT53",
+      "a": {
+        "partId": "P22",
+        "portId": "at_x_idler_bearing_2"
+      },
+      "b": {
+        "partId": "B11",
+        "portId": "bore"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT54",
+      "a": {
+        "partId": "B12",
+        "portId": "face_a"
+      },
+      "b": {
+        "partId": "P23",
+        "portId": "on_xbearing_B"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT55",
+      "a": {
+        "partId": "P23",
+        "portId": "at_xbearing_T1"
+      },
+      "b": {
+        "partId": "B13",
+        "portId": "face_b"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT56",
+      "a": {
+        "partId": "P23",
+        "portId": "at_xbearing_T2"
+      },
+      "b": {
+        "partId": "B14",
+        "portId": "face_b"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT57",
+      "a": {
+        "partId": "P23",
+        "portId": "at_extruder_body"
+      },
+      "b": {
+        "partId": "P24",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT58",
+      "a": {
+        "partId": "P24",
+        "portId": "at_hotend"
+      },
+      "b": {
+        "partId": "P25",
+        "portId": "top"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT59",
+      "a": {
+        "partId": "P24",
+        "portId": "at_pinda"
+      },
+      "b": {
+        "partId": "S1",
+        "portId": "tip"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT60",
+      "a": {
+        "partId": "M1",
+        "portId": "shaft"
+      },
+      "b": {
+        "partId": "T1",
+        "portId": "bore"
+      },
+      "offset": 7,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT61",
+      "a": {
+        "partId": "M4",
+        "portId": "shaft"
+      },
+      "b": {
+        "partId": "T4",
+        "portId": "bore"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT62",
+      "a": {
+        "partId": "L2",
+        "portId": "axis"
+      },
+      "b": {
+        "partId": "B5",
+        "portId": "bore"
+      },
+      "offset": 161.2,
+      "flip": false,
+      "angle": 0,
+      "joint": {
+        "type": "prismatic",
+        "name": "Y",
+        "min": -104.45,
+        "max": 112.05,
+        "value": 0,
+        "actuator": "M1",
+        "transmission": "T1"
+      }
+    },
+    {
+      "id": "MT63",
+      "a": {
+        "partId": "L3",
+        "portId": "axis"
+      },
+      "b": {
+        "partId": "B6",
+        "portId": "bore"
+      },
+      "offset": 81.65,
+      "flip": false,
+      "angle": 0,
+      "joint": {
+        "type": "prismatic",
+        "name": "Z",
+        "min": 0,
+        "max": 210,
+        "value": 0,
+        "actuator": "M2",
+        "transmission": "M2"
+      }
+    },
+    {
+      "id": "MT64",
+      "a": {
+        "partId": "L6",
+        "portId": "axis"
+      },
+      "b": {
+        "partId": "B12",
+        "portId": "bore"
+      },
+      "offset": 186.5,
+      "flip": false,
+      "angle": 0,
+      "joint": {
+        "type": "prismatic",
+        "name": "X",
+        "min": -125,
+        "max": 130,
+        "value": 0,
+        "actuator": "M4",
+        "transmission": "T4"
+      }
+    },
+    {
+      "id": "MT65",
+      "a": {
+        "partId": "P24",
+        "portId": "at_motor_plate"
+      },
+      "b": {
+        "partId": "P26",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT66",
+      "a": {
+        "partId": "P24",
+        "portId": "at_cover"
+      },
+      "b": {
+        "partId": "P27",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT67",
+      "a": {
+        "partId": "P24",
+        "portId": "at_idler"
+      },
+      "b": {
+        "partId": "P28",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT68",
+      "a": {
+        "partId": "P24",
+        "portId": "at_fs_cover"
+      },
+      "b": {
+        "partId": "P29",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT71",
+      "a": {
+        "partId": "P14",
+        "portId": "at_y_belt_holder"
+      },
+      "b": {
+        "partId": "P31",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT72",
+      "a": {
+        "partId": "P14",
+        "portId": "at_y_belt_tensioner"
+      },
+      "b": {
+        "partId": "P32",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT73",
+      "a": {
+        "partId": "P2",
+        "portId": "at_belt_y"
+      },
+      "b": {
+        "partId": "T5",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT74",
+      "a": {
+        "partId": "P21",
+        "portId": "at_belt_x"
+      },
+      "b": {
+        "partId": "T6",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT69",
+      "a": {
+        "partId": "P26",
+        "portId": "at_e_motor"
+      },
+      "b": {
+        "partId": "M5",
+        "portId": "face"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT70",
+      "a": {
+        "partId": "P27",
+        "portId": "at_hotend_fan"
+      },
+      "b": {
+        "partId": "P30",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT76",
+      "a": {
+        "partId": "P33",
+        "portId": "at_einsy"
+      },
+      "b": {
+        "partId": "U1",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT77",
+      "a": {
+        "partId": "P1",
+        "portId": "at_psu"
+      },
+      "b": {
+        "partId": "PS2",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT79",
+      "a": {
+        "partId": "P23",
+        "portId": "at_cable_holder"
+      },
+      "b": {
+        "partId": "P35",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT80",
+      "a": {
+        "partId": "P2",
+        "portId": "at_lcd_support_left"
+      },
+      "b": {
+        "partId": "P36",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT81",
+      "a": {
+        "partId": "P2",
+        "portId": "at_lcd_support_right"
+      },
+      "b": {
+        "partId": "P37",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT82",
+      "a": {
+        "partId": "P36",
+        "portId": "at_lcd_board"
+      },
+      "b": {
+        "partId": "DS1",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT83",
+      "a": {
+        "partId": "DS1",
+        "portId": "at_lcd_cover"
+      },
+      "b": {
+        "partId": "P38",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT84",
+      "a": {
+        "partId": "P38",
+        "portId": "at_lcd_knob"
+      },
+      "b": {
+        "partId": "P39",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT85",
+      "a": {
+        "partId": "P4",
+        "portId": "at_foot_FL"
+      },
+      "b": {
+        "partId": "ST2",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT86",
+      "a": {
+        "partId": "P6",
+        "portId": "at_foot_FR"
+      },
+      "b": {
+        "partId": "ST3",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT87",
+      "a": {
+        "partId": "P5",
+        "portId": "at_foot_RL"
+      },
+      "b": {
+        "partId": "ST4",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT88",
+      "a": {
+        "partId": "P7",
+        "portId": "at_foot_RR"
+      },
+      "b": {
+        "partId": "ST5",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT89",
+      "a": {
+        "partId": "P14",
+        "portId": "at_ubolt_L1"
+      },
+      "b": {
+        "partId": "F10",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT90",
+      "a": {
+        "partId": "P14",
+        "portId": "at_ubolt_L2"
+      },
+      "b": {
+        "partId": "F11",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT91",
+      "a": {
+        "partId": "P14",
+        "portId": "at_ubolt_R"
+      },
+      "b": {
+        "partId": "F12",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT92",
+      "a": {
+        "partId": "PS1",
+        "portId": "at_heatbed_cable_cover"
+      },
+      "b": {
+        "partId": "P40",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT93",
+      "a": {
+        "partId": "PS1",
+        "portId": "at_heatbed_cable_cover_clip"
+      },
+      "b": {
+        "partId": "P41",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT75",
+      "a": {
+        "partId": "P1",
+        "portId": "at_einsy_base"
+      },
+      "b": {
+        "partId": "P33",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT94",
+      "a": {
+        "partId": "P33",
+        "portId": "at_einsy_doors"
+      },
+      "b": {
+        "partId": "P42",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT78",
+      "a": {
+        "partId": "P23",
+        "portId": "at_xcb"
+      },
+      "b": {
+        "partId": "P34",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    }
+  ]
+}

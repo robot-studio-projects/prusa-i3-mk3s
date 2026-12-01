@@ -1,0 +1,79 @@
+{
+  "id": "prusa.y-motor-holder",
+  "name": "Y-motor-holder",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "y-motor-holder.stp",
+    "volume_cm3": 11.44
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [42, 48, 19]
+        },
+        "position": [0, -3, 9.5],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from y-motor-holder.stp.",
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_y_motor",
+      "kind": "face",
+      "position": [-0.2, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "96ef4a393e2539f1c1f1ccce5949967d.step"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "6f4ce0166b606b1c908cd9e2",
+      "bounds": {
+        "min": [-21, -27, 0],
+        "max": [21, 21, 19]
+      },
+      "volume_mm3": 11442.74,
+      "centerOfMass": [8.704, -9.509, 6.642],
+      "inertia": [2447959.7, 1448622.6, 3356003.5, -521794.9, -170018.5, 112827.5],
+      "triangles": 2362
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file y-motor-holder.stp (STEP). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 6.5
+}

@@ -1,0 +1,33 @@
+{
+  "id": "prusa.rubber-foot",
+  "name": "Rubber foot (anti-vibration)",
+  "domain": "mechanical",
+  "category": "structure",
+  "specs": {
+    "height_mm": 20,
+    "material": "rubber"
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [26, 26, 20]
+        },
+        "position": [0, 0, -10],
+        "color": "#2b2e33"
+      }
+    ]
+  },
+  "description": "Prusa's rubber foot under the Y-frame extrusions. Height not published: 20 mm assumed — enough that the LCD cover clears the table, as owners report it needs to.",
+  "group": "structure",
+  "mass_g": 6,
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, 1]
+    }
+  ]
+}

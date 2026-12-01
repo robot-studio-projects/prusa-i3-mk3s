@@ -1,0 +1,113 @@
+{
+  "id": "bearing.ball.f623zz",
+  "name": "F623ZZ flanged ball bearing 3×10×4",
+  "domain": "mechanical",
+  "category": "bearing",
+  "subcategory": "Flanged ball",
+  "standard": "ISO 15 · ISO 8443 (flange)",
+  "description": "Flanged miniature deep-groove ball bearing: the flange on the outer ring locates it axially in a plain through bore, with no shoulder to machine. Metal shields on both sides (ZZ, also written 2Z); greased for life. Load ratings and limiting speed as listed in NSK, Rolling Bearings for Industrial Machinery, CAT. No. E1103, pages C 062–C 065: another maker's bearing of this designation has the same boundary dimensions and may be rated differently.",
+  "tags": ["ball bearing", "flanged", "miniature", "بلبرینگ", "F623ZZ", "F623", "ZZ", "3x10x4"],
+  "specs": {
+    "designation": "F623ZZ",
+    "bore_mm": 3,
+    "outer_diameter_mm": 10,
+    "width_mm": 4,
+    "chamfer_mm": 0.15,
+    "dynamic_load_N": 695,
+    "static_load_N": 218,
+    "limiting_speed_rpm": 50000,
+    "seal": "ZZ",
+    "flange_diameter_mm": 11.5,
+    "flange_width_mm": 1
+  },
+  "mass_g": 1.86,
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "tube",
+          "outerRadius": 5,
+          "innerRadius": 4.02,
+          "height": 4
+        },
+        "position": [0, 0, 0],
+        "color": "#dfe3e8",
+        "material": "metal"
+      },
+      {
+        "shape": {
+          "type": "tube",
+          "outerRadius": 2.48,
+          "innerRadius": 1.5,
+          "height": 4
+        },
+        "position": [0, 0, 0],
+        "color": "#dfe3e8",
+        "material": "metal"
+      },
+      {
+        "shape": {
+          "type": "tube",
+          "outerRadius": 4.02,
+          "innerRadius": 2.48,
+          "height": 3.28
+        },
+        "position": [0, 0, 0],
+        "color": "#3a3d44",
+        "material": "metal"
+      },
+      {
+        "shape": {
+          "type": "tube",
+          "outerRadius": 5.75,
+          "innerRadius": 4.8,
+          "height": 1
+        },
+        "position": [0, 0, -1.5],
+        "color": "#dfe3e8",
+        "material": "metal"
+      }
+    ]
+  },
+  "ports": [
+    {
+      "id": "bore",
+      "kind": "bore",
+      "position": [0, 0, 0],
+      "axis": [0, 0, 1],
+      "diameter": 3,
+      "length": 4,
+      "note": "Inner ring bore (shaft fit)"
+    },
+    {
+      "id": "outer",
+      "kind": "shaft",
+      "position": [0, 0, 0],
+      "axis": [0, 0, 1],
+      "diameter": 10,
+      "length": 4,
+      "note": "Outer ring OD (housing fit)"
+    },
+    {
+      "id": "face_a",
+      "kind": "face",
+      "position": [0, 0, 2],
+      "axis": [0, 0, 1],
+      "note": "Side face +Z"
+    },
+    {
+      "id": "face_b",
+      "kind": "face",
+      "position": [0, 0, -2],
+      "axis": [0, 0, -1],
+      "note": "Side face −Z"
+    },
+    {
+      "id": "flange",
+      "kind": "face",
+      "position": [0, 0, -1],
+      "axis": [0, 0, 1],
+      "note": "Flange face that rests on the housing"
+    }
+  ]
+}

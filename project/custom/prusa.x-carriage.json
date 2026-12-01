@@ -1,0 +1,103 @@
+{
+  "id": "prusa.x-carriage",
+  "name": "X-carriage",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "x-carriage.stl",
+    "volume_cm3": 34.14
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [52, 91.5, 15]
+        },
+        "position": [-16.5, 30.75, 7.5],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from x-carriage.stl.",
+  "mass_g": 19.5,
+  "ports": [
+    {
+      "id": "on_xbearing_B",
+      "kind": "face",
+      "position": [-28.5, 0, 12],
+      "axis": [1, 0, 0]
+    },
+    {
+      "id": "at_xbearing_T1",
+      "kind": "face",
+      "position": [8, 45, 12],
+      "axis": [-1, 0, 0]
+    },
+    {
+      "id": "at_xbearing_T2",
+      "kind": "face",
+      "position": [-17, 45, 12],
+      "axis": [-1, 0, 0]
+    },
+    {
+      "id": "at_extruder_body",
+      "kind": "face",
+      "position": [-17, 15.5, 0],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_cable_holder",
+      "kind": "face",
+      "position": [-17, 25, 0],
+      "axis": [0, 0, 1]
+    },
+    {
+      "id": "at_xcb",
+      "kind": "face",
+      "position": [-17, 25, 0.2],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file x-carriage.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "e2f2a83ef59ebf6464708cabaa593d9a.stl"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "04265b21f0f4369536cb3324",
+      "bounds": {
+        "min": [-42.5, -15, 0],
+        "max": [9.5, 76.5, 15]
+      },
+      "volume_mm3": 34136.51,
+      "centerOfMass": [-16.687, 31.706, 5.986],
+      "inertia": [17997726.3, 6748306.5, 23645774, -222240.6, -49283.6, 457794],
+      "triangles": 7098
+    }
+  }
+}

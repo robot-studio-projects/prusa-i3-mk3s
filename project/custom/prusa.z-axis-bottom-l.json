@@ -1,0 +1,91 @@
+{
+  "id": "prusa.z-axis-bottom-l",
+  "name": "Z-axis-bottom (left)",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "z-axis-bottom.1.stl",
+    "volume_cm3": 23.81
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [50, 52.5, 36]
+        },
+        "position": [25, -34.25, 18],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from z-axis-bottom.1.stl.",
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_zrod_L",
+      "kind": "hole",
+      "position": [29.3, -16, 5.15],
+      "axis": [0, 0, 1]
+    },
+    {
+      "id": "at_zmotor_L",
+      "kind": "face",
+      "position": [29.3, -33, 7],
+      "axis": [0, 0, 1]
+    },
+    {
+      "id": "at_zcover_L",
+      "kind": "face",
+      "position": [29.3, -33, 4.8],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "2b242c366c8fe100cce446ced1b5d3b5.stl"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "2c0054a918b36d3ce8354198",
+      "bounds": {
+        "min": [0, -60.5, 0],
+        "max": [50, -8, 36]
+      },
+      "volume_mm3": 23805.08,
+      "centerOfMass": [16.752, -34.558, 9.117],
+      "inertia": [7580374.8, 7049063.1, 11326020.3, 154109, 1541585.5, -127448.7],
+      "triangles": 4784
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file z-axis-bottom.1.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 13.6
+}

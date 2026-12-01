@@ -1,0 +1,73 @@
+{
+  "id": "prusa.y-belt-tensioner",
+  "name": "Y-belt-tensioner",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "y-belt-tensioner.stp",
+    "volume_cm3": 5.79
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [27.5, 26.44, 18]
+        },
+        "position": [-16.75, 13.22, 0],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from y-belt-tensioner.stp.",
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "37a519b14f2fa4eded41e24fd47869a1.step"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "a7513478600e8f8d47ff0798",
+      "bounds": {
+        "min": [-30.5, 0, -9],
+        "max": [-3, 26.44, 9]
+      },
+      "volume_mm3": 5790.41,
+      "centerOfMass": [-12.551, 10.532, -1.016],
+      "inertia": [525706.7, 394162.9, 655440.8, -116695.5, 14080.8, 23135.3],
+      "triangles": 1506
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file y-belt-tensioner.stp (STEP). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 3.3
+}

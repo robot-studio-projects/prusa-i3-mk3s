@@ -1,0 +1,65 @@
+{
+  "id": "prusa.print-fan-support",
+  "name": "Print-fan-support",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "print-fan-support.stp",
+    "volume_cm3": 2.21
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [29.494, 14.3, 15.4]
+        },
+        "position": [-48.903, -0.3999999999999999, 7.7],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from print-fan-support.stp.",
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "a4f99127f86d2cf2dfd443146d6b3384.step"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "9fa096256a623094f1abbb78",
+      "bounds": {
+        "min": [-63.65, -7.55, 0],
+        "max": [-34.156, 6.75, 15.4]
+      },
+      "volume_mm3": 2212.81,
+      "centerOfMass": [-48.063, -0.561, 4.974],
+      "inertia": [64053.9, 218483, 207659.3, 28197.6, -20613.8, 7419.7],
+      "triangles": 1292
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file print-fan-support.stp (STEP). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 1.3
+}

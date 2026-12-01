@@ -1,0 +1,65 @@
+{
+  "id": "prusa.heatbed-cable-clip",
+  "name": "Heatbed-cable-clip",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "Heatbed-cable-clip.stl",
+    "volume_cm3": 2.57
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [26, 17, 12.929000000000002]
+        },
+        "position": [5, -17.5, 34.4645],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from Heatbed-cable-clip.stl.",
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "0a093f996cefb3c5ab6e609828dcf3fd.stl"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "4876405cd5d2380076afd2cf",
+      "bounds": {
+        "min": [-8, -26, 28],
+        "max": [18, -9, 40.929]
+      },
+      "volume_mm3": 2565.52,
+      "centerOfMass": [4.702, -16.548, 33.229],
+      "inertia": [82477.3, 128371.9, 162390.8, -3170.9, 2286.9, -8490.4],
+      "triangles": 1408
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file Heatbed-cable-clip.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 1.5
+}

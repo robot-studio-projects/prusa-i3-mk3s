@@ -1,0 +1,24 @@
+Group,Quantity,Part,Maker,Standard,Cut lengths (mm),Total length (m),Designators,Module
+Electronics,1,Delta 24 V 240 W power supply,,,,,PS2,prusa.psu
+Electronics,1,Einsy RAMBo 1.1a,,,,,U1,prusa.einsy
+Electronics,1,LCD controller 20×4 with encoder and SD,,,,,DS1,prusa.lcd-board
+Electronics,1,Magnetic heatbed MK52 24 V,,,,,PS1,prusa.mk52
+Electronics,1,Noctua NF-A4x10 5V (hotend fan),,,,,P30,prusa.fan-4010
+Electronics,1,SuperPINDA probe,,,,,S1,prusa.superpinda
+Motion,10,LM8UU linear ball bearing 8×15×24,,,,,B3 B4 B5 B6 B7 B8 B9 B12 B13 B14,bearing.linear.lm8uu
+Motion,4,F623ZZ flanged ball bearing 3×10×4,,ISO 15 · ISO 8443 (flange),,,B1 B2 B10 B11,bearing.ball.f623zz
+Motion,3,U-bolt M3 for LM8UU,,,,,F10 F11 F12,prusa.u-bolt
+Motion,2,"GT2 pulley 16T, bore 5 mm",,,,,T1 T4,transmission.pulley.gt2-16t-b5
+Motion,2,NEMA 17 stepper 42×40 mm (17HS4401),,NEMA ICS 16,,,M1 M4,motor.stepper.nema17-40
+Motion,2,Smooth rod Ø8 × 320 (Z axis),,,,,L3 L4,prusa.rod-8x320
+Motion,2,Smooth rod Ø8 × 330 (Y axis),,,,,L1 L2,prusa.rod-8x330
+Motion,2,Smooth rod Ø8 × 370 (X axis),,,,,L5 L6,prusa.rod-8x370
+Motion,2,T8×8 brass flange nut,,,,,T2 T3,transmission.leadscrew.t8-nut
+Motion,2,Z motor with Tr8×8 lead screw,,,,,M2 M3,prusa.z-motor
+Motion,1,"E3D V6 hotend (Prusa edition), 0.4 nozzle",,,,,P25,prusa.hotend-v6
+Motion,1,"GT2 belt 6 mm, X axis (850 mm)",,,,,T6,prusa.belt-x
+Motion,1,"GT2 belt 6 mm, Y axis (650 mm)",,,,,T5,prusa.belt-y
+Motion,1,NEMA 17 pancake stepper 42×20 mm,,NEMA ICS 16,,,M5,motor.stepper.nema17-20
+Motion,1,Spring steel sheet with PEI 254 × 241,,,,,ST1,prusa.steel-sheet
+Structure,9,Heatbed spacer Ø6 × 5,,,,,F1 F2 F3 F4 F5 F6 F7 F8 F9,prusa.heatbed-spacer
+Structure,4,Rubber foot (anti-vibration),,,,,ST2 ST3 ST4 ST5,prusa.rubber-foot

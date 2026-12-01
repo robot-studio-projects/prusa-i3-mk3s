@@ -1,0 +1,65 @@
+{
+  "id": "prusa.einsy-hinge-b",
+  "name": "Einsy-hinge (lower)",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "Einsy-hinges.2.stl",
+    "volume_cm3": 0.67
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [7.8, 13.485, 17]
+        },
+        "position": [-1.1, 9.9575, 8.5],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from Einsy-hinges.2.stl.",
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "c0ee0336888d4cb8c8ad1bd1c77cdc96.stl"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "1ad7b570e9a9994e35af15e4",
+      "bounds": {
+        "min": [-5, 3.215, 0],
+        "max": [2.8, 16.7, 17]
+      },
+      "volume_mm3": 671.03,
+      "centerOfMass": [-1.63, 8.836, 6.606],
+      "inertia": [20463.7, 14602.7, 11052.8, 2896.6, -1681.5, 2835.7],
+      "triangles": 528
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file Einsy-hinges.2.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 0.4
+}

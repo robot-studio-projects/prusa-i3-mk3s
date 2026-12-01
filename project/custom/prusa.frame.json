@@ -1,0 +1,338 @@
+{
+  "id": "prusa.frame",
+  "name": "Main frame (Z frame)",
+  "domain": "mechanical",
+  "category": "structure",
+  "specs": {
+    "material": "Aluminium 5052",
+    "volume_cm3": 320.33
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [380, 6, 363.77]
+        },
+        "position": [0, 3, 183.885],
+        "color": "#cdd1d6"
+      }
+    ]
+  },
+  "subcategory": "Custom · Solid",
+  "description": "Not published by Prusa. Derived: 6 mm plate; the Y extrusions, z-axis-bottom/top and the Einsy box bolt to it at the positions their printed parts give.",
+  "refPrefix": "P",
+  "tags": ["custom", "solid", "aluminium-5052"],
+  "mass_g": 858.5,
+  "ports": [
+    {
+      "id": "at_ext205_L",
+      "kind": "face",
+      "position": [-85, 0, 21.5],
+      "axis": [0, -1, 0]
+    },
+    {
+      "id": "at_ext120_L",
+      "kind": "face",
+      "position": [-122, 6, 21.5],
+      "axis": [0, 1, 0]
+    },
+    {
+      "id": "at_zbottom_L",
+      "kind": "face",
+      "position": [-198, 0, 50.265],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_ztop_L",
+      "kind": "face",
+      "position": [-197, 0, 365.765],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_ext205_R",
+      "kind": "face",
+      "position": [85, 0, 21.5],
+      "axis": [0, -1, 0]
+    },
+    {
+      "id": "at_ext120_R",
+      "kind": "face",
+      "position": [122, 6, 21.5],
+      "axis": [0, 1, 0]
+    },
+    {
+      "id": "at_zbottom_R",
+      "kind": "face",
+      "position": [185, 0, 50.265],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_ztop_R",
+      "kind": "face",
+      "position": [185, 0, 365.765],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_psu",
+      "kind": "face",
+      "position": [160, 55, 140],
+      "axis": [0, 0, 1]
+    },
+    {
+      "id": "at_einsy_base",
+      "kind": "face",
+      "position": [-137.5, 6, 140],
+      "axis": [-1, 0, 0]
+    }
+  ],
+  "manufacturing": {
+    "tolerance": "m",
+    "stock": {
+      "form": "sheet",
+      "size": [6]
+    },
+    "steps": [
+      {
+        "op": "laser",
+        "note": "Water jet or laser: outline and every hole from the DXF."
+      },
+      {
+        "op": "deburr"
+      },
+      {
+        "op": "finish",
+        "note": "Black anodise."
+      }
+    ],
+    "process": "laser-cut",
+    "material": "Aluminium 5052"
+  },
+  "solid": {
+    "features": [
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [-190, 2],
+            [190, 2],
+            [190, 359.77],
+            [184, 365.77],
+            [-184, 365.77],
+            [-190, 359.77]
+          ]
+        },
+        "height": 6,
+        "plane": "XZ"
+      },
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [-140, 37],
+            [-91, 37],
+            [-91, 32],
+            [-79, 32],
+            [-79, 37],
+            [-20, 37],
+            [-20, 18],
+            [20, 18],
+            [20, 37],
+            [79, 37],
+            [79, 32],
+            [91, 32],
+            [91, 37],
+            [140, 37],
+            [140, 335],
+            [-140, 335]
+          ]
+        },
+        "height": 6,
+        "plane": "XZ",
+        "mode": "cut"
+      },
+      {
+        "op": "hole",
+        "diameter": 5.5,
+        "at": [-133.6, 0, 9.9],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5.5,
+        "at": [-133.6, 0, 33.1],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5.5,
+        "at": [-110.4, 0, 9.9],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5.5,
+        "at": [-110.4, 0, 33.1],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5.5,
+        "at": [-96.6, 0, 9.9],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5.5,
+        "at": [-96.6, 0, 33.1],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5.5,
+        "at": [-73.4, 0, 9.9],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5.5,
+        "at": [-73.4, 0, 33.1],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5.5,
+        "at": [73.4, 0, 9.9],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5.5,
+        "at": [73.4, 0, 33.1],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5.5,
+        "at": [96.6, 0, 9.9],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5.5,
+        "at": [96.6, 0, 33.1],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5.5,
+        "at": [110.4, 0, 9.9],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5.5,
+        "at": [110.4, 0, 33.1],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5.5,
+        "at": [133.6, 0, 9.9],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5.5,
+        "at": [133.6, 0, 33.1],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3.4,
+        "at": [-172, 0, 38.26],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3.4,
+        "at": [-152, 0, 38.26],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3.4,
+        "at": [-162, 0, 18.26],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3.4,
+        "at": [-172, 0, 355.77],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3.4,
+        "at": [-152, 0, 355.77],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3.4,
+        "at": [172, 0, 38.26],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3.4,
+        "at": [152, 0, 38.26],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3.4,
+        "at": [162, 0, 18.26],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3.4,
+        "at": [172, 0, 355.77],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3.4,
+        "at": [152, 0, 355.77],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3.4,
+        "at": [-142.5, 0, 156.5],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3.4,
+        "at": [-142.5, 0, 250.5],
+        "axis": [0, 1, 0]
+      }
+    ],
+    "color": "#cdd1d6",
+    "derived": {
+      "hash": "000bbd4eec3adeaecc61c9d0",
+      "bounds": {
+        "min": [-190, 0, 2],
+        "max": [190, 6, 365.77]
+      },
+      "volume_mm3": 320325.1,
+      "centerOfMass": [0.048, 3, 184.208],
+      "inertia": [5230348950.5, 11883402385.2, 6654975385.4, 0, -299514.2, 0],
+      "triangles": 5912
+    }
+  }
+}

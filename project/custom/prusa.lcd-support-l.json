@@ -1,0 +1,73 @@
+{
+  "id": "prusa.lcd-support-l",
+  "name": "LCD-support (right)",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "lcd-supports.1.stl",
+    "volume_cm3": 12.71
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [65.692, 47.48, 10]
+        },
+        "position": [-31.345999999999997, -24.929, 5],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from lcd-supports.1.stl.",
+  "mass_g": 7.3,
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file lcd-supports.1.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "e99e6dd17b29d43503f84f7952b74b54.stl"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "b3a6609a688a7ce7738f92f0",
+      "bounds": {
+        "min": [-64.192, -48.669, 0],
+        "max": [1.5, -1.189, 10]
+      },
+      "volume_mm3": 12712.91,
+      "centerOfMass": [-25.084, -20.111, 4.979],
+      "inertia": [1998085.1, 3308802.4, 5091523.7, 1448456, 3944.5, -1415.2],
+      "triangles": 832
+    }
+  }
+}

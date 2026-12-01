@@ -1,0 +1,252 @@
+{
+  "id": "prusa.front-plate",
+  "name": "Y-frame front plate",
+  "domain": "mechanical",
+  "category": "structure",
+  "specs": {
+    "material": "Aluminium 5052",
+    "volume_cm3": 50.76
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [205, 6, 50]
+        },
+        "position": [0, 3, 25],
+        "color": "#cdd1d6"
+      }
+    ]
+  },
+  "subcategory": "Custom · Solid",
+  "description": "From MK3-front-plate.dxf (drawn upside down there). Carries the Y idler, the front Y rod holders and the LCD supports.",
+  "refPrefix": "P",
+  "tags": ["custom", "solid", "aluminium-5052"],
+  "mass_g": 136,
+  "ports": [
+    {
+      "id": "on_ext205_L",
+      "kind": "face",
+      "position": [-85, 6, 21.5],
+      "axis": [0, 1, 0]
+    },
+    {
+      "id": "at_yholder_FL",
+      "kind": "face",
+      "position": [-85, 16, 40],
+      "axis": [0, 1, 0]
+    },
+    {
+      "id": "at_yholder_FR",
+      "kind": "face",
+      "position": [85, 6, 40],
+      "axis": [0, -1, 0]
+    },
+    {
+      "id": "at_y_belt_idler",
+      "kind": "face",
+      "position": [0, 25, 30.3],
+      "axis": [0, 1, 0]
+    },
+    {
+      "id": "at_yrod_L",
+      "kind": "hole",
+      "position": [-85, 6.5, 47],
+      "axis": [0, -1, 0]
+    },
+    {
+      "id": "at_yrod_R",
+      "kind": "hole",
+      "position": [85, 6.5, 47],
+      "axis": [0, -1, 0]
+    },
+    {
+      "id": "at_belt_y",
+      "kind": "face",
+      "position": [0, 170.4, 23.2],
+      "axis": [0, 0, 1]
+    },
+    {
+      "id": "at_lcd_support_left",
+      "kind": "face",
+      "position": [-55, -61.5, -1],
+      "axis": [-1, 0, 0]
+    },
+    {
+      "id": "at_lcd_support_right",
+      "kind": "face",
+      "position": [65, -1.5, -3],
+      "axis": [-1, 0, 0]
+    }
+  ],
+  "manufacturing": {
+    "process": "laser-cut",
+    "material": "Aluminium 5052",
+    "note": "Thickness and alloy assumed: Prusa's DXF gives the outline only. Black anodise.",
+    "tolerance": "m",
+    "stock": {
+      "form": "sheet",
+      "size": [6]
+    },
+    "steps": [
+      {
+        "op": "laser",
+        "note": "Water jet or laser: outline and every hole from the DXF."
+      },
+      {
+        "op": "deburr"
+      },
+      {
+        "op": "finish",
+        "note": "Black anodise."
+      }
+    ]
+  },
+  "solid": {
+    "features": [
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [102.5, 33],
+            [102.5, 7],
+            [95, 0],
+            [64, 0],
+            [52, 11.5],
+            [-52, 11.5],
+            [-64, 0],
+            [-95, 0],
+            [-102.5, 7],
+            [-102.5, 33],
+            [-92.5, 50],
+            [92.5, 50]
+          ]
+        },
+        "height": 6,
+        "plane": "XZ"
+      },
+      {
+        "op": "hole",
+        "diameter": 5,
+        "at": [-96.6, 0, 9.9],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5,
+        "at": [-96.6, 0, 33.1],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5,
+        "at": [-73.4, 0, 9.9],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5,
+        "at": [-73.4, 0, 33.1],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5,
+        "at": [73.4, 0, 9.9],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5,
+        "at": [73.4, 0, 33.1],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5,
+        "at": [96.6, 0, 9.9],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 5,
+        "at": [96.6, 0, 33.1],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3,
+        "at": [0, 0, 20],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3,
+        "at": [0, 0, 46],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3.3,
+        "at": [-60, 0, 21],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3.3,
+        "at": [-60, 0, 32],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3.3,
+        "at": [60, 0, 21],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3.3,
+        "at": [60, 0, 32],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3,
+        "at": [-90.5, 0, 40],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3,
+        "at": [-79.5, 0, 40],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3,
+        "at": [79.5, 0, 40],
+        "axis": [0, 1, 0]
+      },
+      {
+        "op": "hole",
+        "diameter": 3,
+        "at": [90.5, 0, 40],
+        "axis": [0, 1, 0]
+      }
+    ],
+    "color": "#cdd1d6",
+    "derived": {
+      "hash": "e3d4242ca920983c2478184a",
+      "bounds": {
+        "min": [-102.5, 0, 0],
+        "max": [102.5, 6, 50]
+      },
+      "volume_mm3": 50758.78,
+      "centerOfMass": [0, 3, 27.814],
+      "inertia": [8682400.4, 192741910.1, 184364062.5, 0, 0, 0],
+      "triangles": 3788
+    }
+  }
+}

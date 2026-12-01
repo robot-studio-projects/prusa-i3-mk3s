@@ -1,0 +1,73 @@
+{
+  "id": "prusa.heatbed-cable-cover",
+  "name": "Heatbed-cable-cover",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "heatbed-cable-cover.stl",
+    "volume_cm3": 5.23
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [36, 36, 9]
+        },
+        "position": [0, 18, -4.5],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from heatbed-cable-cover.stl.",
+  "mass_g": 3,
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file heatbed-cable-cover.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "d8202696bdd15c759cfb5f4afc294f5e.stl"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "a79643fafd9dd27eda566285",
+      "bounds": {
+        "min": [-18, 0, -9],
+        "max": [18, 36, 0]
+      },
+      "volume_mm3": 5234.85,
+      "centerOfMass": [0.005, 19.033, -5.902],
+      "inertia": [556773.9, 751244.2, 1257961.4, -9.2, 23.8, -2453.7],
+      "triangles": 2790
+    }
+  }
+}

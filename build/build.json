@@ -1,0 +1,700 @@
+{
+ "robotStudio": "build",
+ "project": {
+  "id": "s3ua6t25hywy",
+  "name": "Original Prusa i3 MK3S+"
+ },
+ "writtenAt": "2026-12-01T08:53:38.370Z",
+ "files": [
+  {
+   "path": "1-buy/shopping-list.pdf",
+   "step": "buy",
+   "bytes": 11182
+  },
+  {
+   "path": "1-buy/shopping-list.csv",
+   "step": "buy",
+   "bytes": 1766
+  },
+  {
+   "path": "2-make/3d-print/y-rod-holder_x4.stl",
+   "step": "make",
+   "bytes": 717984
+  },
+  {
+   "path": "2-make/3d-print/y-rod-holder_x4.3mf",
+   "step": "make",
+   "bytes": 137278
+  },
+  {
+   "path": "2-make/3d-print/y-rod-holder_x4.step",
+   "step": "make",
+   "bytes": 405031
+  },
+  {
+   "path": "2-make/3d-print/y-rod-holder_x4-drawing.pdf",
+   "step": "make",
+   "bytes": 66723
+  },
+  {
+   "path": "2-make/3d-print/z-screw-cover_x2.stl",
+   "step": "make",
+   "bytes": 219184
+  },
+  {
+   "path": "2-make/3d-print/z-screw-cover_x2.3mf",
+   "step": "make",
+   "bytes": 44335
+  },
+  {
+   "path": "2-make/3d-print/z-screw-cover_x2.step",
+   "step": "make",
+   "bytes": 8511581
+  },
+  {
+   "path": "2-make/3d-print/z-screw-cover_x2-drawing.pdf",
+   "step": "make",
+   "bytes": 654581
+  },
+  {
+   "path": "2-make/3d-print/cable-holder_x1.stl",
+   "step": "make",
+   "bytes": 70684
+  },
+  {
+   "path": "2-make/3d-print/cable-holder_x1.3mf",
+   "step": "make",
+   "bytes": 13076
+  },
+  {
+   "path": "2-make/3d-print/cable-holder_x1.step",
+   "step": "make",
+   "bytes": 1643408
+  },
+  {
+   "path": "2-make/3d-print/cable-holder_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 130885
+  },
+  {
+   "path": "2-make/3d-print/einsy-base_x1.stl",
+   "step": "make",
+   "bytes": 432684
+  },
+  {
+   "path": "2-make/3d-print/einsy-base_x1.3mf",
+   "step": "make",
+   "bytes": 77792
+  },
+  {
+   "path": "2-make/3d-print/einsy-base_x1.step",
+   "step": "make",
+   "bytes": 10039379
+  },
+  {
+   "path": "2-make/3d-print/einsy-base_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 741051
+  },
+  {
+   "path": "2-make/3d-print/einsy-doors_x1.stl",
+   "step": "make",
+   "bytes": 116784
+  },
+  {
+   "path": "2-make/3d-print/einsy-doors_x1.3mf",
+   "step": "make",
+   "bytes": 21670
+  },
+  {
+   "path": "2-make/3d-print/einsy-doors_x1.step",
+   "step": "make",
+   "bytes": 2493981
+  },
+  {
+   "path": "2-make/3d-print/einsy-doors_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 216041
+  },
+  {
+   "path": "2-make/3d-print/extruder-body_x1.stl",
+   "step": "make",
+   "bytes": 5325634
+  },
+  {
+   "path": "2-make/3d-print/extruder-body_x1.3mf",
+   "step": "make",
+   "bytes": 1165561
+  },
+  {
+   "path": "2-make/3d-print/extruder-body_x1.step",
+   "step": "make",
+   "bytes": 1596000
+  },
+  {
+   "path": "2-make/3d-print/extruder-body_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 371670
+  },
+  {
+   "path": "2-make/3d-print/extruder-cover_x1.stl",
+   "step": "make",
+   "bytes": 1346784
+  },
+  {
+   "path": "2-make/3d-print/extruder-cover_x1.3mf",
+   "step": "make",
+   "bytes": 293447
+  },
+  {
+   "path": "2-make/3d-print/extruder-cover_x1.step",
+   "step": "make",
+   "bytes": 1047061
+  },
+  {
+   "path": "2-make/3d-print/extruder-cover_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 203832
+  },
+  {
+   "path": "2-make/3d-print/extruder-idler_x1.stl",
+   "step": "make",
+   "bytes": 503684
+  },
+  {
+   "path": "2-make/3d-print/extruder-idler_x1.3mf",
+   "step": "make",
+   "bytes": 102527
+  },
+  {
+   "path": "2-make/3d-print/extruder-idler_x1.step",
+   "step": "make",
+   "bytes": 374110
+  },
+  {
+   "path": "2-make/3d-print/extruder-idler_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 84693
+  },
+  {
+   "path": "2-make/3d-print/extruder-motor-plate_x1.stl",
+   "step": "make",
+   "bytes": 2702334
+  },
+  {
+   "path": "2-make/3d-print/extruder-motor-plate_x1.3mf",
+   "step": "make",
+   "bytes": 593799
+  },
+  {
+   "path": "2-make/3d-print/extruder-motor-plate_x1.step",
+   "step": "make",
+   "bytes": 1112438
+  },
+  {
+   "path": "2-make/3d-print/extruder-motor-plate_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 310910
+  },
+  {
+   "path": "2-make/3d-print/fs-cover_x1.stl",
+   "step": "make",
+   "bytes": 853084
+  },
+  {
+   "path": "2-make/3d-print/fs-cover_x1.3mf",
+   "step": "make",
+   "bytes": 177978
+  },
+  {
+   "path": "2-make/3d-print/fs-cover_x1.step",
+   "step": "make",
+   "bytes": 175090
+  },
+  {
+   "path": "2-make/3d-print/fs-cover_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 35538
+  },
+  {
+   "path": "2-make/3d-print/heatbed-cable-cover_x1.stl",
+   "step": "make",
+   "bytes": 139584
+  },
+  {
+   "path": "2-make/3d-print/heatbed-cable-cover_x1.3mf",
+   "step": "make",
+   "bytes": 24965
+  },
+  {
+   "path": "2-make/3d-print/heatbed-cable-cover_x1.step",
+   "step": "make",
+   "bytes": 3439723
+  },
+  {
+   "path": "2-make/3d-print/heatbed-cable-cover_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 238884
+  },
+  {
+   "path": "2-make/3d-print/heatbed-cable-cover-clip_x1.stl",
+   "step": "make",
+   "bytes": 76184
+  },
+  {
+   "path": "2-make/3d-print/heatbed-cable-cover-clip_x1.3mf",
+   "step": "make",
+   "bytes": 14227
+  },
+  {
+   "path": "2-make/3d-print/heatbed-cable-cover-clip_x1.step",
+   "step": "make",
+   "bytes": 2109730
+  },
+  {
+   "path": "2-make/3d-print/heatbed-cable-cover-clip_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 162867
+  },
+  {
+   "path": "2-make/3d-print/lcd-cover_x1.stl",
+   "step": "make",
+   "bytes": 198084
+  },
+  {
+   "path": "2-make/3d-print/lcd-cover_x1.3mf",
+   "step": "make",
+   "bytes": 37192
+  },
+  {
+   "path": "2-make/3d-print/lcd-cover_x1.step",
+   "step": "make",
+   "bytes": 4331410
+  },
+  {
+   "path": "2-make/3d-print/lcd-cover_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 330682
+  },
+  {
+   "path": "2-make/3d-print/lcd-knob_x1.stl",
+   "step": "make",
+   "bytes": 534884
+  },
+  {
+   "path": "2-make/3d-print/lcd-knob_x1.3mf",
+   "step": "make",
+   "bytes": 110269
+  },
+  {
+   "path": "2-make/3d-print/lcd-knob_x1.step",
+   "step": "make",
+   "bytes": 377613
+  },
+  {
+   "path": "2-make/3d-print/lcd-knob_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 65344
+  },
+  {
+   "path": "2-make/3d-print/lcd-support-left-sd-shield_x1.stl",
+   "step": "make",
+   "bytes": 45684
+  },
+  {
+   "path": "2-make/3d-print/lcd-support-left-sd-shield_x1.3mf",
+   "step": "make",
+   "bytes": 9361
+  },
+  {
+   "path": "2-make/3d-print/lcd-support-left-sd-shield_x1.step",
+   "step": "make",
+   "bytes": 990050
+  },
+  {
+   "path": "2-make/3d-print/lcd-support-left-sd-shield_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 84210
+  },
+  {
+   "path": "2-make/3d-print/lcd-support-right_x1.stl",
+   "step": "make",
+   "bytes": 41684
+  },
+  {
+   "path": "2-make/3d-print/lcd-support-right_x1.3mf",
+   "step": "make",
+   "bytes": 8375
+  },
+  {
+   "path": "2-make/3d-print/lcd-support-right_x1.step",
+   "step": "make",
+   "bytes": 846044
+  },
+  {
+   "path": "2-make/3d-print/lcd-support-right_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 82564
+  },
+  {
+   "path": "2-make/3d-print/x-carriage_x1.stl",
+   "step": "make",
+   "bytes": 354984
+  },
+  {
+   "path": "2-make/3d-print/x-carriage_x1.3mf",
+   "step": "make",
+   "bytes": 66437
+  },
+  {
+   "path": "2-make/3d-print/x-carriage_x1.step",
+   "step": "make",
+   "bytes": 8990631
+  },
+  {
+   "path": "2-make/3d-print/x-carriage_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 621657
+  },
+  {
+   "path": "2-make/3d-print/x-carriage-back_x1.stl",
+   "step": "make",
+   "bytes": 158284
+  },
+  {
+   "path": "2-make/3d-print/x-carriage-back_x1.3mf",
+   "step": "make",
+   "bytes": 29385
+  },
+  {
+   "path": "2-make/3d-print/x-carriage-back_x1.step",
+   "step": "make",
+   "bytes": 3707006
+  },
+  {
+   "path": "2-make/3d-print/x-carriage-back_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 273717
+  },
+  {
+   "path": "2-make/3d-print/x-end-idler_x1.stl",
+   "step": "make",
+   "bytes": 297284
+  },
+  {
+   "path": "2-make/3d-print/x-end-idler_x1.3mf",
+   "step": "make",
+   "bytes": 59932
+  },
+  {
+   "path": "2-make/3d-print/x-end-idler_x1.step",
+   "step": "make",
+   "bytes": 7768691
+  },
+  {
+   "path": "2-make/3d-print/x-end-idler_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 531036
+  },
+  {
+   "path": "2-make/3d-print/x-end-motor_x1.stl",
+   "step": "make",
+   "bytes": 406684
+  },
+  {
+   "path": "2-make/3d-print/x-end-motor_x1.3mf",
+   "step": "make",
+   "bytes": 76826
+  },
+  {
+   "path": "2-make/3d-print/x-end-motor_x1.step",
+   "step": "make",
+   "bytes": 11808441
+  },
+  {
+   "path": "2-make/3d-print/x-end-motor_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 846143
+  },
+  {
+   "path": "2-make/3d-print/y-belt-holder_x1.stl",
+   "step": "make",
+   "bytes": 209784
+  },
+  {
+   "path": "2-make/3d-print/y-belt-holder_x1.3mf",
+   "step": "make",
+   "bytes": 42257
+  },
+  {
+   "path": "2-make/3d-print/y-belt-holder_x1.step",
+   "step": "make",
+   "bytes": 521831
+  },
+  {
+   "path": "2-make/3d-print/y-belt-holder_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 72888
+  },
+  {
+   "path": "2-make/3d-print/y-belt-idler_x1.stl",
+   "step": "make",
+   "bytes": 342984
+  },
+  {
+   "path": "2-make/3d-print/y-belt-idler_x1.3mf",
+   "step": "make",
+   "bytes": 64623
+  },
+  {
+   "path": "2-make/3d-print/y-belt-idler_x1.step",
+   "step": "make",
+   "bytes": 457421
+  },
+  {
+   "path": "2-make/3d-print/y-belt-idler_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 52528
+  },
+  {
+   "path": "2-make/3d-print/y-belt-tensioner_x1.stl",
+   "step": "make",
+   "bytes": 189284
+  },
+  {
+   "path": "2-make/3d-print/y-belt-tensioner_x1.3mf",
+   "step": "make",
+   "bytes": 38923
+  },
+  {
+   "path": "2-make/3d-print/y-belt-tensioner_x1.step",
+   "step": "make",
+   "bytes": 575305
+  },
+  {
+   "path": "2-make/3d-print/y-belt-tensioner_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 81874
+  },
+  {
+   "path": "2-make/3d-print/y-motor-holder_x1.stl",
+   "step": "make",
+   "bytes": 363784
+  },
+  {
+   "path": "2-make/3d-print/y-motor-holder_x1.3mf",
+   "step": "make",
+   "bytes": 69084
+  },
+  {
+   "path": "2-make/3d-print/y-motor-holder_x1.step",
+   "step": "make",
+   "bytes": 530172
+  },
+  {
+   "path": "2-make/3d-print/y-motor-holder_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 68844
+  },
+  {
+   "path": "2-make/3d-print/z-axis-bottom-left_x1.stl",
+   "step": "make",
+   "bytes": 239284
+  },
+  {
+   "path": "2-make/3d-print/z-axis-bottom-left_x1.3mf",
+   "step": "make",
+   "bytes": 44392
+  },
+  {
+   "path": "2-make/3d-print/z-axis-bottom-left_x1.step",
+   "step": "make",
+   "bytes": 6029908
+  },
+  {
+   "path": "2-make/3d-print/z-axis-bottom-left_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 409292
+  },
+  {
+   "path": "2-make/3d-print/z-axis-bottom-right_x1.stl",
+   "step": "make",
+   "bytes": 246184
+  },
+  {
+   "path": "2-make/3d-print/z-axis-bottom-right_x1.3mf",
+   "step": "make",
+   "bytes": 45853
+  },
+  {
+   "path": "2-make/3d-print/z-axis-bottom-right_x1.step",
+   "step": "make",
+   "bytes": 6177468
+  },
+  {
+   "path": "2-make/3d-print/z-axis-bottom-right_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 421586
+  },
+  {
+   "path": "2-make/3d-print/z-axis-top-left_x1.stl",
+   "step": "make",
+   "bytes": 74984
+  },
+  {
+   "path": "2-make/3d-print/z-axis-top-left_x1.3mf",
+   "step": "make",
+   "bytes": 14229
+  },
+  {
+   "path": "2-make/3d-print/z-axis-top-left_x1.step",
+   "step": "make",
+   "bytes": 1731408
+  },
+  {
+   "path": "2-make/3d-print/z-axis-top-left_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 139638
+  },
+  {
+   "path": "2-make/3d-print/z-axis-top-right_x1.stl",
+   "step": "make",
+   "bytes": 74984
+  },
+  {
+   "path": "2-make/3d-print/z-axis-top-right_x1.3mf",
+   "step": "make",
+   "bytes": 14462
+  },
+  {
+   "path": "2-make/3d-print/z-axis-top-right_x1.step",
+   "step": "make",
+   "bytes": 1727264
+  },
+  {
+   "path": "2-make/3d-print/z-axis-top-right_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 132206
+  },
+  {
+   "path": "2-make/laser-cut/main-frame-z-frame_x1.dxf",
+   "step": "make",
+   "bytes": 2391
+  },
+  {
+   "path": "2-make/laser-cut/main-frame-z-frame_x1.svg",
+   "step": "make",
+   "bytes": 3083
+  },
+  {
+   "path": "2-make/laser-cut/main-frame-z-frame_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 94270
+  },
+  {
+   "path": "2-make/laser-cut/main-frame-z-frame_x1-drawing.dxf",
+   "step": "make",
+   "bytes": 184730
+  },
+  {
+   "path": "2-make/laser-cut/y-carriage_x1.step",
+   "step": "make",
+   "bytes": 1230961
+  },
+  {
+   "path": "2-make/laser-cut/y-carriage_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 146472
+  },
+  {
+   "path": "2-make/laser-cut/y-carriage_x1-drawing.dxf",
+   "step": "make",
+   "bytes": 268387
+  },
+  {
+   "path": "2-make/laser-cut/y-frame-front-plate_x1.dxf",
+   "step": "make",
+   "bytes": 1542
+  },
+  {
+   "path": "2-make/laser-cut/y-frame-front-plate_x1.svg",
+   "step": "make",
+   "bytes": 1713
+  },
+  {
+   "path": "2-make/laser-cut/y-frame-front-plate_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 57744
+  },
+  {
+   "path": "2-make/laser-cut/y-frame-front-plate_x1-drawing.dxf",
+   "step": "make",
+   "bytes": 116422
+  },
+  {
+   "path": "2-make/laser-cut/y-frame-rear-plate_x1.dxf",
+   "step": "make",
+   "bytes": 1536
+  },
+  {
+   "path": "2-make/laser-cut/y-frame-rear-plate_x1.svg",
+   "step": "make",
+   "bytes": 1480
+  },
+  {
+   "path": "2-make/laser-cut/y-frame-rear-plate_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 48866
+  },
+  {
+   "path": "2-make/laser-cut/y-frame-rear-plate_x1-drawing.dxf",
+   "step": "make",
+   "bytes": 98040
+  },
+  {
+   "path": "2-make/other/extrusion-3030-120-par-hwr-mk3-3030-120_x2.step",
+   "step": "make",
+   "bytes": 180711
+  },
+  {
+   "path": "2-make/other/extrusion-3030-120-par-hwr-mk3-3030-120_x2-drawing.pdf",
+   "step": "make",
+   "bytes": 32023
+  },
+  {
+   "path": "2-make/other/extrusion-3030-120-par-hwr-mk3-3030-120_x2-drawing.dxf",
+   "step": "make",
+   "bytes": 60755
+  },
+  {
+   "path": "2-make/other/extrusion-3030-205-par-hwr-mk3-3030-205_x2.step",
+   "step": "make",
+   "bytes": 180726
+  },
+  {
+   "path": "2-make/other/extrusion-3030-205-par-hwr-mk3-3030-205_x2-drawing.pdf",
+   "step": "make",
+   "bytes": 33109
+  },
+  {
+   "path": "2-make/other/extrusion-3030-205-par-hwr-mk3-3030-205_x2-drawing.dxf",
+   "step": "make",
+   "bytes": 61515
+  },
+  {
+   "path": "2-make/bench-work.txt",
+   "step": "make",
+   "bytes": 942
+  },
+  {
+   "path": "4-assemble/assembly.txt",
+   "step": "assemble",
+   "bytes": 3808
+  },
+  {
+   "path": "README.txt",
+   "step": null,
+   "bytes": 13955
+  }
+ ]
+}

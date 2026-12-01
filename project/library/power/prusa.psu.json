@@ -1,0 +1,47 @@
+{
+  "id": "prusa.psu",
+  "name": "Delta 24 V 240 W power supply",
+  "domain": "electromechanical",
+  "category": "power",
+  "specs": {
+    "output_V": 24,
+    "power_W": 240,
+    "input": "100–240 V AC"
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [40, 98, 175]
+        },
+        "position": [0, 0, 87.5],
+        "color": "#9aa1aa"
+      }
+    ]
+  },
+  "description": "Prusa MK3S+ PSU (Delta, 24 V DC, 240 W) with the power panic signal. Outline assumed 175 × 98 × 40 mm.",
+  "group": "electronics",
+  "mass_g": 700,
+  "pins": [
+    {
+      "id": "V+",
+      "name": "V+",
+      "kind": "power_out",
+      "voltage": 24
+    },
+    {
+      "id": "V-",
+      "name": "V-",
+      "kind": "ground"
+    }
+  ],
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "prusa.z-motor",
+  "name": "Z motor with Tr8×8 lead screw",
+  "domain": "mechanical",
+  "category": "motor",
+  "specs": {
+    "frame_mm": 42.3,
+    "body_length_mm": 34,
+    "step_angle_deg": 1.8,
+    "lead_mm": 8,
+    "screw": "Tr8×8",
+    "screw_length_mm": 320,
+    "holding_torque_Nm": 0.4,
+    "rated_current_A": 1,
+    "mount_hole_pitch_mm": 31
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [42.3, 42.3, 34]
+        },
+        "position": [0, 0, -17],
+        "color": "#2b2e33"
+      },
+      {
+        "shape": {
+          "type": "cylinder",
+          "radius": 11,
+          "height": 2
+        },
+        "position": [0, 0, 1],
+        "color": "#8c939c"
+      },
+      {
+        "shape": {
+          "type": "cylinder",
+          "radius": 4,
+          "height": 320
+        },
+        "position": [0, 0, 160],
+        "color": "#c9ced6"
+      }
+    ]
+  },
+  "description": "NEMA 17, 1.8°, with the trapezoidal Tr8×8 lead screw as its shaft, as Prusa supplies it. Body length and screw length assumed.",
+  "group": "motion",
+  "mass_g": 340,
+  "pins": [
+    {
+      "id": "A+",
+      "name": "A+",
+      "kind": "passive"
+    },
+    {
+      "id": "A-",
+      "name": "A-",
+      "kind": "passive"
+    },
+    {
+      "id": "B+",
+      "name": "B+",
+      "kind": "passive"
+    },
+    {
+      "id": "B-",
+      "name": "B-",
+      "kind": "passive"
+    }
+  ],
+  "ports": [
+    {
+      "id": "face",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, 1]
+    },
+    {
+      "id": "screw",
+      "kind": "shaft",
+      "position": [0, 0, 0],
+      "axis": [0, 0, 1],
+      "diameter": 8,
+      "length": 320
+    }
+  ]
+}

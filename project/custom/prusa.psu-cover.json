@@ -1,0 +1,65 @@
+{
+  "id": "prusa.psu-cover",
+  "name": "PSU-cover (Delta)",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "psu-cover-DELTA.step",
+    "volume_cm3": 12.46
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [26.3, 100.6, 29.7]
+        },
+        "position": [13.15, 52.5, -31.15],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from psu-cover-DELTA.step.",
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "e397dd7d6c18d53528a45faf1dae8a96.step"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "9f1a205570515d2722553f3b",
+      "bounds": {
+        "min": [0, 2.2, -46],
+        "max": [26.3, 102.8, -16.3]
+      },
+      "volume_mm3": 12463.74,
+      "centerOfMass": [8.055, 49.391, -25.583],
+      "inertia": [16634411.8, 1707702.8, 16294726.5, -272447.7, -393579.6, -397953.5],
+      "triangles": 3322
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file psu-cover-DELTA.step (STEP). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 7.1
+}

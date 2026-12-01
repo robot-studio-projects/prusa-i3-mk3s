@@ -1,0 +1,137 @@
+{
+  "id": "prusa.hotend-v6",
+  "name": "E3D V6 hotend (Prusa edition), 0.4 nozzle",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "overall_length_mm": 62.2,
+    "heatsink_diameter_mm": 22.3,
+    "filament_mm": 1.75,
+    "nozzle_mm": 0.4,
+    "heater_W": 40,
+    "voltage_V": 24
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "cylinder",
+          "radius": 8,
+          "height": 3.7
+        },
+        "position": [0, 0, -1.85],
+        "color": "#b9bec6"
+      },
+      {
+        "shape": {
+          "type": "cylinder",
+          "radius": 6,
+          "height": 6
+        },
+        "position": [0, 0, -6.7],
+        "color": "#b9bec6"
+      },
+      {
+        "shape": {
+          "type": "cylinder",
+          "radius": 8,
+          "height": 3
+        },
+        "position": [0, 0, -11.2],
+        "color": "#b9bec6"
+      },
+      {
+        "shape": {
+          "type": "cylinder",
+          "radius": 7,
+          "height": 12.3
+        },
+        "position": [0, 0, -18.85],
+        "color": "#b9bec6"
+      },
+      {
+        "shape": {
+          "type": "cylinder",
+          "radius": 11.15,
+          "height": 17.7
+        },
+        "position": [0, 0, -33.85],
+        "color": "#b9bec6"
+      },
+      {
+        "shape": {
+          "type": "cylinder",
+          "radius": 3.5,
+          "height": 8
+        },
+        "position": [0, 0, -42.7],
+        "color": "#c0c4ca"
+      },
+      {
+        "shape": {
+          "type": "box",
+          "size": [16, 20, 11.5]
+        },
+        "position": [4, 0, -52.45],
+        "color": "#c7a64b"
+      },
+      {
+        "shape": {
+          "type": "cylinder",
+          "radius": 3.5,
+          "height": 4
+        },
+        "position": [0, 0, -60.2],
+        "color": "#c7a64b"
+      },
+      {
+        "shape": {
+          "type": "cylinder",
+          "radius": 1,
+          "height": 1
+        },
+        "position": [0, 0, -61.7],
+        "color": "#c7a64b"
+      }
+    ]
+  },
+  "description": "All-metal V6: groove mount Ø12/Ø16, heatsink Ø22.3, heater block, 0.4 mm brass nozzle; 24 V 40 W heater, thermistor. 62.2 mm from the top of the heatsink to the nozzle tip.",
+  "group": "motion",
+  "mass_g": 50,
+  "pins": [
+    {
+      "id": "HEAT+",
+      "name": "HEAT+",
+      "kind": "passive"
+    },
+    {
+      "id": "HEAT-",
+      "name": "HEAT-",
+      "kind": "passive"
+    },
+    {
+      "id": "THERM",
+      "name": "THERM",
+      "kind": "passive"
+    },
+    {
+      "id": "THERM_GND",
+      "name": "THERM_GND",
+      "kind": "ground"
+    }
+  ],
+  "ports": [
+    {
+      "id": "top",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, 1]
+    },
+    {
+      "id": "nozzle",
+      "kind": "face",
+      "position": [0, 0, -62.2],
+      "axis": [0, 0, -1]
+    }
+  ]
+}

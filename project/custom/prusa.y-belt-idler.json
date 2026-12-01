@@ -1,0 +1,85 @@
+{
+  "id": "prusa.y-belt-idler",
+  "name": "Y-belt-idler",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "y-belt-idler.stp",
+    "volume_cm3": 11.11
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [23, 34, 25]
+        },
+        "position": [0, 2.6999999999999993, -6.5],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from y-belt-idler.stp.",
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_y_idler_bearing_1",
+      "kind": "shaft",
+      "position": [2.25, 0, 0],
+      "axis": [1, 0, 0]
+    },
+    {
+      "id": "at_y_idler_bearing_2",
+      "kind": "shaft",
+      "position": [-1.75, 0, 0],
+      "axis": [-1, 0, 0]
+    }
+  ],
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "a64d84867e3853f9a7432b2183b108e6.step"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "c49d8425d50e63afc2be764b",
+      "bounds": {
+        "min": [-11.5, -14.3, -19],
+        "max": [11.5, 19.7, 6]
+      },
+      "volume_mm3": 11112.03,
+      "centerOfMass": [0.024, 1.796, -9.669],
+      "inertia": [1408635.2, 1130159.7, 1550426.4, -361.3, -2020.7, 80800.4],
+      "triangles": 2294
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file y-belt-idler.stp (STEP). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 6.4
+}

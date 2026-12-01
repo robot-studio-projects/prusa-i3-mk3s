@@ -1,0 +1,62 @@
+{
+  "id": "prusa.fan-4010",
+  "name": "Noctua NF-A4x10 5V (hotend fan)",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "size_mm": "40×40×10",
+    "voltage_V": 5,
+    "airflow_m3h": 8.2
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [40, 40, 10]
+        },
+        "position": [0, 0, 5],
+        "color": "#6b4f3a"
+      },
+      {
+        "shape": {
+          "type": "cylinder",
+          "radius": 18,
+          "height": 10.4
+        },
+        "position": [0, 0, 5],
+        "color": "#c9b49a"
+      }
+    ]
+  },
+  "description": "40 × 40 × 10 mm axial fan, 5 V, cools the hotend heatsink; sits in the Ø39 seat on the extruder's left side.",
+  "group": "electronics",
+  "mass_g": 12,
+  "pins": [
+    {
+      "id": "+5V",
+      "name": "+5V",
+      "kind": "power_in",
+      "vmin": 4.5,
+      "vmax": 5.5
+    },
+    {
+      "id": "GND",
+      "name": "GND",
+      "kind": "passive"
+    },
+    {
+      "id": "TACH",
+      "name": "TACH",
+      "kind": "output"
+    }
+  ],
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ]
+}

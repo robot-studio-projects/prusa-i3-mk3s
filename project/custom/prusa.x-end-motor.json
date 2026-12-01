@@ -1,0 +1,115 @@
+{
+  "id": "prusa.x-end-motor",
+  "name": "X-end-motor",
+  "domain": "mechanical",
+  "category": "custom",
+  "specs": {
+    "source_file": "x-end-motor.stl",
+    "volume_cm3": 48.98
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [39.965, 82.499, 58]
+        },
+        "position": [-7.4825, 11.7505, 29],
+        "color": "#aeb4be"
+      }
+    ]
+  },
+  "description": "Imported from x-end-motor.stl.",
+  "ports": [
+    {
+      "id": "on_zbearing_L1",
+      "kind": "face",
+      "position": [0, 0, 3],
+      "axis": [0, 0, 1]
+    },
+    {
+      "id": "at_zbearing_L2",
+      "kind": "face",
+      "position": [0, 0, 55],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_trnut_L",
+      "kind": "face",
+      "position": [0, -17, 0],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_xrod_top",
+      "kind": "hole",
+      "position": [-15, 7, 6],
+      "axis": [0, 1, 0]
+    },
+    {
+      "id": "at_xrod_bottom",
+      "kind": "hole",
+      "position": [-15, 7, 51],
+      "axis": [0, 1, 0]
+    },
+    {
+      "id": "at_x_motor",
+      "kind": "face",
+      "position": [-23.5, 32, 30.25],
+      "axis": [-1, 0, 0]
+    },
+    {
+      "id": "at_xend_idler",
+      "kind": "face",
+      "position": [0, -364, 0],
+      "axis": [0, 0, 1]
+    },
+    {
+      "id": "at_belt_x",
+      "kind": "face",
+      "position": [-13, -158.25, 36.05],
+      "axis": [0, 0, -1]
+    }
+  ],
+  "solid": {
+    "features": [
+      {
+        "op": "step",
+        "asset": "df3ddb666f4549673fbbffe1629a51f9.stl"
+      }
+    ],
+    "color": "#aeb4be",
+    "derived": {
+      "hash": "0b9db33162b01c2adf9c90c2",
+      "bounds": {
+        "min": [-27.465, -29.499, 0],
+        "max": [12.5, 53, 58]
+      },
+      "volume_mm3": 48980.18,
+      "centerOfMass": [-11.585, 2.894, 23.873],
+      "inertia": [35092399.2, 19622628.3, 23636388.3, 1382175.3, 126047.1, 4329716.6],
+      "triangles": 8132
+    }
+  },
+  "manufacturing": {
+    "process": "3d-print",
+    "material": "PETG",
+    "fill": 0.45,
+    "note": "Prusa's file x-end-motor.stl (STL, already in print orientation). Prusa prints the extruder parts in black.",
+    "print": {
+      "down": "-z",
+      "layer_mm": 0.2,
+      "walls": 2,
+      "infill": 0.2,
+      "pattern": "grid",
+      "supports": "none"
+    },
+    "steps": [
+      {
+        "op": "print",
+        "note": "Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG."
+      }
+    ],
+    "tolerance": "c"
+  },
+  "mass_g": 28
+}

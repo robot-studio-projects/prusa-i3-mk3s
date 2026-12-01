@@ -1,0 +1,183 @@
+{
+  "id": "prusa.extrusion-3030-120",
+  "name": "Extrusion 3030 × 120 (PAR-HWR-MK3-3030-120)",
+  "domain": "mechanical",
+  "category": "structure",
+  "specs": {
+    "material": "Aluminium 6061",
+    "volume_cm3": 37.95
+  },
+  "geometry": {
+    "primitives": [
+      {
+        "shape": {
+          "type": "box",
+          "size": [30, 30, 120]
+        },
+        "position": [0, 0, 60],
+        "color": "#c9cdd3"
+      }
+    ]
+  },
+  "subcategory": "Custom · Solid",
+  "description": "Prusa's Y-frame extrusion, 120 mm ±0.15, all four Ø4.2 holes tapped M5 × 20 at both ends (Frame/Extrusions.pdf).",
+  "refPrefix": "P",
+  "tags": ["custom", "solid", "aluminium"],
+  "mass_g": 102.5,
+  "ports": [
+    {
+      "id": "end_a",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "end_b",
+      "kind": "face",
+      "position": [0, 0, 120],
+      "axis": [0, 0, 1]
+    },
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    },
+    {
+      "id": "at_foot_RL",
+      "kind": "face",
+      "position": [-15, 0, 105],
+      "axis": [-1, 0, 0]
+    },
+    {
+      "id": "at_foot_RR",
+      "kind": "face",
+      "position": [-15, 0, 105],
+      "axis": [-1, 0, 0]
+    }
+  ],
+  "manufacturing": {
+    "process": "other",
+    "material": "EN AC-51400-T5",
+    "note": "Black anodise. Length tolerance ±0.15 mm.",
+    "tolerance": "m",
+    "stock": {
+      "form": "bar",
+      "size": [30, 30],
+      "note": "3030 profile per Extrusions.pdf"
+    },
+    "steps": [
+      {
+        "op": "saw",
+        "note": "Cut to 120 mm ±0.15."
+      },
+      {
+        "op": "thread",
+        "note": "Tap all four Ø4.2 corner holes M5, 20 mm deep, at both ends."
+      },
+      {
+        "op": "finish",
+        "note": "Black anodise."
+      }
+    ]
+  },
+  "solid": {
+    "features": [
+      {
+        "op": "extrude",
+        "sketch": {
+          "type": "polygon",
+          "points": [
+            [15, 15],
+            [4, 15],
+            [4, 13],
+            [8.25, 13],
+            [8.25, 8],
+            [4, 6],
+            [-4, 6],
+            [-8.25, 8],
+            [-8.25, 13],
+            [-4, 13],
+            [-4, 15],
+            [-15, 15],
+            [-15, 4],
+            [-13, 4],
+            [-13, 8.25],
+            [-8, 8.25],
+            [-6, 4],
+            [-6, -4],
+            [-8, -8.25],
+            [-13, -8.25],
+            [-13, -4],
+            [-15, -4],
+            [-15, -15],
+            [-4, -15],
+            [-4, -13],
+            [-8.25, -13],
+            [-8.25, -8],
+            [-4, -6],
+            [4, -6],
+            [8.25, -8],
+            [8.25, -13],
+            [4, -13],
+            [4, -15],
+            [15, -15],
+            [15, -4],
+            [13, -4],
+            [13, -8.25],
+            [8, -8.25],
+            [6, -4],
+            [6, 4],
+            [8, 8.25],
+            [13, 8.25],
+            [13, 4],
+            [15, 4]
+          ]
+        },
+        "height": 120
+      },
+      {
+        "op": "hole",
+        "diameter": 6.8,
+        "at": [0, 0, 120],
+        "axis": [0, 0, -1]
+      },
+      {
+        "op": "hole",
+        "diameter": 4.2,
+        "at": [11.6, 11.6, 120],
+        "axis": [0, 0, -1]
+      },
+      {
+        "op": "hole",
+        "diameter": 4.2,
+        "at": [-11.6, 11.6, 120],
+        "axis": [0, 0, -1]
+      },
+      {
+        "op": "hole",
+        "diameter": 4.2,
+        "at": [-11.6, -11.6, 120],
+        "axis": [0, 0, -1]
+      },
+      {
+        "op": "hole",
+        "diameter": 4.2,
+        "at": [11.6, -11.6, 120],
+        "axis": [0, 0, -1]
+      }
+    ],
+    "color": "#c9cdd3",
+    "derived": {
+      "hash": "ae85e8e19ae747b1d16ed8d0",
+      "bounds": {
+        "min": [-15, -15, 0],
+        "max": [15, 15, 120]
+      },
+      "volume_mm3": 37951.86,
+      "centerOfMass": [0, 0, 60],
+      "inertia": [48897670.4, 48897670.4, 6710878.4, 0, 0, 0],
+      "triangles": 598
+    }
+  }
+}
