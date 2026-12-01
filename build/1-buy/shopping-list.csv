@@ -4,6 +4,7 @@ Electronics,1,Einsy RAMBo 1.1a,,,,,U1,prusa.einsy
 Electronics,1,LCD controller 20×4 with encoder and SD,,,,,DS1,prusa.lcd-board
 Electronics,1,Magnetic heatbed MK52 24 V,,,,,PS1,prusa.mk52
 Electronics,1,Noctua NF-A4x10 5V (hotend fan),,,,,P30,prusa.fan-4010
+Electronics,1,"Print fan, 5015 radial blower 5 V",,,,,P51,prusa.fan-5015
 Electronics,1,SuperPINDA probe,,,,,S1,prusa.superpinda
 Motion,10,LM8UU linear ball bearing 8×15×24,,,,,B3 B4 B5 B6 B7 B8 B9 B12 B13 B14,bearing.linear.lm8uu
 Motion,4,F623ZZ flanged ball bearing 3×10×4,,ISO 15 · ISO 8443 (flange),,,B1 B2 B10 B11,bearing.ball.f623zz

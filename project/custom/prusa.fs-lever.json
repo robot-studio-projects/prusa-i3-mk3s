@@ -22,6 +22,14 @@
   },
   "description": "Imported from fs-lever.stp.",
   "mass_g": 0.4,
+  "ports": [
+    {
+      "id": "base",
+      "kind": "face",
+      "position": [0, 0, 0],
+      "axis": [0, 0, -1]
+    }
+  ],
   "manufacturing": {
     "process": "3d-print",
     "material": "PETG",

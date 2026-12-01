@@ -45,6 +45,9 @@ Written by Robot Studio on 2026-12-01. Do the steps in order.
    - 1 × FS-cover — fs-cover_x1.stl, fs-cover_x1.3mf, fs-cover_x1.step, fs-cover_x1-drawing.pdf
      3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
      Prusa's file fs-cover.stp (STEP). Prusa prints the extruder parts in black.
+   - 1 × FS-lever — fs-lever_x1.stl, fs-lever_x1.3mf, fs-lever_x1.step, fs-lever_x1-drawing.pdf
+     3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
+     Prusa's file fs-lever.stp (STEP). Prusa prints the extruder parts in black.
    - 1 × Heatbed-cable-clip — heatbed-cable-clip_x1.stl, heatbed-cable-clip_x1.3mf, heatbed-cable-clip_x1.step, heatbed-cable-clip_x1-drawing.pdf
      3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
      Prusa's file Heatbed-cable-clip.stl (STL, already in print orientation). Prusa prints the extruder parts in black.
@@ -66,6 +69,9 @@ Written by Robot Studio on 2026-12-01. Do the steps in order.
    - 1 × LCD-support (right) — lcd-support-right_x1.stl, lcd-support-right_x1.3mf, lcd-support-right_x1.step, lcd-support-right_x1-drawing.pdf
      3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
      Prusa's file lcd-supports.1.stl (STL, already in print orientation). Prusa prints the extruder parts in black.
+   - 1 × Print-fan-support — print-fan-support_x1.stl, print-fan-support_x1.3mf, print-fan-support_x1.step, print-fan-support_x1-drawing.pdf
+     3D print — as modelled, its −Z face on the bed — Prusa: 0.2 mm layer height, infill 20 % grid, no supports, PETG.
+     Prusa's file print-fan-support.stp (STEP). Prusa prints the extruder parts in black.
    - 1 × PSU-cover (Delta, Robot Studio) — psu-cover-delta-robot-studio_x1.stl, psu-cover-delta-robot-studio_x1.3mf, psu-cover-delta-robot-studio_x1.step, psu-cover-delta-robot-studio_x1-drawing.pdf
      3D print — as modelled, its −Z face on the bed — PETG, 0.2 mm layers, 20 % grid infill, no supports.
      Prusa's PSU-cover-Delta with the Robot Studio mark engraved on top.

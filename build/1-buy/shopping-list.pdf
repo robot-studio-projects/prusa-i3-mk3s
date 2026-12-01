@@ -15,7 +15,7 @@ endobj
 << /Title (Shopping list \227 Robot Studio i3 MK3S+) /Producer (Robot Studio) >>
 endobj
 6 0 obj
-<< /Length 10334 >>
+<< /Length 10724 >>
 stream
 0.55 G 0.7 w 42 712.89 m 553.28 712.89 l S
 0.4 G 0.5 w 43 704.89 m 50 704.89 l S
@@ -48,12 +48,12 @@ stream
 0.4 G 0.5 w 50 592.89 m 43 592.89 l S
 0.4 G 0.5 w 43 592.89 m 43 599.89 l S
 0.85 G 0.4 w 42 586.89 m 553.28 586.89 l S
-0.55 G 0.7 w 42 539.89 m 553.28 539.89 l S
-0.4 G 0.5 w 43 531.89 m 50 531.89 l S
-0.4 G 0.5 w 50 531.89 m 50 524.89 l S
-0.4 G 0.5 w 50 524.89 m 43 524.89 l S
-0.4 G 0.5 w 43 524.89 m 43 531.89 l S
-0.85 G 0.4 w 42 518.89 m 553.28 518.89 l S
+0.4 G 0.5 w 43 578.89 m 50 578.89 l S
+0.4 G 0.5 w 50 578.89 m 50 571.89 l S
+0.4 G 0.5 w 50 571.89 m 43 571.89 l S
+0.4 G 0.5 w 43 571.89 m 43 578.89 l S
+0.85 G 0.4 w 42 565.89 m 553.28 565.89 l S
+0.55 G 0.7 w 42 518.89 m 553.28 518.89 l S
 0.4 G 0.5 w 43 510.89 m 50 510.89 l S
 0.4 G 0.5 w 50 510.89 m 50 503.89 l S
 0.4 G 0.5 w 50 503.89 m 43 503.89 l S
@@ -124,21 +124,26 @@ stream
 0.4 G 0.5 w 50 230.89 m 43 230.89 l S
 0.4 G 0.5 w 43 230.89 m 43 237.89 l S
 0.85 G 0.4 w 42 224.89 m 553.28 224.89 l S
-0.55 G 0.7 w 42 177.89 m 553.28 177.89 l S
-0.4 G 0.5 w 43 169.89 m 50 169.89 l S
-0.4 G 0.5 w 50 169.89 m 50 162.89 l S
-0.4 G 0.5 w 50 162.89 m 43 162.89 l S
-0.4 G 0.5 w 43 162.89 m 43 169.89 l S
-0.85 G 0.4 w 42 156.89 m 553.28 156.89 l S
+0.4 G 0.5 w 43 216.89 m 50 216.89 l S
+0.4 G 0.5 w 50 216.89 m 50 209.89 l S
+0.4 G 0.5 w 50 209.89 m 43 209.89 l S
+0.4 G 0.5 w 43 209.89 m 43 216.89 l S
+0.85 G 0.4 w 42 203.89 m 553.28 203.89 l S
+0.55 G 0.7 w 42 156.89 m 553.28 156.89 l S
 0.4 G 0.5 w 43 148.89 m 50 148.89 l S
 0.4 G 0.5 w 50 148.89 m 50 141.89 l S
 0.4 G 0.5 w 50 141.89 m 43 141.89 l S
 0.4 G 0.5 w 43 141.89 m 43 148.89 l S
 0.85 G 0.4 w 42 135.89 m 553.28 135.89 l S
+0.4 G 0.5 w 43 127.89 m 50 127.89 l S
+0.4 G 0.5 w 50 127.89 m 50 120.89 l S
+0.4 G 0.5 w 50 120.89 m 43 120.89 l S
+0.4 G 0.5 w 43 120.89 m 43 127.89 l S
+0.85 G 0.4 w 42 114.89 m 553.28 114.89 l S
 BT /F2 20 Tf 0 g 42 781.89 Td (Shopping list) Tj ET
 BT /F1 10 Tf 0.4 g 42 763.89 Td (Robot Studio i3 MK3S+ \267 2026-12-01) Tj ET
 BT /F2 12 Tf 0 g 42 729.89 Td (Electronics) Tj ET
-BT /F1 9 Tf 0.45 g 519.76 729.89 Td (6 pieces) Tj ET
+BT /F1 9 Tf 0.45 g 519.76 729.89 Td (7 pieces) Tj ET
 BT /F2 7 Tf 0.5 g 71.61 717.89 Td (QTY) Tj ET
 BT /F2 7 Tf 0.5 g 96 717.89 Td (PART) Tj ET
 BT /F2 7 Tf 0.5 g 334 717.89 Td (MAKER \267 STANDARD) Tj ET
@@ -164,89 +169,93 @@ BT /F2 9 Tf 0 g 96 612.89 Td (Noctua NF-A4x10 5V \(hotend fan\)) Tj ET
 BT /F1 9 Tf 0.3 g 334 612.89 Td () Tj ET
 BT /F1 9 Tf 0.3 g 462 612.89 Td (P30) Tj ET
 BT /F2 9 Tf 0 g 81 591.89 Td (1) Tj ET
-BT /F2 9 Tf 0 g 96 591.89 Td (SuperPINDA probe) Tj ET
+BT /F2 9 Tf 0 g 96 591.89 Td (Print fan, 5015 radial blower 5 V) Tj ET
 BT /F1 9 Tf 0.3 g 334 591.89 Td () Tj ET
-BT /F1 9 Tf 0.3 g 462 591.89 Td (S1) Tj ET
-BT /F2 12 Tf 0 g 42 556.89 Td (Motion) Tj ET
-BT /F1 9 Tf 0.45 g 514.76 556.89 Td (36 pieces) Tj ET
-BT /F2 7 Tf 0.5 g 71.61 544.89 Td (QTY) Tj ET
-BT /F2 7 Tf 0.5 g 96 544.89 Td (PART) Tj ET
-BT /F2 7 Tf 0.5 g 334 544.89 Td (MAKER \267 STANDARD) Tj ET
-BT /F2 7 Tf 0.5 g 462 544.89 Td (WHERE IT GOES) Tj ET
-BT /F2 9 Tf 0 g 75.99 523.89 Td (10) Tj ET
-BT /F2 9 Tf 0 g 96 523.89 Td (LM8UU linear ball bearing 8\32715\32724) Tj ET
-BT /F1 9 Tf 0.3 g 334 523.89 Td () Tj ET
-BT /F1 9 Tf 0.3 g 462 523.89 Td (B3\226B9, B12\226B14) Tj ET
-BT /F2 9 Tf 0 g 81 502.89 Td (4) Tj ET
-BT /F2 9 Tf 0 g 96 502.89 Td (F623ZZ flanged ball bearing 3\32710\3274) Tj ET
-BT /F1 9 Tf 0.3 g 334 502.89 Td (ISO 15 \267 ISO 8443 \(flange\)) Tj ET
-BT /F1 9 Tf 0.3 g 462 502.89 Td (B1, B2, B10, B11) Tj ET
-BT /F2 9 Tf 0 g 81 481.89 Td (3) Tj ET
-BT /F2 9 Tf 0 g 96 481.89 Td (U-bolt M3 for LM8UU) Tj ET
-BT /F1 9 Tf 0.3 g 334 481.89 Td () Tj ET
-BT /F1 9 Tf 0.3 g 462 481.89 Td (F10\226F12) Tj ET
-BT /F2 9 Tf 0 g 81 460.89 Td (2) Tj ET
-BT /F2 9 Tf 0 g 96 460.89 Td (GT2 pulley 16T, bore 5 mm) Tj ET
+BT /F1 9 Tf 0.3 g 462 591.89 Td (P51) Tj ET
+BT /F2 9 Tf 0 g 81 570.89 Td (1) Tj ET
+BT /F2 9 Tf 0 g 96 570.89 Td (SuperPINDA probe) Tj ET
+BT /F1 9 Tf 0.3 g 334 570.89 Td () Tj ET
+BT /F1 9 Tf 0.3 g 462 570.89 Td (S1) Tj ET
+BT /F2 12 Tf 0 g 42 535.89 Td (Motion) Tj ET
+BT /F1 9 Tf 0.45 g 514.76 535.89 Td (36 pieces) Tj ET
+BT /F2 7 Tf 0.5 g 71.61 523.89 Td (QTY) Tj ET
+BT /F2 7 Tf 0.5 g 96 523.89 Td (PART) Tj ET
+BT /F2 7 Tf 0.5 g 334 523.89 Td (MAKER \267 STANDARD) Tj ET
+BT /F2 7 Tf 0.5 g 462 523.89 Td (WHERE IT GOES) Tj ET
+BT /F2 9 Tf 0 g 75.99 502.89 Td (10) Tj ET
+BT /F2 9 Tf 0 g 96 502.89 Td (LM8UU linear ball bearing 8\32715\32724) Tj ET
+BT /F1 9 Tf 0.3 g 334 502.89 Td () Tj ET
+BT /F1 9 Tf 0.3 g 462 502.89 Td (B3\226B9, B12\226B14) Tj ET
+BT /F2 9 Tf 0 g 81 481.89 Td (4) Tj ET
+BT /F2 9 Tf 0 g 96 481.89 Td (F623ZZ flanged ball bearing 3\32710\3274) Tj ET
+BT /F1 9 Tf 0.3 g 334 481.89 Td (ISO 15 \267 ISO 8443 \(flange\)) Tj ET
+BT /F1 9 Tf 0.3 g 462 481.89 Td (B1, B2, B10, B11) Tj ET
+BT /F2 9 Tf 0 g 81 460.89 Td (3) Tj ET
+BT /F2 9 Tf 0 g 96 460.89 Td (U-bolt M3 for LM8UU) Tj ET
 BT /F1 9 Tf 0.3 g 334 460.89 Td () Tj ET
-BT /F1 9 Tf 0.3 g 462 460.89 Td (T1, T4) Tj ET
+BT /F1 9 Tf 0.3 g 462 460.89 Td (F10\226F12) Tj ET
 BT /F2 9 Tf 0 g 81 439.89 Td (2) Tj ET
-BT /F2 9 Tf 0 g 96 439.89 Td (NEMA 17 stepper 42\32740 mm \(17HS4401\)) Tj ET
-BT /F1 9 Tf 0.3 g 334 439.89 Td (NEMA ICS 16) Tj ET
-BT /F1 9 Tf 0.3 g 462 439.89 Td (M1, M4) Tj ET
+BT /F2 9 Tf 0 g 96 439.89 Td (GT2 pulley 16T, bore 5 mm) Tj ET
+BT /F1 9 Tf 0.3 g 334 439.89 Td () Tj ET
+BT /F1 9 Tf 0.3 g 462 439.89 Td (T1, T4) Tj ET
 BT /F2 9 Tf 0 g 81 418.89 Td (2) Tj ET
-BT /F2 9 Tf 0 g 96 418.89 Td (Smooth rod \3308 \327 320 \(Z axis\)) Tj ET
-BT /F1 9 Tf 0.3 g 334 418.89 Td () Tj ET
-BT /F1 9 Tf 0.3 g 462 418.89 Td (L3, L4) Tj ET
+BT /F2 9 Tf 0 g 96 418.89 Td (NEMA 17 stepper 42\32740 mm \(17HS4401\)) Tj ET
+BT /F1 9 Tf 0.3 g 334 418.89 Td (NEMA ICS 16) Tj ET
+BT /F1 9 Tf 0.3 g 462 418.89 Td (M1, M4) Tj ET
 BT /F2 9 Tf 0 g 81 397.89 Td (2) Tj ET
-BT /F2 9 Tf 0 g 96 397.89 Td (Smooth rod \3308 \327 330 \(Y axis\)) Tj ET
+BT /F2 9 Tf 0 g 96 397.89 Td (Smooth rod \3308 \327 320 \(Z axis\)) Tj ET
 BT /F1 9 Tf 0.3 g 334 397.89 Td () Tj ET
-BT /F1 9 Tf 0.3 g 462 397.89 Td (L1, L2) Tj ET
+BT /F1 9 Tf 0.3 g 462 397.89 Td (L3, L4) Tj ET
 BT /F2 9 Tf 0 g 81 376.89 Td (2) Tj ET
-BT /F2 9 Tf 0 g 96 376.89 Td (Smooth rod \3308 \327 370 \(X axis\)) Tj ET
+BT /F2 9 Tf 0 g 96 376.89 Td (Smooth rod \3308 \327 330 \(Y axis\)) Tj ET
 BT /F1 9 Tf 0.3 g 334 376.89 Td () Tj ET
-BT /F1 9 Tf 0.3 g 462 376.89 Td (L5, L6) Tj ET
+BT /F1 9 Tf 0.3 g 462 376.89 Td (L1, L2) Tj ET
 BT /F2 9 Tf 0 g 81 355.89 Td (2) Tj ET
-BT /F2 9 Tf 0 g 96 355.89 Td (T8\3278 brass flange nut) Tj ET
+BT /F2 9 Tf 0 g 96 355.89 Td (Smooth rod \3308 \327 370 \(X axis\)) Tj ET
 BT /F1 9 Tf 0.3 g 334 355.89 Td () Tj ET
-BT /F1 9 Tf 0.3 g 462 355.89 Td (T2, T3) Tj ET
+BT /F1 9 Tf 0.3 g 462 355.89 Td (L5, L6) Tj ET
 BT /F2 9 Tf 0 g 81 334.89 Td (2) Tj ET
-BT /F2 9 Tf 0 g 96 334.89 Td (Z motor with Tr8\3278 lead screw) Tj ET
+BT /F2 9 Tf 0 g 96 334.89 Td (T8\3278 brass flange nut) Tj ET
 BT /F1 9 Tf 0.3 g 334 334.89 Td () Tj ET
-BT /F1 9 Tf 0.3 g 462 334.89 Td (M2, M3) Tj ET
-BT /F2 9 Tf 0 g 81 313.89 Td (1) Tj ET
-BT /F2 9 Tf 0 g 96 313.89 Td (E3D V6 hotend \(Prusa edition\), 0.4 nozzle) Tj ET
+BT /F1 9 Tf 0.3 g 462 334.89 Td (T2, T3) Tj ET
+BT /F2 9 Tf 0 g 81 313.89 Td (2) Tj ET
+BT /F2 9 Tf 0 g 96 313.89 Td (Z motor with Tr8\3278 lead screw) Tj ET
 BT /F1 9 Tf 0.3 g 334 313.89 Td () Tj ET
-BT /F1 9 Tf 0.3 g 462 313.89 Td (P25) Tj ET
+BT /F1 9 Tf 0.3 g 462 313.89 Td (M2, M3) Tj ET
 BT /F2 9 Tf 0 g 81 292.89 Td (1) Tj ET
-BT /F2 9 Tf 0 g 96 292.89 Td (GT2 belt 6 mm, X axis \(850 mm\)) Tj ET
+BT /F2 9 Tf 0 g 96 292.89 Td (E3D V6 hotend \(Prusa edition\), 0.4 nozzle) Tj ET
 BT /F1 9 Tf 0.3 g 334 292.89 Td () Tj ET
-BT /F1 9 Tf 0.3 g 462 292.89 Td (T6) Tj ET
+BT /F1 9 Tf 0.3 g 462 292.89 Td (P25) Tj ET
 BT /F2 9 Tf 0 g 81 271.89 Td (1) Tj ET
-BT /F2 9 Tf 0 g 96 271.89 Td (GT2 belt 6 mm, Y axis \(650 mm\)) Tj ET
+BT /F2 9 Tf 0 g 96 271.89 Td (GT2 belt 6 mm, X axis \(850 mm\)) Tj ET
 BT /F1 9 Tf 0.3 g 334 271.89 Td () Tj ET
-BT /F1 9 Tf 0.3 g 462 271.89 Td (T5) Tj ET
+BT /F1 9 Tf 0.3 g 462 271.89 Td (T6) Tj ET
 BT /F2 9 Tf 0 g 81 250.89 Td (1) Tj ET
-BT /F2 9 Tf 0 g 96 250.89 Td (NEMA 17 pancake stepper 42\32720 mm) Tj ET
-BT /F1 9 Tf 0.3 g 334 250.89 Td (NEMA ICS 16) Tj ET
-BT /F1 9 Tf 0.3 g 462 250.89 Td (M5) Tj ET
+BT /F2 9 Tf 0 g 96 250.89 Td (GT2 belt 6 mm, Y axis \(650 mm\)) Tj ET
+BT /F1 9 Tf 0.3 g 334 250.89 Td () Tj ET
+BT /F1 9 Tf 0.3 g 462 250.89 Td (T5) Tj ET
 BT /F2 9 Tf 0 g 81 229.89 Td (1) Tj ET
-BT /F2 9 Tf 0 g 96 229.89 Td (Spring steel sheet with PEI 254 \327 241) Tj ET
-BT /F1 9 Tf 0.3 g 334 229.89 Td () Tj ET
-BT /F1 9 Tf 0.3 g 462 229.89 Td (ST1) Tj ET
-BT /F2 12 Tf 0 g 42 194.89 Td (Structure) Tj ET
-BT /F1 9 Tf 0.45 g 514.76 194.89 Td (13 pieces) Tj ET
-BT /F2 7 Tf 0.5 g 71.61 182.89 Td (QTY) Tj ET
-BT /F2 7 Tf 0.5 g 96 182.89 Td (PART) Tj ET
-BT /F2 7 Tf 0.5 g 334 182.89 Td (MAKER \267 STANDARD) Tj ET
-BT /F2 7 Tf 0.5 g 462 182.89 Td (WHERE IT GOES) Tj ET
-BT /F2 9 Tf 0 g 81 161.89 Td (9) Tj ET
-BT /F2 9 Tf 0 g 96 161.89 Td (Heatbed spacer \3306 \327 5) Tj ET
-BT /F1 9 Tf 0.3 g 334 161.89 Td () Tj ET
-BT /F1 9 Tf 0.3 g 462 161.89 Td (F1\226F9) Tj ET
-BT /F2 9 Tf 0 g 81 140.89 Td (4) Tj ET
-BT /F2 9 Tf 0 g 96 140.89 Td (Rubber foot \(anti-vibration\)) Tj ET
+BT /F2 9 Tf 0 g 96 229.89 Td (NEMA 17 pancake stepper 42\32720 mm) Tj ET
+BT /F1 9 Tf 0.3 g 334 229.89 Td (NEMA ICS 16) Tj ET
+BT /F1 9 Tf 0.3 g 462 229.89 Td (M5) Tj ET
+BT /F2 9 Tf 0 g 81 208.89 Td (1) Tj ET
+BT /F2 9 Tf 0 g 96 208.89 Td (Spring steel sheet with PEI 254 \327 241) Tj ET
+BT /F1 9 Tf 0.3 g 334 208.89 Td () Tj ET
+BT /F1 9 Tf 0.3 g 462 208.89 Td (ST1) Tj ET
+BT /F2 12 Tf 0 g 42 173.89 Td (Structure) Tj ET
+BT /F1 9 Tf 0.45 g 514.76 173.89 Td (13 pieces) Tj ET
+BT /F2 7 Tf 0.5 g 71.61 161.89 Td (QTY) Tj ET
+BT /F2 7 Tf 0.5 g 96 161.89 Td (PART) Tj ET
+BT /F2 7 Tf 0.5 g 334 161.89 Td (MAKER \267 STANDARD) Tj ET
+BT /F2 7 Tf 0.5 g 462 161.89 Td (WHERE IT GOES) Tj ET
+BT /F2 9 Tf 0 g 81 140.89 Td (9) Tj ET
+BT /F2 9 Tf 0 g 96 140.89 Td (Heatbed spacer \3306 \327 5) Tj ET
 BT /F1 9 Tf 0.3 g 334 140.89 Td () Tj ET
-BT /F1 9 Tf 0.3 g 462 140.89 Td (ST2\226ST5) Tj ET
+BT /F1 9 Tf 0.3 g 462 140.89 Td (F1\226F9) Tj ET
+BT /F2 9 Tf 0 g 81 119.89 Td (4) Tj ET
+BT /F2 9 Tf 0 g 96 119.89 Td (Rubber foot \(anti-vibration\)) Tj ET
+BT /F1 9 Tf 0.3 g 334 119.89 Td () Tj ET
+BT /F1 9 Tf 0.3 g 462 119.89 Td (ST2\226ST5) Tj ET
 BT /F1 7.5 Tf 0.55 g 381.72 34 Td (Robot Studio \267 Robot Studio i3 MK3S+ \267 page 1 of 1) Tj ET
 endstream
 endobj
@@ -262,9 +271,9 @@ xref
 0000000212 00000 n 
 0000000314 00000 n 
 0000000410 00000 n 
-0000010797 00000 n 
+0000011187 00000 n 
 trailer
 << /Size 8 /Root 1 0 R /Info 5 0 R >>
 startxref
-10939
+11329
 %%EOF

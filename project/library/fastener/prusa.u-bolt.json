@@ -13,31 +13,72 @@
         "shape": {
           "type": "cylinder",
           "radius": 1.5,
-          "height": 21.5
+          "height": 10
         },
-        "position": [-10, 0, 10.75],
+        "position": [-10, 0, 16.5],
         "color": "#c9ced6"
       },
       {
         "shape": {
           "type": "cylinder",
           "radius": 1.5,
-          "height": 21.5
+          "height": 10
         },
-        "position": [10, 0, 10.75],
+        "position": [10, 0, 16.5],
         "color": "#c9ced6"
       },
       {
         "shape": {
-          "type": "box",
-          "size": [23, 3, 3]
+          "type": "extrude",
+          "points": [
+            [-11.5, 11.5],
+            [-11.325, 9.503],
+            [-10.806, 7.567],
+            [-9.959, 5.75],
+            [-8.81, 4.108],
+            [-7.392, 2.69],
+            [-5.75, 1.541],
+            [-3.933, 0.694],
+            [-1.997, 0.175],
+            [0, 0],
+            [1.997, 0.175],
+            [3.933, 0.694],
+            [5.75, 1.541],
+            [7.392, 2.69],
+            [8.81, 4.108],
+            [9.959, 5.75],
+            [10.806, 7.567],
+            [11.325, 9.503],
+            [11.5, 11.5],
+            [8.5, 11.5],
+            [8.371, 10.024],
+            [7.987, 8.593],
+            [7.361, 7.25],
+            [6.511, 6.036],
+            [5.464, 4.989],
+            [4.25, 4.139],
+            [2.907, 3.513],
+            [1.476, 3.129],
+            [0, 3],
+            [-1.476, 3.129],
+            [-2.907, 3.513],
+            [-4.25, 4.139],
+            [-5.464, 4.989],
+            [-6.511, 6.036],
+            [-7.361, 7.25],
+            [-7.987, 8.593],
+            [-8.371, 10.024],
+            [-8.5, 11.5]
+          ],
+          "height": 3
         },
-        "position": [0, 0, 1.5],
+        "position": [0, 0, 0],
+        "rotation": [90, 0, 0],
         "color": "#c9ced6"
       }
     ]
   },
-  "description": "Bent M3 U-bolt holding an LM8UU under the Y carriage, legs 20 mm apart, with two M3 nuts. Drawn with a straight bottom bar.",
+  "description": "Bent M3 U-bolt holding an LM8UU under the Y carriage, legs 20 mm apart, with two M3 nuts. Drawn as Ø3 wire: a round bottom (bend radius 10 on the wire's centre) hugging the bearing, the legs up through the carriage.",
   "group": "motion",
   "mass_g": 3,
   "ports": [

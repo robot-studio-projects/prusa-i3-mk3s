@@ -21,11 +21,11 @@ The parts and the steps are the same.
 | X, Y | GT2 belts on 16-tooth pulleys (32 mm per turn, 100 steps/mm), Ø8 smooth rods 370 and 330 mm, LM8UU bearings |
 | Z | Two steppers with integrated Tr8×8 lead screws (400 steps/mm), Ø8 × 320 rods |
 | Frame | Two 3030 × 205 and two 3030 × 120 extrusions, front and rear plates, the main frame |
-| Extruder | Prusa's MK3S+ extruder body, motor plate, cover, idler, filament-sensor cover and fan shroud (ASA); E3D V6 hotend, SuperPINDA, 40 mm hotend fan |
+| Extruder | Prusa's MK3S+ extruder body, motor plate, cover, idler, filament-sensor cover and lever, fan shroud (ASA) and print-fan support; E3D V6 hotend, SuperPINDA, 40 mm hotend fan, 5015 print fan |
 | Electronics | Einsy RAMBo 1.1a (four TMC2130 drivers) in its hinged box, 24 V 240 W supply, MK52 magnetic heatbed, 20 × 4 LCD with encoder |
-| Model | 102 parts in 9 sub-assemblies, 101 mates, 32 nets; about 6.6 kg |
+| Model | 105 parts in 9 sub-assemblies, 104 mates, 35 nets; about 6.6 kg |
 
-<img src="images/moving.jpg" alt="The axes moved: X −70, Y +80, Z 130" width="49%"> <img src="images/extruder.jpg" alt="The extruder" width="49%">
+<img src="images/moving.jpg" alt="The axes moved: X −70, Y +80, Z 130" width="49%"> <img src="images/extruder.jpg" alt="The extruder with the print fan in the fan shroud and its support" width="49%">
 <img src="images/lcd.jpg" alt="The LCD cover with the Robot Studio mark" width="49%"> <img src="images/electronics.jpg" alt="The Einsy box on its hinges and the PSU with its cover behind the frame" width="49%">
 
 ## Robot Studio marking
@@ -58,6 +58,11 @@ or that come from simplified bought parts:
 - the simplified hotend touching the extruder by 0.6 mm³;
 - the fan shroud touching the extruder cover by 0.9 mm³.
 
+Robot Studio's travel check samples each axis at eight points, so the axes were also stepped every 10 to 15 mm, and
+through each point where a U-bolt passes the frame. That found one real fault, now fixed: the U-bolts under the Y
+carriage were drawn with a straight bottom bar, which hit the frame's window edge as the bed passed. They are drawn
+as bent wire now, and their round bottom passes through the frame's notches.
+
 ## How it was worked out
 
 - The printed parts come straight from Prusa's STEP files, or from the STL files where Prusa publishes no STEP (the
@@ -84,6 +89,14 @@ or that come from simplified bought parts:
   the top edge, its jaw hooks over the front face, and its tooth catches the bar's lower edge. That makes the top bar
   39.6 mm high. The spool tube runs along X, 127 mm above the frame and behind it, clear of the X carriage at full Z.
 - **PSU cover.** It slides onto the PSU's terminal end with its screw bosses on the PSU, as Electronics step 28 shows.
+- **Print fan and its support.** The support is screwed to the cover's front, at the cover's nut 7 mm left of centre.
+  That is the only place where its inclined hole (48° in `print-fan-support.scad`) runs parallel to the cover's diagonal
+  hole. The two holes are then 57.14 mm apart, and a 5015 blower's holes are 57.3 ± 0.3 apart. The fan hangs on two
+  M3x20 screws through them, its outlet in the fan shroud's socket and its back on the shroud's back plate, as E-axis
+  steps 41 to 45 show. It runs from the Einsy's FAN1 connector.
+- **Filament-sensor lever.** It pivots on its M3x18 screw in the extruder body, on the floor of its pocket. Only one
+  pose clears the body: turned so that its magnet sits level with the body's magnet slot, as E-axis step 6 needs
+  (the two magnets repel). It swings 11.5°, from −10.5° to +1°, and is drawn where the magnets push it.
 
 ## Status and limits
 
@@ -97,13 +110,10 @@ are derived or assumed:
   - heatbed spacers 5 mm, print sheet 0.8 mm, E3D V6 62.2 mm overall, rubber feet 20 mm;
   - motor torques are typical NEMA 17 values;
   - the PSU is 40 × 96.6 × 175 mm (its width from the inside of Prusa's PSU cover);
-  - the LCD board's outline is estimated.
-- **Not placed:**
-  - the print fan (5015) and its support: the kit guide says how they go on, but the fan's hole spacing and outlet are
-    not in Prusa's files, and no pose satisfied the guide without a collision;
-  - the filament-sensor lever.
-
-  They are left out rather than guessed.
+  - the LCD board's outline is estimated;
+  - the print fan's outline, holes and outlet come from two makers' 5015 drawings (SOFASCO DB5015, Mechatronics
+    B5015), and its outlet's length from the fan shroud's socket. Prusa publishes no drawing of its fan.
+- **Not drawn:** the filament sensor's IR board, the Adapter-printer with its steel ball, and the two magnets.
 - Screws and cables are not drawn, and belts are drawn as their free runs.
 - The printer runs Prusa Firmware 3.14.1 (MK3S variant). Flash Prusa's release; Robot Studio did not regenerate it.
 

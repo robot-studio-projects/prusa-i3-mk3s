@@ -7,7 +7,7 @@
     "name": "Robot Studio i3 MK3S+",
     "description": "A 3D printer designed in Robot Studio on the open-source Original Prusa i3 MK3S+ (prusa3d/Original-Prusa-i3, MK3S branch; Prusa Firmware 3.14.1): printed parts from Prusa's STEP and STL files, frame plates from their DXF drawings, travel and drives from the firmware. X 255, Y 216.5 and Z 210 mm; Einsy RAMBo, 24 V PSU, MK52 heatbed, E3D V6 hotend, SuperPINDA. Licensed under the GNU GPL like Prusa's files.",
     "createdAt": "2026-11-30T17:54:16.450Z",
-    "updatedAt": "2026-12-01T10:51:38.241Z"
+    "updatedAt": "2026-12-01T12:35:41.582Z"
   },
   "files": [
     {
@@ -15,28 +15,28 @@
       "holds": "project",
       "kind": "assembly",
       "title": "Assembly",
-      "summary": "102 parts in 9 sub-assemblies"
+      "summary": "105 parts in 9 sub-assemblies"
     },
     {
       "path": "mechanical/mates.json",
       "holds": "project",
       "kind": "mates",
       "title": "Mates and joints",
-      "summary": "101 mates, 3 joints"
+      "summary": "104 mates, 3 joints"
     },
     {
       "path": "electrical/schematic/nets.json",
       "holds": "project",
       "kind": "nets",
       "title": "Netlist",
-      "summary": "32 nets"
+      "summary": "35 nets"
     },
     {
       "path": "electrical/schematic/sheet.json",
       "holds": "parts",
       "kind": "schematic",
       "title": "Schematic sheet",
-      "summary": "11 symbols"
+      "summary": "12 symbols"
     },
     {
       "path": "electrical/schematic/title.json",
@@ -610,6 +610,15 @@
       "title": "U-bolt M3 for LM8UU",
       "summary": "Fasteners",
       "id": "prusa.u-bolt",
+      "scope": "project"
+    },
+    {
+      "path": "library/custom/prusa.fan-5015.json",
+      "holds": "module",
+      "kind": "library",
+      "title": "Print fan, 5015 radial blower 5 V",
+      "summary": "Custom parts",
+      "id": "prusa.fan-5015",
       "scope": "project"
     },
     {

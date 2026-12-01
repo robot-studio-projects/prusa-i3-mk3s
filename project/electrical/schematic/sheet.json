@@ -44,7 +44,7 @@
         "x": 420,
         "y": 40
       },
-      "schematicEditedAt": "2026-12-01T08:08:44.424Z"
+      "schematicEditedAt": "2026-12-01T12:11:26.484Z"
     },
     "PS2": {
       "schematic": {
@@ -52,6 +52,13 @@
         "y": 80
       },
       "schematicEditedAt": "2026-12-01T08:08:44.322Z"
+    },
+    "P51": {
+      "schematic": {
+        "x": 1660,
+        "y": 40
+      },
+      "schematicEditedAt": "2026-12-01T12:11:26.484Z"
     }
   }
 }

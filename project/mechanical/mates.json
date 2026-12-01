@@ -1440,6 +1440,48 @@
       "offset": 0,
       "flip": false,
       "angle": 0
+    },
+    {
+      "id": "MT104",
+      "a": {
+        "partId": "P24",
+        "portId": "at_fs_lever"
+      },
+      "b": {
+        "partId": "P52",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT102",
+      "a": {
+        "partId": "P27",
+        "portId": "at_print_fan_support"
+      },
+      "b": {
+        "partId": "P50",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
+    },
+    {
+      "id": "MT103",
+      "a": {
+        "partId": "P50",
+        "portId": "at_print_fan"
+      },
+      "b": {
+        "partId": "P51",
+        "portId": "base"
+      },
+      "offset": 0,
+      "flip": false,
+      "angle": 0
     }
   ]
 }

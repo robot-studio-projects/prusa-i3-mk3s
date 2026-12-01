@@ -69,16 +69,19 @@ F. X carriage
        3 × LM8UU linear ball bearing 8×15×24  [B12–B14]
 
 G. Extruder
-   Robot Studio i3 MK3S+ · 10 pieces
+   Robot Studio i3 MK3S+ · 13 pieces
        1 × Extruder-body (made)  [P24]
        1 × Extruder-cover (made)  [P27]
        1 × Extruder-idler (made)  [P28]
        1 × Extruder-motor-plate (made)  [P26]
        1 × Fan-shroud (made)  [P43]
        1 × FS-cover (made)  [P29]
+       1 × FS-lever (made)  [P52]
+       1 × Print-fan-support (made)  [P50]
        1 × E3D V6 hotend (Prusa edition), 0.4 nozzle  [P25]
        1 × NEMA 17 pancake stepper 42×20 mm  [M5]
        1 × Noctua NF-A4x10 5V (hotend fan)  [P30]
+       1 × Print fan, 5015 radial blower 5 V  [P51]
        1 × SuperPINDA probe  [S1]
 
 H. Electronics

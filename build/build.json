@@ -4,17 +4,17 @@
   "id": "s3ua6t25hywy",
   "name": "Robot Studio i3 MK3S+"
  },
- "writtenAt": "2026-12-01T10:46:58.132Z",
+ "writtenAt": "2026-12-01T12:40:41.252Z",
  "files": [
   {
    "path": "1-buy/shopping-list.pdf",
    "step": "buy",
-   "bytes": 11176
+   "bytes": 11566
   },
   {
    "path": "1-buy/shopping-list.csv",
    "step": "buy",
-   "bytes": 1766
+   "bytes": 1839
   },
   {
    "path": "2-make/3d-print/y-rod-holder_x4.stl",
@@ -249,7 +249,7 @@
   {
    "path": "2-make/3d-print/extruder-motor-plate_x1.step",
    "step": "make",
-   "bytes": 1112440
+   "bytes": 1112438
   },
   {
    "path": "2-make/3d-print/extruder-motor-plate_x1-drawing.pdf",
@@ -269,12 +269,32 @@
   {
    "path": "2-make/3d-print/fs-cover_x1.step",
    "step": "make",
-   "bytes": 175092
+   "bytes": 175090
   },
   {
    "path": "2-make/3d-print/fs-cover_x1-drawing.pdf",
    "step": "make",
    "bytes": 35539
+  },
+  {
+   "path": "2-make/3d-print/fs-lever_x1.stl",
+   "step": "make",
+   "bytes": 175584
+  },
+  {
+   "path": "2-make/3d-print/fs-lever_x1.3mf",
+   "step": "make",
+   "bytes": 36768
+  },
+  {
+   "path": "2-make/3d-print/fs-lever_x1.step",
+   "step": "make",
+   "bytes": 161488
+  },
+  {
+   "path": "2-make/3d-print/fs-lever_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 36799
   },
   {
    "path": "2-make/3d-print/heatbed-cable-clip_x1.stl",
@@ -289,7 +309,7 @@
   {
    "path": "2-make/3d-print/heatbed-cable-clip_x1.step",
    "step": "make",
-   "bytes": 2182413
+   "bytes": 2182411
   },
   {
    "path": "2-make/3d-print/heatbed-cable-clip_x1-drawing.pdf",
@@ -309,7 +329,7 @@
   {
    "path": "2-make/3d-print/heatbed-cable-cover_x1.step",
    "step": "make",
-   "bytes": 3439725
+   "bytes": 3439723
   },
   {
    "path": "2-make/3d-print/heatbed-cable-cover_x1-drawing.pdf",
@@ -329,7 +349,7 @@
   {
    "path": "2-make/3d-print/heatbed-cable-cover-clip_x1.step",
    "step": "make",
-   "bytes": 2109730
+   "bytes": 2109728
   },
   {
    "path": "2-make/3d-print/heatbed-cable-cover-clip_x1-drawing.pdf",
@@ -349,7 +369,7 @@
   {
    "path": "2-make/3d-print/lcd-cover-robot-studio_x1.step",
    "step": "make",
-   "bytes": 4144481
+   "bytes": 4144473
   },
   {
    "path": "2-make/3d-print/lcd-cover-robot-studio_x1-drawing.pdf",
@@ -369,7 +389,7 @@
   {
    "path": "2-make/3d-print/lcd-knob_x1.step",
    "step": "make",
-   "bytes": 377613
+   "bytes": 377611
   },
   {
    "path": "2-make/3d-print/lcd-knob_x1-drawing.pdf",
@@ -389,7 +409,7 @@
   {
    "path": "2-make/3d-print/lcd-support-left-sd-shield_x1.step",
    "step": "make",
-   "bytes": 990050
+   "bytes": 990048
   },
   {
    "path": "2-make/3d-print/lcd-support-left-sd-shield_x1-drawing.pdf",
@@ -415,6 +435,26 @@
    "path": "2-make/3d-print/lcd-support-right_x1-drawing.pdf",
    "step": "make",
    "bytes": 82560
+  },
+  {
+   "path": "2-make/3d-print/print-fan-support_x1.stl",
+   "step": "make",
+   "bytes": 252084
+  },
+  {
+   "path": "2-make/3d-print/print-fan-support_x1.3mf",
+   "step": "make",
+   "bytes": 51941
+  },
+  {
+   "path": "2-make/3d-print/print-fan-support_x1.step",
+   "step": "make",
+   "bytes": 143958
+  },
+  {
+   "path": "2-make/3d-print/print-fan-support_x1-drawing.pdf",
+   "step": "make",
+   "bytes": 47429
   },
   {
    "path": "2-make/3d-print/psu-cover-delta-robot-studio_x1.stl",
@@ -609,7 +649,7 @@
   {
    "path": "2-make/3d-print/y-motor-holder_x1.step",
    "step": "make",
-   "bytes": 530170
+   "bytes": 530172
   },
   {
    "path": "2-make/3d-print/y-motor-holder_x1-drawing.pdf",
@@ -629,7 +669,7 @@
   {
    "path": "2-make/3d-print/z-axis-bottom-left_x1.step",
    "step": "make",
-   "bytes": 6029906
+   "bytes": 6029908
   },
   {
    "path": "2-make/3d-print/z-axis-bottom-left_x1-drawing.pdf",
@@ -649,7 +689,7 @@
   {
    "path": "2-make/3d-print/z-axis-bottom-right_x1.step",
    "step": "make",
-   "bytes": 6177466
+   "bytes": 6177468
   },
   {
    "path": "2-make/3d-print/z-axis-bottom-right_x1-drawing.pdf",
@@ -669,7 +709,7 @@
   {
    "path": "2-make/3d-print/z-axis-top-left_x1.step",
    "step": "make",
-   "bytes": 1731391
+   "bytes": 1731408
   },
   {
    "path": "2-make/3d-print/z-axis-top-left_x1-drawing.pdf",
@@ -689,7 +729,7 @@
   {
    "path": "2-make/3d-print/z-axis-top-right_x1.step",
    "step": "make",
-   "bytes": 1727248
+   "bytes": 1727264
   },
   {
    "path": "2-make/3d-print/z-axis-top-right_x1-drawing.pdf",
@@ -709,7 +749,7 @@
   {
    "path": "2-make/3d-print/fan-shroud_x1.step",
    "step": "make",
-   "bytes": 924551
+   "bytes": 924557
   },
   {
    "path": "2-make/3d-print/fan-shroud_x1-drawing.pdf",
@@ -739,7 +779,7 @@
   {
    "path": "2-make/laser-cut/y-carriage_x1.step",
    "step": "make",
-   "bytes": 1230959
+   "bytes": 1230961
   },
   {
    "path": "2-make/laser-cut/y-carriage_x1-drawing.pdf",
@@ -794,7 +834,7 @@
   {
    "path": "2-make/other/extrusion-3030-120_x2.step",
    "step": "make",
-   "bytes": 180709
+   "bytes": 180711
   },
   {
    "path": "2-make/other/extrusion-3030-120_x2-drawing.pdf",
@@ -809,7 +849,7 @@
   {
    "path": "2-make/other/extrusion-3030-205_x2.step",
    "step": "make",
-   "bytes": 180724
+   "bytes": 180726
   },
   {
    "path": "2-make/other/extrusion-3030-205_x2-drawing.pdf",
@@ -829,12 +869,12 @@
   {
    "path": "4-assemble/assembly.txt",
    "step": "assemble",
-   "bytes": 4073
+   "bytes": 4205
   },
   {
    "path": "README.txt",
    "step": null,
-   "bytes": 16721
+   "bytes": 17385
   }
  ]
 }

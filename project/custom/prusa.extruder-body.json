@@ -70,6 +70,12 @@
       "kind": "face",
       "position": [42, 52, 17],
       "axis": [-1, 0, 0]
+    },
+    {
+      "id": "at_fs_lever",
+      "kind": "face",
+      "position": [-9.743, 35.917, -0.75],
+      "axis": [0, 0, -1]
     }
   ],
   "manufacturing": {

@@ -901,6 +901,30 @@
       "assemblyId": "A1",
       "position": [-17.5, -326, 352.92],
       "rotation": [90, 90, 0]
+    },
+    {
+      "id": "P50",
+      "moduleId": "prusa.print-fan-support",
+      "name": "Print-fan-support",
+      "assemblyId": "A7",
+      "position": [1, -129.95, 174.46],
+      "rotation": [90, -90, 0]
+    },
+    {
+      "id": "P51",
+      "moduleId": "prusa.fan-5015",
+      "name": "Print fan",
+      "assemblyId": "A7",
+      "position": [15.75, -83.612, 150.445],
+      "rotation": [137.841, 0, -90]
+    },
+    {
+      "id": "P52",
+      "moduleId": "prusa.fs-lever",
+      "name": "FS-lever",
+      "assemblyId": "A7",
+      "position": [-11.743, -25.55, 202.182],
+      "rotation": [-90, 0, -170]
     }
   ]
 }

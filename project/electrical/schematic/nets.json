@@ -479,6 +479,48 @@
           "pinId": "OUT"
         }
       ]
+    },
+    {
+      "id": "N33",
+      "name": "FAN1+",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "FAN1+"
+        },
+        {
+          "partId": "P51",
+          "pinId": "+5V"
+        }
+      ]
+    },
+    {
+      "id": "N34",
+      "name": "FAN1-",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "FAN1-"
+        },
+        {
+          "partId": "P51",
+          "pinId": "GND"
+        }
+      ]
+    },
+    {
+      "id": "N35",
+      "name": "FAN1_TACH",
+      "nodes": [
+        {
+          "partId": "U1",
+          "pinId": "FAN1_TACH"
+        },
+        {
+          "partId": "P51",
+          "pinId": "TACH"
+        }
+      ]
     }
   ]
 }

@@ -34,6 +34,12 @@
       "kind": "face",
       "position": [-5.4, -38, 32],
       "axis": [1, 0, 0]
+    },
+    {
+      "id": "at_print_fan_support",
+      "kind": "face",
+      "position": [-31, -22.805, -51.65],
+      "axis": [1, 0, 0]
     }
   ],
   "manufacturing": {
